@@ -1,0 +1,328 @@
+32784 On the Trail of Blood  [NO START; NO ENDER]
+32793 Speak to Ga'nar  [NO START]
+    ender  c70910   Ga'nar                     rel LU-  spawns L/U/W 2/1/0
+32797 END OF PROTOTYPE! [Return to Durotan at Ogre Citad  [NO START; NO ENDER]
+    ender  c70860   Durotan                    rel -U-  spawns L/U/W 2/3/0
+32799 Task: Retrieve Scorpar Husk Fragments  [NO START; NO ENDER]
+32800 Task: Retrieve Wooly Clefthoof Pelts  [NO START; no ender needed (auto-complete)]
+32801 Task: Retrieve Thunderlord Insignias  [NO START; NO ENDER]
+32802 Task: Retrieve Warm Frostpear Bulbs  [NO START; NO ENDER]
+32804 Articles of the Fallen  [start via chain; NO ENDER]
+    starter c74223   Kal'gor the Honorable      rel LUW  spawns L/U/W 0/1/0
+    ender  c74223   Kal'gor the Honorable      rel LUW  spawns L/U/W 0/1/0
+32914 Return to Ga'nar  [start: quest ID in scripts only]
+    ender  c70941   Ga'nar                     rel LU-  spawns L/U/W 1/2/0
+32934 Task: Scorpid Stomp  [start: quest ID in scripts only; no ender needed (auto-complete)]
+32982 Scavengers of Flame  [NO START]
+    ender  c74253   Farseer Drek'Thar          rel LU-  spawns L/U/W 1/0/0
+33012 Task: Stonefang Outpost Fires  [NO START; no ender needed (auto-complete)]
+33015 Thunderlord War-Gronn  [NO START; no ender needed (auto-complete)]
+33068 Task: Retrieve Thunderlord Armbands  [NO START; NO ENDER]
+33148 Missing Hunting Party  [NO START; no ender needed (auto-complete)]
+    ender  c72976   Outrider Urukag            rel -U-  spawns L/U/W 1/0/0
+33223 Task: Collect Ogre Queasine  [NO START; NO ENDER]
+33224 Task: Collect Ogre Queasine [FOR TESTING]  [NO START; no ender needed (auto-complete)]
+33264 A Proper Burial  [start: quest ID in scripts only]
+    ender  c72976   Outrider Urukag            rel LU-  spawns L/U/W 1/0/0
+33330 Task: Trapped Critters  [start: quest ID in scripts only; no ender needed (auto-complete)]
+33380 REUSE  [NO START; NO ENDER]
+33381 Death of a Tyrant  [start via chain; NO ENDER]
+    ender  c74107   Durotan                    rel -U-  spawns L/U/W 0/0/0
+33395 Speak to Thrall  [start via spell; end: quest ID in scripts only]
+    ender  c74173   Thrall                     rel -U-  spawns L/U/W 0/0/0
+33400 General Problems  [NO START; NO ENDER]
+33401 Torg's Trouble  [NO START; NO ENDER]
+33402 Verick's Vindicators  [NO START; NO ENDER]
+33407 REUSE  [NO START; NO ENDER]
+    ender  c74243   Ga'nar                     rel -U-  spawns L/U/W 0/0/0
+33449 Northwestern Medicine  [NO START; NO ENDER]
+    ender  c73358   Makar Stonebinder          rel -U-  spawns L/U/W 0/0/0
+    ender  c74257   Makar Stonebinder          rel -U-  spawns L/U/W 0/0/0
+33536 The Element of Demise  [NO START; NO ENDER]
+    ender  c75260   Cyclone Totem              rel -U-  spawns L/U/W 0/0/0
+33549 The Cost of Chaos  [NO START]
+    ender  c74273   Durotan                    rel LU-  spawns L/U/W 1/1/0
+33868 The Home of the Frostwolves  [start: quest ID in scripts only]
+    starter g206109                             rel L--  spawns L/U/W 1/1/2
+    ender  c76411   Farseer Drek'Thar          rel LUW  spawns L/U/W 4/3/0
+    ender  c76441   Heaving Craw               rel L--  spawns L/U/W 1/0/0
+33914 Gut Guttra  [NO START; NO ENDER]
+    ender  c73269   Outrider Urukag            rel -U-  spawns L/U/W 0/0/0
+33918 Wanted: Grondo's Bounty  [start via spell]
+    starter g232416                             rel -U-  spawns L/U/W 3/1/0
+    starter g233291                             rel -U-  spawns L/U/W 1/1/0
+    starter g237022                             rel -U-  spawns L/U/W 2/1/0
+    ender  c78487   Rokhan                     rel LUW  spawns L/U/W 3/4/0
+33921 Stolen Axes  [NO START]
+    ender  c76872   Supplymaster Eri           rel LU-  spawns L/U/W 3/3/0
+33924 Saberon Matriarch  [NO START]
+    ender  c76872   Supplymaster Eri           rel LU-  spawns L/U/W 3/3/0
+33932 Avoiding Starvation  [NO START; NO ENDER]
+33943 Outrider Urukag  [start: quest ID in scripts only]
+    ender  c72976   Outrider Urukag            rel LU-  spawns L/U/W 1/0/0
+33952 The Hunting Party  [NO START]
+    ender  c76928   Kraank                     rel LU-  spawns L/U/W 3/3/0
+33954 The Bloodmaul Scheme  [start via item; end: quest ID in scripts only]
+    ender  c76898   Rogash                     rel -U-  spawns L/U/W 0/0/0
+33956 Missing Frostwolves  [NO START; NO ENDER]
+33957 A Gift for Raa'la  [NO START; NO ENDER]
+    ender  c76955   Rakla                      rel -U-  spawns L/U/W 0/0/0
+34039 Wanted: Overlord Blackhammer  [start via chain]
+    starter c78323   Goblin Engineer            rel -UW  spawns L/U/W 1/0/0
+    ender  c78323   Goblin Engineer            rel LUW  spawns L/U/W 1/0/0
+34042 A Fellow Gearhead  [start via chain]
+    starter c78323   Goblin Engineer            rel -UW  spawns L/U/W 1/0/0
+    ender  c78323   Goblin Engineer            rel LUW  spawns L/U/W 1/0/0
+34063 Enemies Above  [NO START]
+    ender  c77210   Scout Ruk'Gan              rel LU-  spawns L/U/W 2/1/0
+34067 A Collection of Coils  [start via item]
+    ender  c77210   Scout Ruk'Gan              rel LUW  spawns L/U/W 2/1/0
+34069 Getting the Points  [start via item]
+    starter g227504                             rel -U-  spawns L/U/W 0/0/0
+    ender  c77210   Scout Ruk'Gan              rel LUW  spawns L/U/W 2/1/0
+34079 Mission Successful  [NO START; NO ENDER]
+34102 The Mark of Defiance  [NO START]
+    starter g227806                             rel -U-  spawns L/U/W 0/0/0
+    ender  c77210   Scout Ruk'Gan              rel LUW  spawns L/U/W 2/1/0
+34141 Frostboar Frenzy  [NO START; NO ENDER]
+34268 Task: Kill Wildlife  [NO START; no ender needed (auto-complete)]
+34269 Task: Kill Wolf Boss  [NO START; no ender needed (auto-complete)]
+34308 <UNUSED>  [NO START; NO ENDER]
+34317 <UNUSED>  [NO START; NO ENDER]
+34327 Bonus Objective: Kill Ogron  [NO START; no ender needed (auto-complete)]
+34343 Bonus Objective: Kill Frostiron Magnaron  [NO START; no ender needed (auto-complete)]
+34360 SHWAYDER TEST  [NO START; no ender needed (auto-complete)]
+34376 Ore Not to Be  [NO START]
+    ender  c78466   Gazlowe                    rel LU-  spawns L/U/W 4/5/0
+34377 The Portal Home  [NO START]
+    ender  c70859   Thrall                     rel LU-  spawns L/U/W 3/3/0
+34457 Bonus Objective: Ogron-Be-Gone  [NO START; NO ENDER]
+34499 Bonus Objective: Kill Malevolent Breath  [start: quest ID in scripts only; no ender needed (auto-complete)]
+34500 Bonus Objective: Kill Ogron  [NO START; NO ENDER]
+34502 Bonus Objective: Kill Pale  [NO START; NO ENDER]
+34506 Bonus Objective: Kill Grimfrost Ogres  [NO START; no ender needed (auto-complete)]
+34588 The Bounty of Bladespire  [NO START]
+    ender  c78466   Gazlowe                    rel LU-  spawns L/U/W 4/5/0
+34589 TEST - Quest Objective Completion Effect Not Firin  [NO START; NO ENDER]
+34722 Durotan Been Askin' For Ya  [start via chain]
+    ender  c74163   Durotan                    rel LU-  spawns L/U/W 3/2/0
+34733 Services of Dagg  [start: quest ID in scripts only; no ender needed (auto-complete)]
+    starter c79492   Dagg                       rel LUW  spawns L/U/W 0/0/0
+    ender  c79492   Dagg                       rel LUW  spawns L/U/W 0/0/0
+    ender  c79607   Dagg                       rel -U-  spawns L/U/W 0/0/0
+34734 The Loyalty of Olin Umberhide  [start: quest ID in scripts only; no ender needed (auto-complete)]
+    ender  c79451   Olin Umberhide             rel LU-  spawns L/U/W 0/1/0
+35057 Vignette XP reward - Frostfire  [start via item; no ender needed (auto-complete)]
+35251 The Bounty of Bladespire  [NO START]
+    ender  c70860   Durotan                    rel LU-  spawns L/U/W 2/3/0
+35341 Defection of Gronnstalker Rokash  [NO START]
+    ender  c79229   Gronnstalker Rokash        rel LUW  spawns L/U/W 1/1/0
+35883 The Fists of Vaandaam  [NO START]
+    ender  c79337   Pitfighter Vaandaam        rel LUW  spawns L/U/W 3/3/0
+36079 A Hero's Welcome  [start: quest ID in scripts only]
+    ender  c76411   Farseer Drek'Thar          rel LU-  spawns L/U/W 4/3/0
+36137 Easing into Lumberjacking  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+    ender  c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+36138 Turning Timber into Profit  [start via chain; end: quest ID in scripts only]
+    starter c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+    ender  c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+36142 Sharper Blades, Bigger Timber  [NO START; NO ENDER]
+    starter c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+    ender  c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+36182 Tree-i-cide  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+    ender  c84247   Lumber Lord Oktron         rel LUW  spawns L/U/W 0/0/0
+36205 The Fractured Hammer  [start via item; end: quest ID in scripts only]
+    ender  c78989   Axe-Shaper Kugra           rel LUW  spawns L/U/W 1/0/0
+36207 Waruk the Frostforger  [start via chain]
+    starter c78989   Axe-Shaper Kugra           rel LUW  spawns L/U/W 1/0/0
+    ender  c84494   Waruk the Frostforger      rel LUW  spawns L/U/W 1/0/0
+36263 A Strengthened Bond  [start: quest ID in scripts only; end: quest ID in scripts only]
+    ender  c78989   Axe-Shaper Kugra           rel LU-  spawns L/U/W 1/0/0
+36296 Phylarch the Evergreen  [start: quest ID in scripts only; no ender needed (auto-complete)]
+    ender  c84892   Phylarch the Evergreen     rel -UW  spawns L/U/W 0/0/0
+36301 Trega's Tailoring Kit  [start via item]
+    ender  c84689   Trega                      rel LUW  spawns L/U/W 1/2/0
+36345 Breaking into the Trap Game  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c85048   Fermier Lok'lub            rel LUW  spawns L/U/W 0/0/0
+    ender  c85048   Fermier Lok'lub            rel LUW  spawns L/U/W 0/0/0
+36427 The Rise and Fall of Barov Industries: Alexi Barov  [NO START; no ender needed (auto-complete)]
+    ender  c84892   Phylarch the Evergreen     rel -U-  spawns L/U/W 0/0/0
+    ender  c85379   Alexi Barov                rel LUW  spawns L/U/W 0/0/0
+36429 The Rise and Fall of Barov Industries: Weldon Baro  [NO START; no ender needed (auto-complete)]
+    ender  c84892   Phylarch the Evergreen     rel -U-  spawns L/U/W 0/0/0
+    ender  c85378   Weldon Barov               rel LUW  spawns L/U/W 0/0/0
+36874 Warlord of Draenor  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36889 Nemesis: Hunter - Hunted  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36897 Nemesis: Becoming Death  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36912 Capturing a Clefthoof  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86979   Tormak the Scarred         rel LUW  spawns L/U/W 0/0/0
+    ender  c86979   Tormak the Scarred         rel LUW  spawns L/U/W 0/0/0
+36916 Capturing a Clefthoof  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86973   Keegan Firebeard           rel LUW  spawns L/U/W 0/0/0
+    starter c86974   Fanny Firebeard            rel L--  spawns L/U/W 0/0/0
+    ender  c86973   Keegan Firebeard           rel LUW  spawns L/U/W 0/0/0
+    ender  c86974   Fanny Firebeard            rel L--  spawns L/U/W 0/0/0
+36921 Nemesis: Manslayer  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36922 zzzzTITLE TEST  [start: quest ID in scripts only; end: quest ID in scripts only]
+    ender  c86629   Raza'kul                   rel -U-  spawns L/U/W 0/0/0
+36923 Nemesis: Becoming Death  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36924 Nemesis: Dwarfstalker  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36925 Nemesis: Becoming Death  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36926 Nemesis: Gnomebane  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36927 Nemesis: Becoming Death  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36928 Nemesis: Worgen Hunter  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36929 Nemesis: Becoming Death  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36930 Nemesis: Draenei Destroyer  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36931 Nemesis: Becoming Death  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36932 Nemesis: Scourge of the Kaldorei  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36933 Nemesis: Becoming Death  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36934 Nemesis: Terror of the Tushui  [NO START; NO ENDER]
+    starter c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+    ender  c86629   Raza'kul                   rel LUW  spawns L/U/W 0/0/0
+36953 It's a Matter of Strategy  [NO START]
+    starter g232416                             rel -U-  spawns L/U/W 3/1/0
+    starter g233291                             rel -U-  spawns L/U/W 1/1/0
+    starter g237022                             rel -U-  spawns L/U/W 2/1/0
+    ender  c79176   Foreman Grobash            rel LUW  spawns L/U/W 1/1/0
+36972 Talbuk Training: Rakkiri  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86973   Keegan Firebeard           rel L--  spawns L/U/W 0/0/0
+    starter c86974   Fanny Firebeard            rel LUW  spawns L/U/W 0/0/0
+    ender  c86973   Keegan Firebeard           rel L--  spawns L/U/W 0/0/0
+    ender  c86974   Fanny Firebeard            rel LUW  spawns L/U/W 0/0/0
+36984 Clefthoof Training: Rakkiri  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86973   Keegan Firebeard           rel LUW  spawns L/U/W 0/0/0
+    starter c86974   Fanny Firebeard            rel L--  spawns L/U/W 0/0/0
+    ender  c86973   Keegan Firebeard           rel LUW  spawns L/U/W 0/0/0
+    ender  c86974   Fanny Firebeard            rel L--  spawns L/U/W 0/0/0
+37014 Auctioning for Parts  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86806   Ancient Trading Mechanism  rel LUW  spawns L/U/W 0/0/0
+    ender  c86806   Ancient Trading Mechanism  rel LUW  spawns L/U/W 0/0/0
+37043 Scraps of Iron  [NO START; NO ENDER]
+    starter c79815   Grun'lek                   rel LUW  spawns L/U/W 0/0/0
+    ender  c79815   Grun'lek                   rel LUW  spawns L/U/W 0/0/0
+37044 Unconventional Inventions  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c85369   Vee                        rel LUW  spawns L/U/W 0/0/0
+    ender  c85369   Vee                        rel LUW  spawns L/U/W 0/0/0
+37045 Salvaging the Situation  [NO START; NO ENDER]
+    starter c79857   Lumba the Crusher          rel LUW  spawns L/U/W 0/0/0
+    ender  c79857   Lumba the Crusher          rel LUW  spawns L/U/W 0/0/0
+37046 The Headhunter's Harvest  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c87305   Akanja                     rel LUW  spawns L/U/W 0/0/0
+    ender  c87305   Akanja                     rel LUW  spawns L/U/W 0/0/0
+37049 Clefthoof Training: Rakkiri  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86979   Tormak the Scarred         rel LUW  spawns L/U/W 0/0/0
+    ender  c86979   Tormak the Scarred         rel LUW  spawns L/U/W 0/0/0
+37060 Lost in Transition  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c79862   Yorn Longhoof              rel LUW  spawns L/U/W 0/0/0
+    ender  c79862   Yorn Longhoof              rel LUW  spawns L/U/W 0/0/0
+37062 Tricks of the Trade  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c86803   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87112   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87113   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87114   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87115   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87116   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87117   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87118   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87119   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87120   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c87121   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    starter c91070   Fayla Fairfeather          rel L-W  spawns L/U/W 0/0/0
+    ender  c86803   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87112   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87113   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87114   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87115   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87116   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87117   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87118   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87119   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87120   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c87121   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+    ender  c91070   Fayla Fairfeather          rel LUW  spawns L/U/W 0/0/0
+37088 Tricks of the Trade  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c87207   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87208   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87209   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87210   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87211   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87212   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    starter c87213   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87214   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87215   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87216   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c87217   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    starter c91071   Trader Joseph              rel --W  spawns L/U/W 0/0/0
+    ender  c87207   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    ender  c87208   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    ender  c87209   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    ender  c87210   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87211   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87212   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87213   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+    ender  c87214   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87215   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87216   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c87217   Trader Joseph              rel LUW  spawns L/U/W 0/0/0
+    ender  c91071   Trader Joseph              rel -UW  spawns L/U/W 0/0/0
+37092 Scraps of Iron  [NO START; NO ENDER]
+    starter c77377   Kristen Stoneforge         rel LUW  spawns L/U/W 0/0/0
+    ender  c77377   Kristen Stoneforge         rel LUW  spawns L/U/W 0/0/0
+37094 Talbuk Training: Rakkiri  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c87242   Sage Paluna                rel LUW  spawns L/U/W 0/0/0
+    ender  c87242   Sage Paluna                rel LUW  spawns L/U/W 0/0/0
+37119 The Headhunter's Harvest  [start: quest ID in scripts only; end: quest ID in scripts only]
+    starter c84947   Lysa Serion                rel LUW  spawns L/U/W 0/0/0
+    ender  c84947   Lysa Serion                rel LUW  spawns L/U/W 0/0/0
+37121 The Black Claw  [NO START; NO ENDER]
+    starter c86974   Fanny Firebeard            rel LUW  spawns L/U/W 0/0/0
+    ender  c86974   Fanny Firebeard            rel LUW  spawns L/U/W 0/0/0
+37563 The Frostwolves Stand Ready  [NO START; NO ENDER]
+    starter c76730   Makar Stonebinder          rel LUW  spawns L/U/W 2/2/0
+    starter c88147   Makar Stonebinder          rel LUW  spawns L/U/W 0/0/0
+    ender  c76730   Makar Stonebinder          rel LUW  spawns L/U/W 2/2/0
+    ender  c88147   Makar Stonebinder          rel LUW  spawns L/U/W 0/0/0
+37914 Treasure Contract: The Thunderlord Sage  [NO START; no ender needed (auto-complete)]
+    starter c89793   Harrison Jones             rel L-W  spawns L/U/W 0/0/0
+    starter c92223   Surveyor Daltry            rel --W  spawns L/U/W 0/0/0
+37916 Gronnsbane: The Broken Spear  [start via chain; no ender needed (auto-complete)]
+    starter g239791                             rel -U-  spawns L/U/W 0/0/0
+37917 Gronnsbane: The Blessing of Fire  [start via chain; no ender needed (auto-complete)]
+    starter g239791                             rel -U-  spawns L/U/W 0/0/0
+37918 Gronnsbane: The Blessing of Frost  [start via chain; no ender needed (auto-complete)]
+37919 Gronnsbane: The Blessing of Beasts  [start via spell]
+    ender  c81492   Bodrick Grey               rel LUW  spawns L/U/W 3/3/0
+37995 Gronnsbane: The Blessing of Beasts  [start via spell]
+    ender  c78487   Rokhan                     rel LUW  spawns L/U/W 3/4/0

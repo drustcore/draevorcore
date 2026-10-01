@@ -1,0 +1,12 @@
+-- Shadowmoon Valley - Slumberbloom (34997): retail turns it in from the quest tracker's "Click to complete" popup
+-- (no quest ender in the reference data); here it had Flags 8 only, so no popup came up when the 8 Slumberblooms
+-- were popped and the quest could only be handed to the Sleepy Rangari.
+--
+-- Reference Flags 0x2130008. Taken from it:
+--   0x00010000 QUEST_FLAGS_AUTO_SUBMIT               - popup turn-in (SMSG_QUEST_UPDATE_COMPLETE + QuestHandler.cpp
+--                                                      remote turn-in with the player as quest giver)
+--   0x00020000 QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER   - Gathered Pebbles (112332) button in the tracker
+-- Not taken: 0x00100000 is PLAYER_CAST_ON_ACCEPT in the reference but QUEST_FLAGS_AUTOCOMPLETE in this core
+-- (QuestDef.cpp IsAutoComplete: done on accept), and 0x02000000 is unused here.
+-- The Sleepy Rangari (80707) stays as quest ender, so an NPC turn-in still works as a fallback.
+UPDATE `quest_template` SET `Flags` = `Flags` | 0x00030000 WHERE `Id` = 34997;

@@ -1,0 +1,39 @@
+category,severity,subject_type,subject_id,faction,title
+quest_objectives,LIKELY_DEFECT,quest,34420,both,"QuestCostOfWar (quest 34420, 'The Cost of War') has no quest_template_objective rows"
+quest_faction_requirement,UNRESOLVED,quest,34421,horde,"QuestBledDryHorde (quest 34421, 'Bled Dry') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34427,horde,"QuestAPotentialAllyHorde (quest 34427, 'A Potential Ally') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34431,alliance,"QuestMastersOfShadowAlly (quest 34431, 'Masters of Shadow') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34436,alliance,"QuestKeliDanTheBreakerAlly (quest 34436, 'Keli'dan the Breaker') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_objectives,LIKELY_DEFECT,quest,34442,both,"QuestGaNarOfTheFrostwolf (quest 34442, 'Ga'nar of the Frostwolf') has no quest_template_objective rows"
+quest_faction_requirement,UNRESOLVED,quest,34446,horde,"QuestTheHomeStretchHorde (quest 34446, 'The Home Stretch') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34478,alliance,"QuestAPotentialAlly (quest 34478, 'A Potential Ally') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34737,horde,"QuestMastersOfShadowHorde (quest 34737, 'Masters of Shadow') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34740,horde,"QuestYrelHorde (quest 34740, 'Yrel') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,34741,horde,"QuestKeliDanTheBreakerHorde (quest 34741, 'Keli'dan the Breaker') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,35240,alliance,"QuestBledDryAlly (quest 35240, 'Bled Dry') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,35241,alliance,"QuestVengeanceForTheFallenAlly (quest 35241, 'Vengeance for the Fallen') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,35242,horde,"QuestVengeanceForTheFallenHorde (quest 35242, 'Vengeance for the Fallen') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)"
+quest_faction_requirement,UNRESOLVED,quest,35884,alliance,"QuestTheHomeStretchAlly (quest 35884, 'The Home Stretch') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)"
+creature_spawn,LIKELY_DEFECT,creature,42874,n/a,NpcFelguard (entry 42874) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_scriptname,LIKELY_DEFECT,creature,78553,n/a,NpcThrallTanaanBoats (entry 78553) has ScriptName='npc_thrall_tanaan_boats' with no matching registered script found in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,78883,n/a,NpcIronGrunt (entry 78883) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,80244,n/a,NpcArchmageKhadgarSum (entry 80244) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,81711,n/a,NpcShadowRitualist (entry 81711) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,86690,n/a,NpcCannonTurret (entry 86690) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,86691,n/a,NpcGunTurret (entry 86691) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_spawn,LIKELY_DEFECT,creature,300005,n/a,NpcBlackRockTrigger (entry 300005) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp
+creature_exists,VERIFIED_DEFECT,creature,785560,n/a,NpcAriokVanguard (entry 785560) has no creature_template row
+creature_exists,VERIFIED_DEFECT,creature,827810,n/a,NpcHaomi (entry 827810) has no creature_template row
+gameobject_spawn,LIKELY_DEFECT,gameobject,236691,n/a,GobSouthSpire (entry 236691) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp
+gameobject_spawn,LIKELY_DEFECT,gameobject,236692,n/a,GobCenterSpire (entry 236692) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp
+gameobject_spawn,LIKELY_DEFECT,gameobject,500003,n/a,GobRingOfFire (entry 500003) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp
+creature_duplicate_spawn,LIKELY_DEFECT,creature,81990,n/a,"entry 81990 on map 1265: 8 spawn rows (guids 1384954, 1455698, 10123211, 10123381, 10123551, 10123721, 10123891, 10124061) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns"
+creature_duplicate_spawn,LIKELY_DEFECT,creature,81999,n/a,"entry 81999 on map 1265: 2 spawn rows (guids 1383671, 1385452) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns"
+creature_duplicate_spawn,LIKELY_DEFECT,creature,82057,n/a,"entry 82057 on map 1265: 2 spawn rows (guids 610112004, 610112006) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns"
+creature_duplicate_spawn,LIKELY_DEFECT,creature,82057,n/a,"entry 82057 on map 1265: 2 spawn rows (guids 610111997, 610112001) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x4,n/a,"Phase bit 0x4 is shared by: PhaseChoGall, PhaseCaveLastRock"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x8,n/a,"Phase bit 0x8 is shared by: PhaseTeronGor, PhaseFinalePhase"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x80,n/a,"Phase bit 0x80 is shared by: PhaseEasternCageAlly, PhaseQuestGiversAlly"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x200,n/a,"Phase bit 0x200 is shared by: PhaseEasternCageHorde, PhaseQuestGiversHorde"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x200000,n/a,"Phase bit 0x200000 is shared by: PhaseRocks, PhaseCaveGroup"
+phase_bit_overlap,NO_ISSUE_FOUND,phase_bit,0x2000000,n/a,"Phase bit 0x2000000 is shared by: PhaseGroupPool, PhasePoolMobs"

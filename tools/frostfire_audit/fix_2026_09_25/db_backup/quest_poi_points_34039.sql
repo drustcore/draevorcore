@@ -1,0 +1,14 @@
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,11,6150,2000);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,10,5978,2047);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,9,5838,2102);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,8,5892,2313);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,7,6002,2414);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,6,6166,2531);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,5,6314,2516);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,4,6478,2453);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,3,6572,2360);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,2,6580,2102);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,1,6470,2000);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,0,0,6283,1985);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,1,0,6408,2212);
+REPLACE INTO `quest_poi_points` (`questId`, `id`, `idx`, `x`, `y`) VALUES (34039,2,0,6033,2219);

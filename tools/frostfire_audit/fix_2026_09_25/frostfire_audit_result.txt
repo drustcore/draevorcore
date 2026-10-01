@@ -1,0 +1,1797 @@
+# Frostfire Ridge quest audit - 415 quests, 295 objectives
+
+## S/E - starters and enders
+ 32784 On the Trail of Blood                    S: no creature/GO starter (item/script/auto?)
+ 32784 On the Trail of Blood                    E: no ender
+ 32793 Speak to Ga'nar                          S: no creature/GO starter (item/script/auto?)
+ 32797 END OF PROTOTYPE! [Return to Durotan at  E: no ender
+ 32799 Task: Retrieve Scorpar Husk Fragments    E: no ender
+ 32800 Task: Retrieve Wooly Clefthoof Pelts     S: no creature/GO starter (item/script/auto?)
+ 32800 Task: Retrieve Wooly Clefthoof Pelts     E: no ender
+ 32801 Task: Retrieve Thunderlord Insignias     E: no ender
+ 32802 Task: Retrieve Warm Frostpear Bulbs      S: no creature/GO starter (item/script/auto?)
+ 32802 Task: Retrieve Warm Frostpear Bulbs      E: no ender
+ 32803 Treasure: Thunderlord Cache 01           S: no creature/GO starter (item/script/auto?)
+ 32911 Vignette: Ancient Clefthoof (Tracking Qu S: no creature/GO starter (item/script/auto?)
+ 32913 Vignette: Arranok's Ritual (Tracking Que S: no creature/GO starter (item/script/auto?)
+ 32914 Return to Ga'nar                         S: no creature/GO starter (item/script/auto?)
+ 32918 Vignette: Giant-Slayer Kul               S: no creature/GO starter (item/script/auto?)
+ 32920 Vignette: Deathtoll                      S: no creature/GO starter (item/script/auto?)
+ 32921 Vignette: Skel'tik the Baleful           S: no creature/GO starter (item/script/auto?)
+ 32934 Task: Scorpid Stomp                      S: no creature/GO starter (item/script/auto?)
+ 32934 Task: Scorpid Stomp                      E: no ender
+ 32941 Vignette: Oasis Icemother                S: no creature/GO starter (item/script/auto?)
+ 32982 Scavengers of Flame                      S: no creature/GO starter (item/script/auto?)
+ 33011 Vignette: Frostwolf Veteran's Keepsake   S: no creature/GO starter (item/script/auto?)
+ 33012 Task: Stonefang Outpost Fires            S: no creature/GO starter (item/script/auto?)
+ 33012 Task: Stonefang Outpost Fires            E: no ender
+ 33014 Vignette: Cindermaw                      S: no creature/GO starter (item/script/auto?)
+ 33015 Thunderlord War-Gronn                    S: no creature/GO starter (item/script/auto?)
+ 33015 Thunderlord War-Gronn                    E: no ender
+ 33016 Treasure: Frostwolf Supply Cache         S: no creature/GO starter (item/script/auto?)
+ 33017 Treasure: Iron Horde Supply Wagon        S: no creature/GO starter (item/script/auto?)
+ 33068 Task: Retrieve Thunderlord Armbands      S: no creature/GO starter (item/script/auto?)
+ 33068 Task: Retrieve Thunderlord Armbands      E: no ender
+ 33148 Missing Hunting Party                    S: no creature/GO starter (item/script/auto?)
+ 33148 Missing Hunting Party                    E: no ender
+ 33223 Task: Collect Ogre Queasine              S: no creature/GO starter (item/script/auto?)
+ 33223 Task: Collect Ogre Queasine              E: no ender
+ 33224 Task: Collect Ogre Queasine [FOR TESTING S: no creature/GO starter (item/script/auto?)
+ 33224 Task: Collect Ogre Queasine [FOR TESTING E: no ender
+ 33264 A Proper Burial                          S: no creature/GO starter (item/script/auto?)
+ 33330 Task: Trapped Critters                   S: no creature/GO starter (item/script/auto?)
+ 33330 Task: Trapped Critters                   E: no ender
+ 33380 REUSE                                    S: no creature/GO starter (item/script/auto?)
+ 33380 REUSE                                    E: no ender
+ 33381 Death of a Tyrant                        S: no creature/GO starter (item/script/auto?)
+ 33381 Death of a Tyrant                        E: no ender
+ 33395 Speak to Thrall                          S: no creature/GO starter (item/script/auto?)
+ 33395 Speak to Thrall                          E: no ender
+ 33400 General Problems                         S: no creature/GO starter (item/script/auto?)
+ 33400 General Problems                         E: no ender
+ 33401 Torg's Trouble                           S: no creature/GO starter (item/script/auto?)
+ 33401 Torg's Trouble                           E: no ender
+ 33402 Verick's Vindicators                     S: no creature/GO starter (item/script/auto?)
+ 33402 Verick's Vindicators                     E: no ender
+ 33407 REUSE                                    S: no creature/GO starter (item/script/auto?)
+ 33407 REUSE                                    E: no ender
+ 33438 Vignette: Time-Warped Primalist          S: no creature/GO starter (item/script/auto?)
+ 33439 Vignette: Time-Warped Brute Running      S: no creature/GO starter (item/script/auto?)
+ 33440 Vignette: Time-Warped Brute Falling 1    S: no creature/GO starter (item/script/auto?)
+ 33443 Barrier Destroyed                        S: no creature/GO starter (item/script/auto?)
+ 33447 Treasure: Bladespire Craftsman           S: no creature/GO starter (item/script/auto?)
+ 33449 Northwestern Medicine                    S: no creature/GO starter (item/script/auto?)
+ 33449 Northwestern Medicine                    E: no ender
+ 33497 Vignette: Time-Warped Brute Falling 2    S: no creature/GO starter (item/script/auto?)
+ 33498 Treasure: Bladespire Chef                S: no creature/GO starter (item/script/auto?)
+ 33499 Treasure: Time-Warped Ogre               S: no creature/GO starter (item/script/auto?)
+ 33500 Treasure: Slave's Stash                  S: no creature/GO starter (item/script/auto?)
+ 33501 Treasure: Arena Spectator                S: no creature/GO starter (item/script/auto?)
+ 33502 Treasure: Carved Obsidian Idol           S: no creature/GO starter (item/script/auto?)
+ 33504 Vignette: Shaman Fire Stone              S: no creature/GO starter (item/script/auto?)
+ 33505 Treasure: Wiggling Chimaera Egg          S: no creature/GO starter (item/script/auto?)
+ 33511 Vignette: Sacrifice Pit                  S: no creature/GO starter (item/script/auto?)
+ 33512 Vignette: Lava-Gorged Goren              S: no creature/GO starter (item/script/auto?)
+ 33525 Treasure: Orc Couple                     S: no creature/GO starter (item/script/auto?)
+ 33531 Treasure: Fallen Ogre                    S: no creature/GO starter (item/script/auto?)
+ 33532 Treasure: Ogre Cache                     S: no creature/GO starter (item/script/auto?)
+ 33536 The Element of Demise                    S: no creature/GO starter (item/script/auto?)
+ 33536 The Element of Demise                    E: no ender
+ 33549 The Cost of Chaos                        S: no creature/GO starter (item/script/auto?)
+ 33649 Treasure: Torched Iron Horde Scout       S: no creature/GO starter (item/script/auto?)
+ 33816 Honor Has Its Rewards                    S: starter c76616 Farseer Drek'Thar has NO spawn
+ 33816 Honor Has Its Rewards                    E: ender c76616 Farseer Drek'Thar has NO spawn
+ 33843 Vignette: Broodmother Reeg'ak            S: no creature/GO starter (item/script/auto?)
+ 33914 Gut Guttra                               E: no ender
+ 33916 Treasure: Arena Master's Warhorn         S: no creature/GO starter (item/script/auto?)
+ 33918 Wanted: Grondo's Bounty                  S: no creature/GO starter (item/script/auto?)
+ 33921 Stolen Axes                              S: no creature/GO starter (item/script/auto?)
+ 33924 Saberon Matriarch                        S: no creature/GO starter (item/script/auto?)
+ 33925 Treasure: Frostwolf Cache 01             S: no creature/GO starter (item/script/auto?)
+ 33926 Treasure: Lagoon Pool                    S: no creature/GO starter (item/script/auto?)
+ 33930 Treasure: Saberon Stash                  S: no creature/GO starter (item/script/auto?)
+ 33932 Avoiding Starvation                      S: no creature/GO starter (item/script/auto?)
+ 33932 Avoiding Starvation                      E: no ender
+ 33933 Treasure: Deceptia's Smoldering Boots    S: no creature/GO starter (item/script/auto?)
+ 33938 Vignette: Ogre Primalist                 S: no creature/GO starter (item/script/auto?)
+ 33940 Treasure: Crag-Leaper's Cache            S: no creature/GO starter (item/script/auto?)
+ 33942 Treasure: Frostwolf Cache 02             S: no creature/GO starter (item/script/auto?)
+ 33943 Outrider Urukag                          S: no creature/GO starter (item/script/auto?)
+ 33945 Treasure: Frostwolf Cache 03             S: no creature/GO starter (item/script/auto?)
+ 33946 Treasure: Frostwolf Cache 04             S: no creature/GO starter (item/script/auto?)
+ 33947 Treasure: Grimfrost Cache                S: no creature/GO starter (item/script/auto?)
+ 33948 Treasure: Goren Leftovers                S: no creature/GO starter (item/script/auto?)
+ 33949 Treasure: Frostwolf Cache 07             S: no creature/GO starter (item/script/auto?)
+ 33952 The Hunting Party                        S: no creature/GO starter (item/script/auto?)
+ 33954 The Bloodmaul Scheme                     E: no ender
+ 33956 Missing Frostwolves                      S: no creature/GO starter (item/script/auto?)
+ 33956 Missing Frostwolves                      E: no ender
+ 33957 A Gift for Raa'la                        S: no creature/GO starter (item/script/auto?)
+ 33957 A Gift for Raa'la                        E: no ender
+ 33975 Treasure: Blasting Charges - Rubble A    S: no creature/GO starter (item/script/auto?)
+ 33989 Treasure: Blasting Charges - Cave A Cach S: no creature/GO starter (item/script/auto?)
+ 33990 Treasure: Blasting Charges - Rubble B    S: no creature/GO starter (item/script/auto?)
+ 33991 Treasure: Blasting Charges - Cave B Cach S: no creature/GO starter (item/script/auto?)
+ 33995 Treasure: Blasting Charges - Rubble C    S: no creature/GO starter (item/script/auto?)
+ 33996 Treasure: Blasting Charges - Cave C Cach S: no creature/GO starter (item/script/auto?)
+ 33997 Treasure: Blasting Charges - Rubble D    S: no creature/GO starter (item/script/auto?)
+ 33998 Treasure: Blasting Charges - Cave D Cach S: no creature/GO starter (item/script/auto?)
+ 34063 Enemies Above                            S: no creature/GO starter (item/script/auto?)
+ 34079 Mission Successful                       S: no creature/GO starter (item/script/auto?)
+ 34079 Mission Successful                       E: no ender
+ 34124 The Battle of Thunder Pass               E: ender c77485 Durotan has NO spawn
+ 34129 Vignette: Coldstomp                      S: no creature/GO starter (item/script/auto?)
+ 34130 Vignette: Giantstalker Hunting Party     S: no creature/GO starter (item/script/auto?)
+ 34131 Vignette: Coldtusk                       S: no creature/GO starter (item/script/auto?)
+ 34132 Vignette: Scout Goreseeker               S: no creature/GO starter (item/script/auto?)
+ 34133 Vignette: The Beater                     S: no creature/GO starter (item/script/auto?)
+ 34141 Frostboar Frenzy                         E: no ender
+ 34268 Task: Kill Wildlife                      S: no creature/GO starter (item/script/auto?)
+ 34268 Task: Kill Wildlife                      E: no ender
+ 34269 Task: Kill Wolf Boss                     S: no creature/GO starter (item/script/auto?)
+ 34269 Task: Kill Wolf Boss                     E: no ender
+ 34308 <UNUSED>                                 S: no creature/GO starter (item/script/auto?)
+ 34308 <UNUSED>                                 E: no ender
+ 34317 <UNUSED>                                 S: no creature/GO starter (item/script/auto?)
+ 34317 <UNUSED>                                 E: no ender
+ 34327 Bonus Objective: Kill Ogron              S: no creature/GO starter (item/script/auto?)
+ 34327 Bonus Objective: Kill Ogron              E: no ender
+ 34343 Bonus Objective: Kill Frostiron Magnaron S: no creature/GO starter (item/script/auto?)
+ 34343 Bonus Objective: Kill Frostiron Magnaron E: no ender
+ 34360 SHWAYDER TEST                            S: no creature/GO starter (item/script/auto?)
+ 34360 SHWAYDER TEST                            E: no ender
+ 34361 Vignette: The Bone Crawler               S: no creature/GO starter (item/script/auto?)
+ 34376 Ore Not to Be                            S: no creature/GO starter (item/script/auto?)
+ 34377 The Portal Home                          S: no creature/GO starter (item/script/auto?)
+ 34382 Vignette: Grand Warlock Duress           S: no creature/GO starter (item/script/auto?)
+ 34453 Tracking Event: Gazlowe Arrived          S: no creature/GO starter (item/script/auto?)
+ 34457 Bonus Objective: Ogron-Be-Gone           S: no creature/GO starter (item/script/auto?)
+ 34457 Bonus Objective: Ogron-Be-Gone           E: no ender
+ 34470 Vignette: Pale Gone Fishin'              S: no creature/GO starter (item/script/auto?)
+ 34473 Envoy's Log                              S: no creature/GO starter (item/script/auto?)
+ 34476 Vignette/Treasure: Frozen Treasure       S: no creature/GO starter (item/script/auto?)
+ 34477 Vignette: Cyclonic Fury                  S: no creature/GO starter (item/script/auto?)
+ 34497 Vignette: Breathless                     S: no creature/GO starter (item/script/auto?)
+ 34498 Vignette: Klikixx                        S: no creature/GO starter (item/script/auto?)
+ 34499 Bonus Objective: Kill Malevolent Breath  S: no creature/GO starter (item/script/auto?)
+ 34499 Bonus Objective: Kill Malevolent Breath  E: no ender
+ 34500 Bonus Objective: Kill Ogron              S: no creature/GO starter (item/script/auto?)
+ 34500 Bonus Objective: Kill Ogron              E: no ender
+ 34502 Bonus Objective: Kill Pale               S: no creature/GO starter (item/script/auto?)
+ 34502 Bonus Objective: Kill Pale               E: no ender
+ 34506 Bonus Objective: Kill Grimfrost Ogres    S: no creature/GO starter (item/script/auto?)
+ 34506 Bonus Objective: Kill Grimfrost Ogres    E: no ender
+ 34517 Vignette: Gargantuan Frostbeak           S: no creature/GO starter (item/script/auto?)
+ 34519 Vignette: Brotoculus                     S: no creature/GO starter (item/script/auto?)
+ 34522 Vignette: Ug'lok the Frozen              S: no creature/GO starter (item/script/auto?)
+ 34557 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 34559 Vignette: Yaga the Scarred               S: no creature/GO starter (item/script/auto?)
+ 34588 The Bounty of Bladespire                 S: no creature/GO starter (item/script/auto?)
+ 34589 TEST - Quest Objective Completion Effect S: no creature/GO starter (item/script/auto?)
+ 34589 TEST - Quest Objective Completion Effect E: no ender
+ 34641 Vignette/Treasure: Waterlogged Journal   S: no creature/GO starter (item/script/auto?)
+ 34642 Vignette/Treasure: Lucky Coin            S: no creature/GO starter (item/script/auto?)
+ 34647 Vignette/Treasure: Snow-Covered Strongbo S: no creature/GO starter (item/script/auto?)
+ 34648 Vignette/Treasure: Gnawed Bone           S: no creature/GO starter (item/script/auto?)
+ 34649 Vignette/Treasure: Smoldering True Iron  S: no creature/GO starter (item/script/auto?)
+ 34652 Vignette/Treasure: Savage Clam           S: no creature/GO starter (item/script/auto?)
+ 34708 Vignette: Jehil the Climber              S: no creature/GO starter (item/script/auto?)
+ 34713 Treasure: Gronnstalker's Cache           S: no creature/GO starter (item/script/auto?)
+ 34714 Frostfire Ridge: (RRP) - Treasure - Pale S: no creature/GO starter (item/script/auto?)
+ 34722 Durotan Been Askin' For Ya               S: no creature/GO starter (item/script/auto?)
+ 34730 Blood Oath of Lokra                      S: no creature/GO starter (item/script/auto?)
+ 34733 Services of Dagg                         S: starter c79492 Dagg has NO spawn
+ 34733 Services of Dagg                         E: ender c79492 Dagg has NO spawn
+ 34734 The Loyalty of Olin Umberhide            S: no creature/GO starter (item/script/auto?)
+ 34734 The Loyalty of Olin Umberhide            E: ender c79451 Olin Umberhide has NO spawn
+ 34825 Vignette: Gruuk                          S: no creature/GO starter (item/script/auto?)
+ 34839 Vignette: Skog                           S: no creature/GO starter (item/script/auto?)
+ 34841 Treasure: Ice-Covered Supplies           S: no creature/GO starter (item/script/auto?)
+ 34843 Vignette: Chillfang                      S: no creature/GO starter (item/script/auto?)
+ 34851 Vignette: Gruuk                          S: no creature/GO starter (item/script/auto?)
+ 34859 Vignette: No'losh                        S: no creature/GO starter (item/script/auto?)
+ 34865 Vignette: Skog                           S: no creature/GO starter (item/script/auto?)
+ 34907 Vignette/Treasure: Lagoon Pool/Giant Cla S: no creature/GO starter (item/script/auto?)
+ 34931 Treasure: Frostwolf Cache 04             S: no creature/GO starter (item/script/auto?)
+ 34936 Treasure: Lady Sena's Extra Stash        S: no creature/GO starter (item/script/auto?)
+ 34937 Treasure: Skaggit's Extra Stash          S: no creature/GO starter (item/script/auto?)
+ 34967 Treasure: Raided Loot                    S: no creature/GO starter (item/script/auto?)
+ 34968 Treasure: Ice-Covered Supplies           S: no creature/GO starter (item/script/auto?)
+ 35057 Vignette XP reward - Frostfire           E: no ender
+ 35251 The Bounty of Bladespire                 S: no creature/GO starter (item/script/auto?)
+ 35252 Chest Reward Tracking Quest              S: no creature/GO starter (item/script/auto?)
+ 35282 Treasure - Glowing Blue Mushroom         S: no creature/GO starter (item/script/auto?)
+ 35341 Defection of Gronnstalker Rokash         S: no creature/GO starter (item/script/auto?)
+ 35347 Treasure: Ogre Booty 000                 S: no creature/GO starter (item/script/auto?)
+ 35367 Treasure: Ogre Booty 001                 S: no creature/GO starter (item/script/auto?)
+ 35368 Treasure: Ogre Booty 002                 S: no creature/GO starter (item/script/auto?)
+ 35369 Treasure: Ogre Booty 003                 S: no creature/GO starter (item/script/auto?)
+ 35370 Treasure: Ogre Booty 004                 S: no creature/GO starter (item/script/auto?)
+ 35371 Treasure: Ogre Booty 005                 S: no creature/GO starter (item/script/auto?)
+ 35373 Treasure: Ogre Booty 006                 S: no creature/GO starter (item/script/auto?)
+ 35567 Treasure: Ogre Booty 007                 S: no creature/GO starter (item/script/auto?)
+ 35568 Treasure: Ogre Booty 008                 S: no creature/GO starter (item/script/auto?)
+ 35569 Treasure: Ogre Booty 009                 S: no creature/GO starter (item/script/auto?)
+ 35570 Treasure: Ogre Booty 010                 S: no creature/GO starter (item/script/auto?)
+ 35599 Vignette: Blade-Dancer Aeryx             S: no creature/GO starter (item/script/auto?)
+ 36053 Treasure: Unused Wood Pile               S: no creature/GO starter (item/script/auto?)
+ 36079 A Hero's Welcome                         S: no creature/GO starter (item/script/auto?)
+ 36137 Easing into Lumberjacking                S: starter c84247 Lumber Lord Oktron has NO spawn
+ 36137 Easing into Lumberjacking                E: ender c84247 Lumber Lord Oktron has NO spawn
+ 36138 Turning Timber into Profit               S: starter c84247 Lumber Lord Oktron has NO spawn
+ 36138 Turning Timber into Profit               E: ender c84247 Lumber Lord Oktron has NO spawn
+ 36142 Sharper Blades, Bigger Timber            S: starter c84247 Lumber Lord Oktron has NO spawn
+ 36142 Sharper Blades, Bigger Timber            E: ender c84247 Lumber Lord Oktron has NO spawn
+ 36182 Tree-i-cide                              S: starter c84247 Lumber Lord Oktron has NO spawn
+ 36182 Tree-i-cide                              E: ender c84247 Lumber Lord Oktron has NO spawn
+ 36211 6.0 Tanaan - Boots Bootstrap             S: no creature/GO starter (item/script/auto?)
+ 36212 6.0 Tanaan - Wrist Bootstrap             S: no creature/GO starter (item/script/auto?)
+ 36213 6.0 Tanaan - Ring Bootstrap              S: no creature/GO starter (item/script/auto?)
+ 36214 6.0 Tanaan - Hands Bootstrap             S: no creature/GO starter (item/script/auto?)
+ 36263 A Strengthened Bond                      S: no creature/GO starter (item/script/auto?)
+ 36296 Phylarch the Evergreen                   E: no ender
+ 36345 Breaking into the Trap Game              S: starter c85048 Fermier Lok'lub has NO spawn
+ 36345 Breaking into the Trap Game              E: ender c85048 Fermier Lok'lub has NO spawn
+ 36427 The Rise and Fall of Barov Industries: A E: ender c85379 Alexi Barov has NO spawn
+ 36429 The Rise and Fall of Barov Industries: W E: ender c85378 Weldon Barov has NO spawn
+ 36464 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 36465 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 36466 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 36467 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 36468 Tracking Quest: Treasure Map             S: no creature/GO starter (item/script/auto?)
+ 36542 Garrison Max-level Choice Reward Summary S: no creature/GO starter (item/script/auto?)
+ 36543 Garrison Max-level Choice Reward Summary S: no creature/GO starter (item/script/auto?)
+ 36544 Garrison Max-level Choice Reward Summary S: no creature/GO starter (item/script/auto?)
+ 36545 Garrison Max-level Choice Tracker: (GROU S: no creature/GO starter (item/script/auto?)
+ 36546 Garrison Max-level Choice Tracker: (GROU S: no creature/GO starter (item/script/auto?)
+ 36547 Garrison Max-level Choice Tracker: (GROU S: no creature/GO starter (item/script/auto?)
+ 36548 Garrison Max-level Choice Tracker: (PVP) S: no creature/GO starter (item/script/auto?)
+ 36549 Garrison Max-level Choice Tracker: Frost S: no creature/GO starter (item/script/auto?)
+ 36550 Garrison Max-level Choice Tracker: Frost S: no creature/GO starter (item/script/auto?)
+ 36551 Garrison Max-level Choice Tracker: Frost S: no creature/GO starter (item/script/auto?)
+ 36552 Garrison Max-level Choice Tracker: Gorgr S: no creature/GO starter (item/script/auto?)
+ 36553 Garrison Max-level Choice Tracker: Nagra S: no creature/GO starter (item/script/auto?)
+ 36554 Garrison Max-level Choice Tracker: Nagra S: no creature/GO starter (item/script/auto?)
+ 36555 Garrison Max-level Choice Tracker: Shado S: no creature/GO starter (item/script/auto?)
+ 36556 Garrison Max-level Choice Tracker: Shado S: no creature/GO starter (item/script/auto?)
+ 36557 Garrison Max-level Choice Tracker: Spire S: no creature/GO starter (item/script/auto?)
+ 36558 Garrison Max-level Choice Tracker: Spire S: no creature/GO starter (item/script/auto?)
+ 36559 Garrison Max-level Choice Tracker: Spire S: no creature/GO starter (item/script/auto?)
+ 36561 Garrison Max-level Choice Tracker: Talad S: no creature/GO starter (item/script/auto?)
+ 36663 Garrison Max-level Choice Tracker: ANY C S: no creature/GO starter (item/script/auto?)
+ 36665 Garrison Max-level Choice Tracker: ALL C S: no creature/GO starter (item/script/auto?)
+ 36874 Warlord of Draenor                       S: starter c86629 Raza'kul has NO spawn
+ 36874 Warlord of Draenor                       E: ender c86629 Raza'kul has NO spawn
+ 36889 Nemesis: Hunter - Hunted                 S: starter c86629 Raza'kul has NO spawn
+ 36889 Nemesis: Hunter - Hunted                 E: ender c86629 Raza'kul has NO spawn
+ 36890 Nemesis Flag, Human/Orc                  S: no creature/GO starter (item/script/auto?)
+ 36891 Nemesis Flag, Dwarf/Forsaken             S: no creature/GO starter (item/script/auto?)
+ 36892 Nemesis Flag, Gnome/Tauren               S: no creature/GO starter (item/script/auto?)
+ 36893 Nemesis Flag, Night Elf/Troll            S: no creature/GO starter (item/script/auto?)
+ 36894 Nemesis Flag, Draenei/Blood Elf          S: no creature/GO starter (item/script/auto?)
+ 36895 Nemesis Flag, Worgen/Goblin              S: no creature/GO starter (item/script/auto?)
+ 36896 Nemesis Flag, Pandaren (A/H)             S: no creature/GO starter (item/script/auto?)
+ 36897 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36897 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36912 Capturing a Clefthoof                    S: starter c86979 Tormak the Scarred has NO spawn
+ 36912 Capturing a Clefthoof                    E: ender c86979 Tormak the Scarred has NO spawn
+ 36916 Capturing a Clefthoof                    S: starter c86973 Keegan Firebeard has NO spawn
+ 36916 Capturing a Clefthoof                    S: starter c86974 Fanny Firebeard has NO spawn
+ 36916 Capturing a Clefthoof                    E: ender c86973 Keegan Firebeard has NO spawn
+ 36916 Capturing a Clefthoof                    E: ender c86974 Fanny Firebeard has NO spawn
+ 36921 Nemesis: Manslayer                       S: starter c86629 Raza'kul has NO spawn
+ 36921 Nemesis: Manslayer                       E: ender c86629 Raza'kul has NO spawn
+ 36922 zzzzTITLE TEST                           S: no creature/GO starter (item/script/auto?)
+ 36922 zzzzTITLE TEST                           E: no ender
+ 36923 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36923 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36924 Nemesis: Dwarfstalker                    S: starter c86629 Raza'kul has NO spawn
+ 36924 Nemesis: Dwarfstalker                    E: ender c86629 Raza'kul has NO spawn
+ 36925 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36925 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36926 Nemesis: Gnomebane                       S: starter c86629 Raza'kul has NO spawn
+ 36926 Nemesis: Gnomebane                       E: ender c86629 Raza'kul has NO spawn
+ 36927 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36927 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36928 Nemesis: Worgen Hunter                   S: starter c86629 Raza'kul has NO spawn
+ 36928 Nemesis: Worgen Hunter                   E: ender c86629 Raza'kul has NO spawn
+ 36929 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36929 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36930 Nemesis: Draenei Destroyer               S: starter c86629 Raza'kul has NO spawn
+ 36930 Nemesis: Draenei Destroyer               E: ender c86629 Raza'kul has NO spawn
+ 36931 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36931 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36932 Nemesis: Scourge of the Kaldorei         S: starter c86629 Raza'kul has NO spawn
+ 36932 Nemesis: Scourge of the Kaldorei         E: ender c86629 Raza'kul has NO spawn
+ 36933 Nemesis: Becoming Death                  S: starter c86629 Raza'kul has NO spawn
+ 36933 Nemesis: Becoming Death                  E: ender c86629 Raza'kul has NO spawn
+ 36934 Nemesis: Terror of the Tushui            S: starter c86629 Raza'kul has NO spawn
+ 36934 Nemesis: Terror of the Tushui            E: ender c86629 Raza'kul has NO spawn
+ 36956 Nemesis Flag, Human                      S: no creature/GO starter (item/script/auto?)
+ 36972 Talbuk Training: Rakkiri                 S: starter c86973 Keegan Firebeard has NO spawn
+ 36972 Talbuk Training: Rakkiri                 S: starter c86974 Fanny Firebeard has NO spawn
+ 36972 Talbuk Training: Rakkiri                 E: ender c86973 Keegan Firebeard has NO spawn
+ 36972 Talbuk Training: Rakkiri                 E: ender c86974 Fanny Firebeard has NO spawn
+ 36984 Clefthoof Training: Rakkiri              S: starter c86973 Keegan Firebeard has NO spawn
+ 36984 Clefthoof Training: Rakkiri              S: starter c86974 Fanny Firebeard has NO spawn
+ 36984 Clefthoof Training: Rakkiri              E: ender c86973 Keegan Firebeard has NO spawn
+ 36984 Clefthoof Training: Rakkiri              E: ender c86974 Fanny Firebeard has NO spawn
+ 37014 Auctioning for Parts                     S: starter c86806 Ancient Trading Mechanism has NO spawn
+ 37014 Auctioning for Parts                     E: ender c86806 Ancient Trading Mechanism has NO spawn
+ 37043 Scraps of Iron                           S: starter c79815 Grun'lek has NO spawn
+ 37043 Scraps of Iron                           E: ender c79815 Grun'lek has NO spawn
+ 37044 Unconventional Inventions                S: starter c85369 Vee has NO spawn
+ 37044 Unconventional Inventions                E: ender c85369 Vee has NO spawn
+ 37045 Salvaging the Situation                  S: starter c79857 Lumba the Crusher has NO spawn
+ 37045 Salvaging the Situation                  E: ender c79857 Lumba the Crusher has NO spawn
+ 37046 The Headhunter's Harvest                 S: starter c87305 Akanja has NO spawn
+ 37046 The Headhunter's Harvest                 E: ender c87305 Akanja has NO spawn
+ 37049 Clefthoof Training: Rakkiri              S: starter c86979 Tormak the Scarred has NO spawn
+ 37049 Clefthoof Training: Rakkiri              E: ender c86979 Tormak the Scarred has NO spawn
+ 37060 Lost in Transition                       S: starter c79862 Yorn Longhoof has NO spawn
+ 37060 Lost in Transition                       E: ender c79862 Yorn Longhoof has NO spawn
+ 37062 Tricks of the Trade                      S: starter c86803 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87112 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87113 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87114 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87115 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87116 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87117 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87118 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87119 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87120 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c87121 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      S: starter c91070 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c86803 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87112 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87113 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87114 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87115 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87116 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87117 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87118 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87119 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87120 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c87121 Fayla Fairfeather has NO spawn
+ 37062 Tricks of the Trade                      E: ender c91070 Fayla Fairfeather has NO spawn
+ 37088 Tricks of the Trade                      S: starter c87212 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87210 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87211 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87212 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87214 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87215 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87216 Trader Joseph has NO spawn
+ 37088 Tricks of the Trade                      E: ender c87217 Trader Joseph has NO spawn
+ 37092 Scraps of Iron                           S: starter c77377 Kristen Stoneforge has NO spawn
+ 37092 Scraps of Iron                           E: ender c77377 Kristen Stoneforge has NO spawn
+ 37094 Talbuk Training: Rakkiri                 S: starter c87242 Sage Paluna has NO spawn
+ 37094 Talbuk Training: Rakkiri                 E: ender c87242 Sage Paluna has NO spawn
+ 37119 The Headhunter's Harvest                 S: starter c84947 Lysa Serion has NO spawn
+ 37119 The Headhunter's Harvest                 E: ender c84947 Lysa Serion has NO spawn
+ 37121 The Black Claw                           S: starter c86974 Fanny Firebeard has NO spawn
+ 37121 The Black Claw                           E: ender c86974 Fanny Firebeard has NO spawn
+ 37544 Garrison Follower: Greatmother Geyah     S: no creature/GO starter (item/script/auto?)
+ 37545 Garrison Follower: Kal'gor the Honorable S: no creature/GO starter (item/script/auto?)
+ 37563 The Frostwolves Stand Ready              S: starter c88147 Makar Stonebinder has NO spawn
+ 37563 The Frostwolves Stand Ready              E: ender c88147 Makar Stonebinder has NO spawn
+ 37914 Treasure Contract: The Thunderlord Sage  S: starter c89793 Harrison Jones has NO spawn
+ 37914 Treasure Contract: The Thunderlord Sage  E: no ender
+ 37916 Gronnsbane: The Broken Spear             E: no ender
+ 37917 Gronnsbane: The Blessing of Fire         S: no creature/GO starter (item/script/auto?)
+ 37917 Gronnsbane: The Blessing of Fire         E: no ender
+ 37918 Gronnsbane: The Blessing of Frost        E: no ender
+ 37919 Gronnsbane: The Blessing of Beasts       S: no creature/GO starter (item/script/auto?)
+ 37995 Gronnsbane: The Blessing of Beasts       S: no creature/GO starter (item/script/auto?)
+
+## I - item objectives (live chance | uwow | LegionCore dump)
+ 32799 Task: Retrieve Scorpar Husk Fragme item 97729 x20: [NO START; NO ENDER] NO SOURCE  <-- 
+ 32800 Task: Retrieve Wooly Clefthoof Pel item 97730 x8: [NO START; no ender needed (auto-complete)] NO SOURCE  <-- 
+ 32801 Task: Retrieve Thunderlord Insigni item 97731 x15: [NO START; NO ENDER] NO SOURCE  <-- 
+ 32804 Articles of the Fallen             item 100899 x10: [offered+ended] 
+        go-loot 220621 GO [220621, 220622, 220623] (37 sp) -100 | -100 | -100.0
+ 32981 Only the Winner                    item 113101 x1: [offered+ended] 
+        npc 74598 Sky-Singer Strag (1 sp) -100 | -99.2296 | -99.2296
+ 33068 Task: Retrieve Thunderlord Armband item 102156 x10: [NO START; NO ENDER] NO SOURCE  <-- 
+ 33224 Task: Collect Ogre Queasine [FOR T item 104196 x10: [NO START; no ender needed (auto-complete)] 
+        go-loot 223199 GO [223199] (42 sp) 100 | 100 | 100.0
+ 33444 Eatercology                        item 102091 x10: [offered+ended] 
+        npc 72297 Icejaw Rockbiter (8 sp) -100 | -67.2931 | -67.2931
+        npc 72348 Burning Slagmaw (24 sp) -7.4891 | -7.4891 | -7.4891
+        npc 76905 Vicious Acidmaw (28 sp) -10 | -8.8797 | -8.8797
+        go-loot 237298 GO [] (0 sp) 25 | -22.2222 | -22.2222  <-- NO GO SPAWNED
+ 33449 Northwestern Medicine              item 106941 x20: [NO START; NO ENDER] NO SOURCE  <-- 
+ 33450 The Warlord's Guard                item 106943 x1: [offered+ended] 
+        npc 74704 Thunk (1 sp) -100 | -99.2955 | -99.2955
+ 33450 The Warlord's Guard                item 106944 x1: [offered+ended] 
+        npc 74707 Gullok (1 sp) -100 | -99.7278 | -99.7278
+ 33450 The Warlord's Guard                item 106942 x1: [offered+ended] 
+        npc 74706 Splorg (1 sp) -100 | -99.2433 | -99.2433
+ 33462 Thunderlord for a Day              item 101691 x5: [offered+ended] 
+        go-loot 48417 GO [223825, 221263] (20 sp) -100 | - | -
+ 33462 Thunderlord for a Day              item 101690 x5: [offered+ended] 
+        npc 72240 Thunderlord Crag-Leape (20 sp) -83 | -82.3704 | -82.3704
+        npc 72270 Thunderlord Grappler (18 sp) -85 | -84.2872 | -84.2872
+        npc 78765 Thunderlord Windreader (2 sp) -77 | -84.8015 | -84.8015
+ 33483 Mulverick's Plight                 item 107075 x1: [offered+ended] 
+        npc 72873 Slavemaster Turgall (1 sp) -100 | -97.08 | -97.08
+ 33483 Mulverick's Plight                 item 107066 x2: [offered+ended] 
+        npc 76706 Sootstained Taskmaster (8 sp) -83 | -56.5104 | -56.5104
+ 33546 Deeds Left Undone                  item 107361 x5: [offered+ended] 
+        go-loot 50946 GO [225681] (14 sp) 100 | - | -
+ 33838 Smeltcraft                         item 108492 x20: [offered+ended] 
+        go-loot 226872 GO [226872] (28 sp) 100 | - | -
+        go-loot 51463 GO [] (0 sp) -100 | - | -  <-- NO GO SPAWNED
+ 33921 Stolen Axes                        item 108734 x8: [NO START] NO SOURCE  <-- 
+ 33932 Avoiding Starvation                item 108741 x3: [NO START; NO ENDER] NO SOURCE  <-- 
+ 33954 The Bloodmaul Scheme               item 108746 x1: [start via item; end: quest ID in scripts only] NO SOURCE  <-- 
+ 33957 A Gift for Raa'la                  item 109566 x1: [NO START; NO ENDER] 
+        spell 156714 creates it, cast by NOTHING FOUND
+ 34067 A Collection of Coils              item 109055 x5: [start via item] 
+        npc 77106 Thunderlord Wrangler (15 sp) 79 | -78.4083 | -78.4083
+ 34069 Getting the Points                 item 109056 x5: [start via item] NO SOURCE  <-- 
+ 34072 Tar Get of Opportunity             item 109080 x5: [offered+ended] 
+        npc 77103 Black Tar (16 sp) -45.1047 | -45.1047 | -45.1047
+ 34093 Getting the Points                 item 109056 x5: [offered+ended] NO SOURCE  <-- 
+ 34230 Eye Need That                      item 109700 x1: [offered+ended] 
+        npc 73243 Ogzor the Necrothurge (1 sp) -92 | -99.7781 | -99.7781
+ 34264 A Collection of Coils              item 109055 x5: [offered+ended] 
+        npc 77106 Thunderlord Wrangler (15 sp) 79 | -78.4083 | -78.4083
+ 34268 Task: Kill Wildlife                item 110313 x5: [NO START; no ender needed (auto-complete)] NO SOURCE  <-- 
+ 34281 Out of the Chains                  item 110116 x1: [offered+ended] 
+        npc 78174 Nub the Torturer (1 sp) 100 | -54.3405 | -54.3405
+ 34285 Gearing Up                         item 110229 x1: [offered+ended] NO SOURCE  <-- 
+ 34285 Gearing Up                         item 110149 x1: [offered+ended] NO SOURCE  <-- 
+ 34285 Gearing Up                         item 110232 x1: [offered+ended] NO SOURCE  <-- 
+ 34291 Have a Heart                       item 110150 x1: [offered+ended] 
+        npc 73492 Fernus (1 sp) -98 | -97.5994 | -97.5994
+ 34314 Out of the Chains                  item 110664 x1: [offered+ended] 
+        npc 78778 Rugrum the Pit Boss (1 sp) 100 | -73.0516 | -73.0516
+ 34315 Gearing Up                         item 110606 x1: [offered+ended] 
+        go-loot 233005 GO [233005] (22 sp) -100 | - | -
+ 34315 Gearing Up                         item 110607 x1: [offered+ended] 
+        go-loot 233005 GO [233005] (22 sp) -100 | - | -
+ 34315 Gearing Up                         item 110608 x1: [offered+ended] 
+        go-loot 233005 GO [233005] (22 sp) -100 | - | -
+ 34321 Ashes Of The Past                  item 110438 x6: [offered+ended] 
+        npc 77991 Bloodmaul Brute (47 sp) -30 | -7.7765 | -7.7765
+        npc 77992 Bloodmaul Magma Shaper (27 sp) -34 | -16.1543 | -16.1543
+        npc 77993 Bloodmaul Taskmaster (16 sp) -16 | -2.8843 | -2.8843
+        npc 78578 Bloodmaul Geomancer (12 sp) -22 | -8.5971 | -8.5971
+        npc 78782 Bloodmaul Gladiator (4 sp) -18 | -1.3383 | -1.3383
+        npc 88459 Goramal (1 sp) 8 | -5.4182 | -5.4182
+        npc 77995 Bloodmaul Bonecrusher (9 sp) -10 | -2.9765 | -2.9765
+        npc 79014 Droghur the Impaler (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 79104 Ug'lok the Frozen (1 sp) -17 | -12.0438 | -12.0438
+ 34344 Lurkers                            item 110226 x8: [offered+ended] 
+        npc 78213 Snow Lurker (16 sp) -89 | -71.917 | -71.917
+        npc 78448 Ice Lurker (12 sp) -89 | -81.778 | -81.778
+        npc 80030 Engorged Ice Lurker (2 sp) -22.8261 | -22.8261 | -22.8261
+ 34345 Poulticide                         item 110227 x10: [offered+ended] 
+        go-loot 52377 GO [228991] (22 sp) -100 | - | -
+ 34346 Frosted Fury                       item 110228 x3: [offered+ended] 
+        npc 78214 Ice Fury (29 sp) -44 | -42.6263 | -42.6263
+ 34464 Mysterious Boots                   item 110469 x1: [offered+ended] NO SOURCE  <-- 
+ 34589 TEST - Quest Objective Completion  item 111043 x3: [NO START; NO ENDER] NO SOURCE  <-- 
+ 34960 The Land Provides                  item 112266 x30: [offered+ended] 
+        go-loot 231096 GO [231096] (7 sp) 100 | - | -
+ 35057 Vignette XP reward - Frostfire     item 109012 x1: [start via item; no ender needed (auto-complete)] NO SOURCE  <-- 
+ 35106 Avenge and Reclaim                 item 112655 x1: [offered+ended] 
+        npc 81243 Or'Nak (1 sp) -100 | -100 | -100.0
+ 36131 Proving Your Worth                 item 114625 x5: [offered+ended] NO SOURCE  <-- 
+ 36132 Anglin' In Our Garrison            item 114627 x1: [offered+ended] NO SOURCE  <-- 
+ 36137 Easing into Lumberjacking          item 114827 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 168647 creates it, cast by NOTHING FOUND
+ 36138 Turning Timber into Profit         item 114781 x10: [start via chain; end: quest ID in scripts only] 
+        spell 168523 creates it, cast by NOTHING FOUND
+        spell 168524 creates it, cast by NOTHING FOUND
+        spell 168525 creates it, cast by NOTHING FOUND
+        spell 168600 creates it, cast by NOTHING FOUND
+ 36141 Icespine Stingers                  item 114679 x4: [offered+ended] 
+        npc 80782 Icespine Stinger (19 sp) 22 | -22.5522 | -22.5522
+ 36142 Sharper Blades, Bigger Timber      item 114898 x1: [NO START; NO ENDER] 
+        spell 168942 creates it, cast by NOTHING FOUND
+ 36182 Tree-i-cide                        item 114899 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 168954 creates it, cast by NOTHING FOUND
+ 36205 The Fractured Hammer               item 114965 x1: [start via item; end: quest ID in scripts only] 
+        npc 74254 Dorogg the Ruthless (1 sp) 15.7895 | 15.7895 | 15.7895
+        go-loot 231977 GO [231977] (1 sp) 18.2692 | 18.2692 | 18.2692
+        MISSING IN LIVE: uwow npc 80719 Iron Smith (8 sp) 0.1338 | dump 0.1338  <-- MISSING
+        MISSING IN LIVE: uwow npc 84841 Iron Dockworker (4 sp) 0.3827 | dump 0.3827  <-- MISSING
+        MISSING IN LIVE: uwow npc 86607 Iron Flame Technician (6 sp) 0.1427 | dump 0.1427  <-- MISSING
+        MISSING IN LIVE: uwow npc 86609 Iron Warmaster (3 sp) 0.1729 | dump 0.1729  <-- MISSING
+        MISSING IN LIVE: uwow npc 87229 Iron Blood Mage (2 sp) 0.1802 | dump 0.1802  <-- MISSING
+        MISSING IN LIVE: uwow npc 84817 Thunderlord Spearhand (4 sp) 16.4835 | dump 16.4835  <-- MISSING
+        MISSING IN LIVE: uwow npc 90221 Rulkrik the Pillager (0 sp) 2.6253 | dump 2.6253  <-- MISSING
+ 36207 Waruk the Frostforger              item 114981 x1: [start via chain] NO SOURCE  <-- 
+ 36230 The Restless Spirit                item 114964 x1: [offered+ended] 
+        npc 84506 Kurgthuk the Merciless (1 sp) -67 | -74.889 | -74.889
+ 36230 The Restless Spirit                item 114977 x50: [offered+ended] NO SOURCE  <-- 
+ 36230 The Restless Spirit                item 114969 x1: [offered+ended] NO SOURCE  <-- 
+ 36238 Mending A Broken Heart             item 114988 x1: [hidden (auto-rewarded tracking flag)] NO SOURCE  <-- 
+ 36256 The Arakkoan Enchanter             item 115350 x1: [offered+ended] NO SOURCE  <-- 
+ 36260 Oru'kai's Scepter                  item 114990 x1: [offered+ended] 
+        spell 170149 creates it, cast by NOTHING FOUND
+ 36263 A Strengthened Bond                item 114988 x1: [start: quest ID in scripts only; end: quest ID in scripts only] NO SOURCE  <-- 
+ 36301 Trega's Tailoring Kit              item 114973 x1: [start via item] 
+        npc 74254 Dorogg the Ruthless (1 sp) 18.1959 | 18.1959 | 18.1959
+        npc 78365 Thunderlord Looter (0 sp) -1 | - | -  <-- NOT SPAWNED
+        go-loot 231977 GO [231977] (1 sp) 12.5 | 12.5 | 12.5
+        MISSING IN LIVE: uwow npc 78825 Thunderlord Beastmaste (5 sp) 1.2658 | dump 1.2658  <-- MISSING
+        MISSING IN LIVE: uwow npc 78960 Thunderlord Packleader (2 sp) 3.5088 | dump 3.5088  <-- MISSING
+ 36378 No Pressure, No Diamonds           item 115445 x3: [offered+ended] 
+        npc 79630 Lava Slime (16 sp) -32 | -33.0447 | -33.0447
+ 36378 No Pressure, No Diamonds           item 115461 x1: [offered+ended] 
+        npc 85185 Massive Lava Slime (1 sp) -96 | -96.4497 | -96.4497
+ 36417 From Their Cold Dead Hands         item 115590 x10: [offered+ended] 
+        npc 72752 Sootstained Slaver (8 sp) -35 | -19.435 | -19.435
+        npc 72833 Sootstained Enforcer (15 sp) -41 | -21.2685 | -21.2685
+        npc 72955 Grimfrost Drudge (25 sp) -11 | -0.4968 | -0.4968
+        npc 72967 Guttra Wolfchew (1 sp) -7 | -0.8141 | -0.8141
+        npc 72987 Grimfrost Lavaslinger (4 sp) -9 | -0.5813 | -0.5813
+        npc 73469 Bladespire Brute (20 sp) -4 | -2.5964 | -2.5964
+        npc 73490 Sootstained Mauler (6 sp) -40 | -22.7243 | -22.7243
+        npc 73555 Bladespire Chef (1 sp) -3 | -2.7764 | -2.7764
+        npc 73643 Grimfrost Dunescout (12 sp) -21 | -1.9849 | -1.9849
+        npc 73676 Bladespire Craftsman (0 sp) -31 | -22.8275 | -22.8275  <-- NOT SPAWNED
+        npc 73698 Sootstained Miner (11 sp) -25 | -10.792 | -10.792
+        npc 74704 Thunk (1 sp) -1 | -0.847 | -0.847
+        npc 74706 Splorg (1 sp) -1 | -0.7988 | -0.7988
+        npc 74707 Gullok (1 sp) -0.94 | -0.6636 | -0.6636
+        npc 74746 Bladespire Mauler (7 sp) -49 | -25.6818 | -25.6818
+        npc 76706 Sootstained Taskmaster (8 sp) -5 | -4.4886 | -4.4886
+        npc 79231 Gordunni Basher (4 sp) -0.17 | -0.0391 | -0.0391
+        npc 79234 Gordunni Cleaver (10 sp) -0.18 | -0.0408 | -0.0408
+        npc 80172 Bladespire Raider (24 sp) -22 | -15.1234 | -15.1234
+        npc 80283 Bladespire Lookout (10 sp) -25 | -16.7281 | -16.7281
+        npc 80292 Vizier Zulmork (1 sp) -0.23 | - | -
+        npc 80948 Sootstained Enforcer (1 sp) -42 | -23.0122 | -23.0122
+        npc 80949 Sootstained Mauler (1 sp) -40 | -19.1309 | -19.1309
+        npc 81764 Gordunni Warcrier (0 sp) -0.25 | -0.0561 | -0.0561  <-- NOT SPAWNED
+        npc 72873 Slavemaster Turgall (1 sp) -0.84 | -1.0315 | -1.0315
+        npc 73371 Bladespire Brute (17 sp) -5 | -6.1638 | -6.1638
+        npc 73373 Bladespire Mauler (13 sp) -6 | -5.4517 | -5.4517
+        npc 73470 Bladespire Mauler (9 sp) -3 | -2.1453 | -2.1453
+        npc 73763 Warlord Bult (1 sp) -6 | -4.983 | -4.983
+        npc 75057 Bladespire Boarbuster (14 sp) -4 | -4.5337 | -4.5337
+        npc 75240 Bladespire Boarbuster (34 sp) -6 | -4.8721 | -4.8721
+        npc 75819 Stonemaul Guard (23 sp) -0.16 | -0.0191 | -0.0191
+        npc 79623 Slave Hunter Krag (1 sp) -0.06 | -0.024 | -0.024
+        npc 79626 Slave Hunter Mol (2 sp) -0.07 | - | -
+        npc 80312 Grutush the Pillager (2 sp) -0.53 | -0.4467 | -0.4467
+        npc 79629 Stomper Kreego (1 sp) -0.02 | -0.0564 | -0.0564  <-- LOW vs references
+        npc 75835 Stonemaul Slaver (31 sp) -0.05 | -0.0058 | -0.0058
+        npc 72953 Grimfrost Wolfslayer (10 sp) -0.7153 | -0.7153 | -0.7153
+        npc 77020 Kor'gall (3 sp) -0.032 | -0.032 | -0.032
+        MISSING IN LIVE: uwow npc 73472 Bladespire Stonecaster (4 sp) -3.5035 | dump -3.5035  <-- MISSING
+        MISSING IN LIVE: uwow npc 74697 Bladespire Geomancer (2 sp) -2.6636 | dump -2.6636  <-- MISSING
+        MISSING IN LIVE: uwow npc 75241 Bladespire Goresnout (42 sp) -0.0461 | dump -0.0461  <-- MISSING
+        MISSING IN LIVE: uwow npc 75500 Bladespire Mauler (4 sp) -1.1893 | dump -1.1893  <-- MISSING
+        MISSING IN LIVE: uwow npc 76918 Primalist Mur'og (1 sp) -0.0706 | dump -0.0706  <-- MISSING
+        MISSING IN LIVE: uwow npc 77991 Bloodmaul Brute (47 sp) -0.0122 | dump -0.0122  <-- MISSING
+        MISSING IN LIVE: uwow npc 77993 Bloodmaul Taskmaster (16 sp) -0.0083 | dump -0.0083  <-- MISSING
+        MISSING IN LIVE: uwow npc 77992 Bloodmaul Magma Shaper (27 sp) -0.0049 | dump -0.0049  <-- MISSING
+        MISSING IN LIVE: uwow npc 79022 Gorian Gladiator (9 sp) -0.0572 | dump -0.0572  <-- MISSING
+        MISSING IN LIVE: uwow npc 79070 Gorian Cohort (20 sp) -0.0442 | dump -0.0442  <-- MISSING
+        MISSING IN LIVE: uwow npc 80174 Pack Boar (15 sp) -0.0956 | dump -0.0956  <-- MISSING
+        MISSING IN LIVE: uwow npc 87310 Drunken Scrapper (15 sp) -0.0165 | dump -0.0165  <-- MISSING
+        MISSING IN LIVE: uwow npc 90620 Felborn Enforcer (4 sp) -0.0011 | dump -0.0011  <-- MISSING
+        MISSING IN LIVE: uwow npc 79621 Slave Hunter Brol (1 sp) -0.024 | dump -0.024  <-- MISSING
+ 36475 Stealing the Declaration           item 116069 x1: [offered+ended] 
+        npc 76594 Master Siegesmith Urat (4 sp) -100 | - | -
+ 36475 Stealing the Declaration           item 116072 x1: [offered+ended] 
+        npc 76594 Master Siegesmith Urat (4 sp) -100 | - | -
+ 36516 Cut 'Em Out!                       item 116195 x4: [offered+ended] 
+        npc 72162 Wooly Clefthoof (34 sp) -100 | - | -
+ 36516 Cut 'Em Out!                       item 116351 x15: [offered+ended] 
+        npc 72162 Wooly Clefthoof (34 sp) -100 | - | -
+ 36874 Warlord of Draenor                 item 118043 x10: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 173417 creates it, cast by NOTHING FOUND
+        spell 173492 creates it, cast by NOTHING FOUND
+ 36897 Nemesis: Becoming Death            item 118116 x1: [NO START; NO ENDER] 
+        spell 173961 creates it, cast by NOTHING FOUND
+ 36923 Nemesis: Becoming Death            item 118119 x1: [NO START; NO ENDER] 
+        spell 173997 creates it, cast by NOTHING FOUND
+ 36925 Nemesis: Becoming Death            item 118117 x1: [NO START; NO ENDER] 
+        spell 173998 creates it, cast by NOTHING FOUND
+ 36927 Nemesis: Becoming Death            item 118121 x1: [NO START; NO ENDER] 
+        spell 174002 creates it, cast by NOTHING FOUND
+ 36929 Nemesis: Becoming Death            item 118122 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 173999 creates it, cast by NOTHING FOUND
+ 36931 Nemesis: Becoming Death            item 118118 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 173996 creates it, cast by NOTHING FOUND
+ 36933 Nemesis: Becoming Death            item 118120 x1: [NO START; NO ENDER] 
+        spell 174000 creates it, cast by NOTHING FOUND
+ 37014 Auctioning for Parts               item 118375 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 174418 creates it, cast by NOTHING FOUND
+ 37014 Auctioning for Parts               item 118376 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 174513 creates it, cast by NOTHING FOUND
+ 37014 Auctioning for Parts               item 118377 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 174515 creates it, cast by NOTHING FOUND
+ 37014 Auctioning for Parts               item 118378 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 174521 creates it, cast by NOTHING FOUND
+ 37014 Auctioning for Parts               item 118379 x1: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        spell 174522 creates it, cast by NOTHING FOUND
+ 37043 Scraps of Iron                     item 113681 x5: [NO START; NO ENDER] 
+        npc 85460 Grom'kar Deadeye (3 sp) 57 | 55.0152 | 55.0152
+        npc 85454 Grom'kar Bulwark (6 sp) 54 | 48.0732 | 48.0732
+        npc 84428 Iron Grunt (0 sp) 44 | 39.8691 | 39.8691  <-- NOT SPAWNED
+        npc 84429 Iron Shieldbearer (0 sp) 43 | 38.5798 | 38.5798  <-- NOT SPAWNED
+        npc 812367 Grimrail Technician (0 sp) 39 | - | -  <-- NOT SPAWNED
+        npc 812366 Grimrail Technician (0 sp) 39 | - | -  <-- NOT SPAWNED
+        npc 81236 Grimrail Technician (0 sp) 39 | 29.5154 | 29.5154  <-- NOT SPAWNED
+        npc 78223 Iron Berserker (3 sp) 39 | 44.2227 | 44.2227
+        npc 78195 Lieutenant O'rok (1 sp) 38 | 6.3081 | 6.3081
+        npc 85781 Grom'kar Grunt (21 sp) 38 | 35.1394 | 35.1394
+        npc 78197 Blackrock Guard (15 sp) 37 | 44.669 | 44.669
+        npc 77034 Black Iron Veteran (19 sp) 37 | 25.3996 | 25.3996
+        npc 77037 Black Iron Elite (4 sp) 36 | 27.1762 | 27.1762
+        npc 77035 Black Iron Dreadweaver (3 sp) 36 | 28.7011 | 28.7011
+        npc 581432 Grom'kar Technician (0 sp) 35 | - | -  <-- NOT SPAWNED
+        npc 81432 Grom'kar Technician (15 sp) 35 | 19.7426 | 19.7426
+        npc 76773 Black Iron Apprentice (7 sp) 35 | 23.161 | 23.161
+        npc 77036 Black Iron Summoner (3 sp) 35 | 29.778 | 29.778
+        npc 80678 Black Iron Flame Reave (4 sp) 35 | 25.2747 | 25.2747
+        npc 82418 Black Iron Rageguard (2 sp) 34 | 27.4911 | 27.4911
+        npc 86373 Ironwing Flamespitter (1 sp) 33 | - | -
+        npc 80649 Black Iron Wyrmcaller (5 sp) 33 | 25.8989 | 25.8989
+        npc 85459 Grom'kar Bulwark (8 sp) 33 | 46.5782 | 46.5782
+        npc 85775 Grom'kar Deadeye (19 sp) 31 | 27.7693 | 27.7693
+        npc 76176 Black Iron Berserker (8 sp) 31 | 23.5196 | 23.5196
+        npc 76101 Black Iron Engineer (2 sp) 31 | 24.2294 | 24.2294
+        npc 76100 Black Iron Alchemist (2 sp) 31 | 20.6814 | 20.6814
+        npc 76179 Black Iron Grunt (5 sp) 31 | 23.256 | 23.256
+        npc 79886 Iron Treasure Guardian (2 sp) 31 | 37.9909 | 37.9909
+        npc 79588 General Kull'krosh (1 sp) 29 | 34.8993 | 34.8993
+        npc 79584 Iron Arbalester (31 sp) 29 | 36.523 | 36.523
+        npc 85503 Grom'kar Siegebreaker (142 sp) 29 | 27.9976 | 27.9976
+        npc 76157 Black Iron Leadbelcher (7 sp) 28 | 21.8416 | 21.8416
+        npc 76151 Black Iron Warcaster (3 sp) 28 | 22.2145 | 22.2145
+        npc 85458 Grom'kar Punisher (13 sp) 28 | 42.983 | 42.983
+        npc 85457 Grom'kar Blademaster (4 sp) 28 | 44.5096 | 44.5096
+        npc 809356 Grom'kar Boomer (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 80935 Grom'kar Boomer (0 sp) 27 | 17.0363 | 17.0363  <-- NOT SPAWNED
+        npc 809355 Grom'kar Boomer (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 83390 Thunderlord Wrangler (7 sp) 27 | 18.854 | 18.854
+        npc 583390 Grom'kar Footsoldier (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 833900 Thunderlord Wrangler ( (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 833901 Thunderlord Wrangler ( (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 80684 Iron Horde Liaison (1 sp) 27 | 37.0943 | 37.0943
+        npc 75089 Grom'kar Shieldbearer (6 sp) 26 | 18.3969 | 18.3969
+        npc 82047 Grom'kar Grunt (6 sp) 25 | 19.0646 | 19.0646
+        npc 85456 Grom'kar Blademaster (8 sp) 25 | 39.6628 | 39.6628
+        npc 85455 Grom'kar Punisher (6 sp) 25 | 47.8178 | 47.8178
+        npc 85450 Grom'kar Deadeye (16 sp) 25 | 46.1331 | 46.1331
+        npc 77033 Black Iron Siegebreake (4 sp) 24 | 12.0743 | 12.0743
+        npc 79581 Iron Guard (55 sp) 22 | 36.9771 | 36.9771
+        npc 277042 Sargerei Defender (2) (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 77042 Sargerei Defender (0 sp) 20 | 10.2821 | 10.2821  <-- NOT SPAWNED
+        npc 80303 Grom'kar Peon (16 sp) 20 | 21.1864 | 21.1864
+        npc 825901 Grimrail Scout (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 82590 Grimrail Scout (0 sp) 20 | 19.5799 | 19.5799  <-- NOT SPAWNED
+        npc 825900 Grimrail Scout (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 278735 Zar'shuul (2) (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 78735 Zar'shuul (1 sp) 20 | - | -
+        npc 584520 Pitwarden Gwarnok (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 845201 Pitwarden Gwarnok (2) (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 84520 Pitwarden Gwarnok (1 sp) 19 | 18.6577 | 18.6577
+        npc 845200 Pitwarden Gwarnok (1) (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 75091 Grom'kar Grunt (39 sp) 18 | 16.6369 | 16.6369
+        npc 76413 Orebender Gor'ashan (1 sp) 17 | 21.9845 | 21.9845
+        npc 276413 Tord-minerai Gor'ashan (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 83774 Gronnslaver Raz (1 sp) 17 | 15.6532 | 15.6532
+        npc 83025 Grom'kar Battlemaster (4 sp) 17 | 21.2375 | 21.2375
+        npc 583025 Grom'kar Footsoldier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 81603 Champion Druna (1 sp) 17 | 23.4388 | 23.4388
+        npc 581603 Champion Druna (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 814077 Grimrail Bombardier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 814078 Grimrail Bombardier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 81407 Grimrail Bombardier (0 sp) 17 | 15.2359 | 15.2359  <-- NOT SPAWNED
+        npc 80719 Iron Smith (8 sp) 16 | 20.5046 | 20.5046
+        npc 1780719 Iron Smith (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 76599 Black Iron Groundshake (2 sp) 16 | 10.2254 | 10.2254
+        npc 88163 Grom'kar Cinderseer (0 sp) 16 | 16.0604 | 16.0604  <-- NOT SPAWNED
+        npc 881633 Grom'kar Cinderseer (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 881634 Grom'kar Cinderseer (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 586526 Grom'kar Chainmaster (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 86526 Grom'kar Chainmaster (3 sp) 16 | 23.1967 | 23.1967
+        npc 83028 Grom'kar Dead Eye (6 sp) 16 | 19.3328 | 19.3328
+        npc 583028 Grom'kar Dead Eye (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 79912 Commander Tharbek (1 sp) 15 | 23.7029 | 23.7029
+        npc 279912 Commandant Tharbek (2) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 586809 Grom'kar Incinerator (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 86809 Grom'kar Incinerator (5 sp) 15 | 19.1201 | 19.1201
+        npc 81235 Grimrail Laborer (0 sp) 15 | 16.7444 | 16.7444  <-- NOT SPAWNED
+        npc 812355 Grimrail Laborer (1) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 812356 Grimrail Laborer (2) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 80938 Grom'kar Hulk (0 sp) 15 | 17.0878 | 17.0878  <-- NOT SPAWNED
+        npc 809388 Grom'kar Hulk (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 809389 Grom'kar Hulk (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 86543 Murdor the Drunk (1 sp) 15 | 27.8195 | 27.8195
+        npc 80964 Iron Cannoneer (3 sp) 14 | 28.0352 | 28.0352  <-- LOW vs references
+        npc 74890 Iron Grunt (23 sp) 14 | - | -
+        npc 80676 Iron Flametwister (8 sp) 13 | 11.7647 | 11.7647
+        npc 1780676 Iron Flametwister (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 78832 Grom'kar Man-at-Arms (0 sp) 13 | 17.4303 | 17.4303  <-- NOT SPAWNED
+        npc 1778832 Grom'kar Man-at-Arms (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 76935 Black Iron Drake-Keepe (7 sp) 13 | 9.4429 | 9.4429
+        npc 825799 Grom'kar Far Seer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 825800 Grom'kar Far Seer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 82579 Grom'kar Far Seer (0 sp) 13 | 20.7675 | 20.7675  <-- NOT SPAWNED
+        npc 812123 Grimrail Overseer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 812122 Grimrail Overseer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 81212 Grimrail Overseer (0 sp) 13 | 18.3948 | 18.3948  <-- NOT SPAWNED
+        npc 809400 Iron Infantry (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 80940 Iron Infantry (0 sp) 13 | 18.6791 | 18.6791  <-- NOT SPAWNED
+        npc 809401 Iron Infantry (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 80937 Grom'kar Gunner (0 sp) 13 | 17.5679 | 17.5679  <-- NOT SPAWNED
+        npc 809378 Grom'kar Gunner (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 809377 Grom'kar Gunner (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 85997 Grom'kar Footsoldier (39 sp) 12 | 12.9378 | 12.9378
+        npc 859977 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 85973 Grom'kar Deadeye (15 sp) 12 | 13.5273 | 13.5273
+        npc 77944 Grom'kar Shocktrooper (27 sp) 12 | 12.5452 | 12.5452
+        npc 77940 Grom'kar Enforcer (27 sp) 12 | 13.3204 | 13.3204
+        npc 77945 Grom'kar Warforger (17 sp) 12 | 12.8754 | 12.8754
+        npc 812833 Grom'kar Footsoldier ( (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 581283 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 81283 Grom'kar Footsoldier (12 sp) 12 | 18.4772 | 18.4772
+        npc 812834 Grom'kar Footsoldier ( (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 81279 Grom'kar Footsoldier (0 sp) 12 | 27.2877 | 27.2877  <-- NOT SPAWNED
+        npc 581279 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 583026 Siegemaster Olugar (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 83026 Siegemaster Olugar (1 sp) 11 | 19.5235 | 19.5235
+        npc 77812 Sargerei Soulbinder (1 sp) 11 | 9.9774 | 9.9774
+        npc 277812 Lieuse dǽ�?��?�ǟ��me s (0 sp) 11 | - | -  <-- NOT SPAWNED
+        creature-loot 76446 (no creature uses this lootid)
+        npc 80313 Peon (19 sp) 11 | 16.5192 | 16.5192
+        npc 76585 Ragewing the Untamed (1 sp) 10 | 21.7112 | 21.7112  <-- LOW vs references
+        npc 276585 Ragevolǟ��e l'Indompta (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 75786 Roltall (1 sp) 10 | 18.7096 | 18.7096
+        npc 275786 Roltall (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 875786 Roltall (8) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 74787 Slave Watcher Crushto (1 sp) 10 | 19.1473 | 19.1473
+        npc 274787 Surveillant des esclav (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 874787 Surveillant des esclav (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 74475 Magmolatus (1 sp) 10 | 18.4475 | 18.4475
+        npc 274475 Magmolatus (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 874475 Magmolatus (8) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 278437 Gul'kosh (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 78437 Gul'kosh (1 sp) 10 | 8.4516 | 8.4516
+        npc 75814 Bloodmaul Earthbreaker (1 sp) 10 | 3.4286 | 3.4286
+        npc 75986 Ketya Shrediron (1 sp) 10 | 16 | 16.0
+        npc 75752 Grom'kar Grimshot (23 sp) 10 | 15.7494 | 15.7494
+        npc 81197 Iron Raider (1 sp) 10 | 21.562 | 21.562  <-- LOW vs references
+        npc 1781197 Iron Raider (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 583762 Grom'kar Deck-Hand (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 83762 Grom'kar Deck-Hand (6 sp) 9 | 22.4523 | 22.4523  <-- LOW vs references
+        npc 77131 Sargerei Spirit-Tender (1 sp) 9 | 8.3213 | 8.3213
+        npc 277131 Sargerei Spirit-Tender (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 75753 Grom'kar Shadowblade (28 sp) 9 | 14.6883 | 14.6883
+        npc 78409 Assistant Fexfuse (1 sp) 9 | 5.207 | 5.207
+        npc 76021 Kyrak (1 sp) 8 | 16.0069 | 16.0069  <-- LOW vs references
+        npc 276021 Kyrak (2) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 76696 Emberscale Adolescent (4 sp) 8 | 7.7351 | 7.7351
+        npc 840289 Siegemaster Rokra (2) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 584028 Siegemaster Rokra (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 84028 Siegemaster Rokra (1 sp) 8 | 27.5498 | 27.5498  <-- LOW vs references
+        npc 840288 Siegemaster Rokra (1) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 583765 Grom'kar Footsoldier (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 83765 Grom'kar Footsoldier (11 sp) 8 | 7.7973 | 7.7973
+        creature-loot 77700 (no creature uses this lootid)
+        creature-loot 75713 (no creature uses this lootid)
+        creature-loot 75506 (no creature uses this lootid)
+        npc 78148 Darktide Pilferer (48 sp) 8 | 18.0353 | 18.0353  <-- LOW vs references
+        npc 276177 Soulbinder Nyami (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 275927 Azzakel (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 76694 Emberscale Whelpling (41 sp) 7 | 4.5666 | 4.5666
+        npc 79545 Nitrogg Thundertower (0 sp) 7 | 23.6409 | 23.6409  <-- NOT SPAWNED
+        npc 795455 Nitrogg Thundertower (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 795456 Nitrogg Thundertower (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 77935 Sargerei Warden (0 sp) 7 | 9.0957 | 9.0957  <-- NOT SPAWNED
+        npc 277935 Sargerei Warden (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 81254 Captain Brak (1 sp) 7 | 17.8218 | 17.8218  <-- LOW vs references
+        npc 86551 Gokrum Wolfgrinder (1 sp) 7 | 15.6764 | 15.6764  <-- LOW vs references
+        npc 75745 Warsong Overseer (7 sp) 7 | 18.0158 | 18.0158  <-- LOW vs references
+        npc 80816 Ahri'ok Dugru (1 sp) 7 | 16.9371 | 16.9371  <-- LOW vs references
+        npc 81305 Fleshrender Nok'gar (0 sp) 7 | 14.495 | 14.495  <-- NOT SPAWNED
+        npc 581305 Fleshrender Nok'gar (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 79852 Oshir (1 sp) 7 | 17.4142 | 17.4142  <-- LOW vs references
+        npc 83612 Skulloc (1 sp) 7 | 10.185 | 10.185
+        npc 77130 Sargerei Ritualist (3 sp) 6 | 8.7917 | 8.7917
+        npc 277130 Sargerei Ritualist (0 sp) 6 | - | -  <-- NOT SPAWNED
+        npc 77684 Ra'tok the Hammer (1 sp) 6 | 7.7626 | 7.7626
+        npc 81704 Grom'kar Lieutenant (1 sp) 6 | 9.2033 | 9.2033
+        npc 78999 Darktide Engineer (18 sp) 6 | 11.0399 | 11.0399
+        npc 78339 Darktide Engineer (11 sp) 6 | 10.3204 | 10.3204
+        npc 78231 Grom'kar Crippler (6 sp) 5 | 6.8313 | 6.8313
+        npc 77180 Emberscale Ironflight (3 sp) 5 | 5.3907 | 5.3907
+        npc 76018 Drakonid Monstrosity (2 sp) 5 | 3.3189 | 3.3189
+        npc 77133 Sargerei Hoplite (3 sp) 5 | 9.9287 | 9.9287
+        npc 277133 Sargerei Hoplite (0 sp) 5 | - | -  <-- NOT SPAWNED
+        npc 77132 Sargerei Zealot (3 sp) 5 | 8.8563 | 8.8563
+        npc 277132 Sargerei Zealot (0 sp) 5 | - | -  <-- NOT SPAWNED
+        npc 75358 Arnokk the Burner (5 sp) 5 | 11.6071 | 11.6071  <-- LOW vs references
+        npc 77147 Iron Thunderguard (20 sp) 5 | 8.3709 | 8.3709
+        npc 75749 Grom'kar Deadeye (24 sp) 5 | 10.2866 | 10.2866  <-- LOW vs references
+        npc 75747 Grom'kar Vanguard (18 sp) 5 | 9.9878 | 9.9878
+        npc 85088 Iron Looter (1 sp) 5 | 6.0071 | 6.0071
+        npc 76314 Sentry Cannon (9 sp) 5 | 3.7123 | 3.7123
+        npc 76181 Ragemaw Worg (4 sp) 5 | 4.1349 | 4.1349
+        npc 279511 Blazing Trickster (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 79511 Blazing Trickster (6 sp) 4 | 2.2615 | 2.2615
+        npc 77927 Son of the Beast (1 sp) 4 | 2.7163 | 2.7163
+        npc 84431 Greldrok the Cunning (1 sp) 4 | 3.3826 | 3.3826
+        npc 819833 Verdant Mandragora (1) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 81983 Verdant Mandragora (1 sp) 4 | 3.2405 | 3.2405
+        npc 819834 Verdant Mandragora (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 77816 Borka the Brute (0 sp) 4 | 21.8189 | 21.8189  <-- NOT SPAWNED
+        npc 277134 Sargerei Cleric (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 77134 Sargerei Cleric (1 sp) 4 | 5.4841 | 5.4841
+        creature-loot 76595 (no creature uses this lootid)
+        creature-loot 76104 (no creature uses this lootid)
+        npc 75210 Bloodmaul Warder (5 sp) 4 | 8.2588 | 8.2588  <-- LOW vs references
+        npc 75193 Bloodmaul Overseer (5 sp) 4 | 8.3309 | 8.3309  <-- LOW vs references
+        npc 78973 Razz Ricketroz (1 sp) 4 | 10.6639 | 10.6639  <-- LOW vs references
+        npc 77120 Warlord Zaela (3 sp) 3 | 12.4685 | 12.4685  <-- LOW vs references
+        npc 277120 Seigneur de guerre Zae (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 75194 Gnasher (1 sp) 3 | 0.4119 | 0.4119
+        npc 74790 Gug'rokk (1 sp) 3 | 9.0654 | 9.0654  <-- LOW vs references
+        npc 274790 Gugrokk (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 874790 Gugrokk (8) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 83389 Ironwing Flamespitter (4 sp) 3 | 2.1434 | 2.1434
+        npc 583389 Grom'kar Footsoldier (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 80524 Underseer Bloodmane (1 sp) 3 | 2.0088 | 2.0088
+        npc 84978 Bloodmaul Enforcer (8 sp) 3 | 6.3525 | 6.3525  <-- LOW vs references
+        npc 847677 Twisted Abomination (1 (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 84767 Twisted Abomination (7 sp) 3 | 3.8054 | 3.8054
+        npc 847678 Twisted Abomination (2 (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 81864 Dreadpetal (111 sp) 3 | 4.1773 | 4.1773
+        npc 281864 Dreadpetal (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 81767 Bloodmaul Flamespeaker (4 sp) 3 | 9.9635 | 9.9635  <-- LOW vs references
+        npc 81750 Bloodmaul Ogron (3 sp) 3 | 14.2011 | 14.2011  <-- LOW vs references
+        npc 800056 Skylord Tovra (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 800055 Skylord Tovra (1) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 80005 Skylord Tovra (0 sp) 3 | 10.9104 | 10.9104  <-- NOT SPAWNED
+        npc 276263 Sargerei Magus (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 500637 Sargerei Magus (1) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 500638 Sargerei Magus (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 76263 Sargerei Magus (0 sp) 3 | 9.7283 | 9.7283  <-- NOT SPAWNED
+        npc 75198 Bloodmaul Geomancer (5 sp) 3 | 8.239 | 8.239  <-- LOW vs references
+        npc 75191 Bloodmaul Slaver (16 sp) 3 | 5.9927 | 5.9927
+        npc 74349 Bloodmaul Magma Binder (3 sp) 3 | 6.2204 | 6.2204  <-- LOW vs references
+        npc 86106 Iron Cannoneer (4 sp) 3 | 22.1621 | 22.1621  <-- LOW vs references
+        npc 85822 Iron Cannoneer (5 sp) 3 | 19.0154 | 19.0154  <-- LOW vs references
+        npc 77024 Grom'kar Vanguard (41 sp) 3 | 12.6823 | 12.6823  <-- LOW vs references
+        npc 77023 Grom'kar Deadeye (39 sp) 3 | 13.0077 | 13.0077  <-- LOW vs references
+        npc 77561 Dr. Gloom (1 sp) 2 | 1.642 | 1.642
+        npc 84989 Infested Icecaller (4 sp) 2 | 1.8658 | 1.8658
+        npc 849900 Infested Icecaller (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 849899 Infested Icecaller (1) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 284989 Infested Icecaller (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 84957 Putrid Pyromancer (3 sp) 2 | 2.3673 | 2.3673
+        npc 849577 Putrid Pyromancer (1) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 849578 Putrid Pyromancer (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81985 Everbloom Tender (7 sp) 2 | 2.9188 | 2.9188
+        npc 819845 Gnarlroot (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81984 Gnarlroot (1 sp) 2 | 4.3382 | 4.3382  <-- LOW vs references
+        npc 81820 Everbloom Mender (8 sp) 2 | 3.1283 | 3.1283
+        npc 818190 Everbloom Naturalist ( (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 818191 Everbloom Naturalist ( (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81819 Everbloom Naturalist (16 sp) 2 | 3.1556 | 3.1556
+        npc 281819 Everbloom Naturalist (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 79510 Cackling Pyromaniac (12 sp) 2 | 2.4572 | 2.4572
+        npc 279510 Cackling Pyromaniac (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 79508 Felborne Abyssal (0 sp) 2 | 2.0948 | 2.0948  <-- NOT SPAWNED
+        creature-loot 75979 (no creature uses this lootid)
+        creature-loot 75715 (no creature uses this lootid)
+        creature-loot 75652 (no creature uses this lootid)
+        creature-loot 75459 (no creature uses this lootid)
+        creature-loot 75451 (no creature uses this lootid)
+        npc 75272 Bloodmaul Ogre Mage (5 sp) 2 | 7.4194 | 7.4194  <-- LOW vs references
+        npc 86108 Iron Siegecaller (1 sp) 2 | 11.25 | 11.25  <-- LOW vs references
+        npc 84886 Iron Lookout (2 sp) 2 | 8.046 | 8.046  <-- LOW vs references
+        npc 77529 Yazheera the Incinerat (1 sp) 1 | 1.2682 | 1.2682
+        npc 77526 Scout Goreseeker (1 sp) 1 | 1.7124 | 1.7124
+        npc 863723 Melded Berserker (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 863722 Melded Berserker (1) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 86372 Melded Berserker (4 sp) 1 | 3.1757 | 3.1757  <-- LOW vs references
+        npc 852322 Infested Venomfang (1) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 85232 Infested Venomfang (1 sp) 1 | 1.4274 | 1.4274
+        npc 852323 Infested Venomfang (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 583392 Grom'kar Footsoldier (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 83392 Rampaging Clefthoof (4 sp) 1 | 1.8821 | 1.8821
+        npc 79507 Felguard (4 sp) 1 | 2.5675 | 2.5675  <-- LOW vs references
+        npc 279507 Felguard (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 278728 Shaadum (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 78728 Shaadum (1 sp) 1 | 2.439 | 2.439  <-- LOW vs references
+        npc 75794 Burning Blademaster (15 sp) 1 | 1.9288 | 1.9288
+        npc 84944 Iron Horde Scout (8 sp) 1 | 10.585 | 10.585  <-- LOW vs references
+        npc 74892 Iron Boltblaster (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 80552 Grom'kar Siegesmith (10 sp) 0.97 | 2.0569 | 2.0569  <-- LOW vs references
+        npc 72362 Ku'targ the Voidseer (1 sp) 0.84 | 1.124 | 1.124
+        npc 84990 Addled Arcanomancer (4 sp) 0.74 | 1.8199 | 1.8199  <-- LOW vs references
+        npc 84506 Kurgthuk the Merciless (1 sp) 0.67 | 4.4705 | 4.4705  <-- LOW vs references
+        npc 86499 Iron Warden (3 sp) 0.63 | 1.0357 | 1.0357
+        npc 75209 Molten Earth Elemental (2 sp) 0.61 | 2.0159 | 2.0159  <-- LOW vs references
+        npc 77047 Fireblade Invoker (9 sp) 0.61 | 1.7125 | 1.7125  <-- LOW vs references
+        npc 85136 Hulking Brute (4 sp) 0.52 | 1.1107 | 1.1107  <-- LOW vs references
+        npc 75211 Magma Lord (1 sp) 0.52 | 1.7019 | 1.7019  <-- LOW vs references
+        npc 85128 Iron Bloodburner (2 sp) 0.47 | 1.0355 | 1.0355  <-- LOW vs references
+        npc 75820 Vengeful Magma Element (3 sp) 0.42 | 1.5433 | 1.5433  <-- LOW vs references
+        npc 86528 Iron Deadshot (7 sp) 0.41 | 1.0206 | 1.0206  <-- LOW vs references
+        npc 75406 Slagna (1 sp) 0.41 | 1.7441 | 1.7441  <-- LOW vs references
+        npc 86536 Iron Bulwark (14 sp) 0.36 | 0.8912 | 0.8912  <-- LOW vs references
+        npc 85127 Iron Cauterizer (5 sp) 0.33 | 0.878 | 0.878  <-- LOW vs references
+        npc 85124 Iron Enforcer (4 sp) 0.31 | 0.9208 | 0.9208  <-- LOW vs references
+        npc 75043 Karnoth (0 sp) 0.2 | 0.1086 | 0.1086  <-- NOT SPAWNED
+        npc 76097 Solar Familiar (2 sp) 0.09 | 0.2075 | 0.2075  <-- LOW vs references
+        npc 276097 Solar Familiar (2) (0 sp) 0.09 | - | -  <-- NOT SPAWNED
+        npc 876097 Solar Familiar (8) (0 sp) 0.09 | - | -  <-- NOT SPAWNED
+        npc 76102 Air Familiar (1 sp) 0.56 | 0.0374 | 0.0374
+        npc 276102 Air Familiar (2) (0 sp) 0.56 | - | -  <-- NOT SPAWNED
+        npc 876102 Air Familiar (8) (0 sp) 0.56 | - | -  <-- NOT SPAWNED
+        npc 76145 Grand Defense Construc (1 sp) 2 | 1.5096 | 1.5096
+        npc 77559 Solar Magnifier (2 sp) 3 | 1.5384 | 1.5384
+        npc 277559 Solar Magnifier (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 877559 Solar Magnifier (8) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 76087 Defense Construct (1 sp) 4 | 2.3282 | 2.3282
+        npc 276087 Defense Construct (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 876087 Defense Construct (8) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 79463 Radiant Supernova (1 sp) 6 | 4.2301 | 4.2301
+        npc 79467 Adept of the Dawn (3 sp) 7 | 5.1429 | 5.1429
+        npc 279467 Adept of the Dawn (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 879467 Adept of the Dawn (8) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 78933 Herald of Sunrise (1 sp) 7 | 4.6681 | 4.6681
+        npc 278933 Herald of Sunrise (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 878933 Herald of Sunrise (8) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 78932 Driving Gale-Caller (3 sp) 7 | 5.9733 | 5.9733
+        npc 278932 Driving Gale-Caller (2 (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 878932 Driving Gale-Caller (8 (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 79469 Whirling Dervish (2 sp) 8 | 5.2533 | 5.2533
+        npc 76132 Soaring Chakram Master (4 sp) 8 | 4.9812 | 4.9812
+        npc 276132 Soaring Chrakram Maste (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 876132 Soaring Chrakram Maste (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 79466 Initiate of the Rising (3 sp) 9 | 7.0717 | 7.0717
+        npc 79303 Adorned Bladetalon (3 sp) 9 | 6.6416 | 6.6416
+        npc 279303 Adorned Bladetalon (2) (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 879303 Adorned Bladetalon (8) (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 76205 Blooded Bladefeather (2 sp) 9 | 4.85 | 4.85
+        npc 276205 Blooded Bladefeather ( (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 876205 Blooded Bladefeather ( (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 76116 Diving Chakram Spinner (3 sp) 9 | 6.7389 | 6.7389
+        npc 276116 Diving Chakram Spinner (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 876116 Diving Chakram Spinner (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 79462 Blinding Solar Flare (2 sp) 10 | 6.0051 | 6.0051
+        npc 279462 Blinding Solar Flare ( (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 879462 Blinding Solar Flare ( (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 76154 Skyreach Raven Whisper (1 sp) 10 | 6.0253 | 6.0253
+        npc 276154 Skyreach Raven Whisper (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 876154 Skyreach Raven Whisper (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 77605 Whirling Dervish (1 sp) 11 | 6.5337 | 6.5337
+        npc 277605 Whirling Dervish (2) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 877605 Whirling Dervish (8) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 75975 Skyreach Overlord (1 sp) 11 | 7.2015 | 7.2015
+        npc 275975 Skyreach Overlord (2) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 875975 Skyreach Overlord (8) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 76376 Skyreach Arcanologist (1 sp) 12 | 20.0812 | 20.0812
+        npc 276376 Skyreach Arcanologist  (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 876376 Skyreach Arcanologist  (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 87448 Ironworker (18 sp) -8 | 19.3041 | 19.3041  <-- LOW vs references
+        npc 1787448 Ironworker (0 sp) -8 | - | -  <-- NOT SPAWNED
+        go-loot 234164 GO [234164] (0 sp) -2.755 | -2.755 | -2.755  <-- NO GO SPAWNED
+        go-loot 234165 GO [234165] (0 sp) -15.9316 | -15.9316 | -15.9316  <-- NO GO SPAWNED
+        MISSING IN LIVE: uwow npc 75426 Bloodmaul Overseer (1 sp) 8.098 | dump 8.098  <-- MISSING
+        MISSING IN LIVE: uwow npc 75459 Plagued Bat (31 sp) 3.5305 | dump 3.5305  <-- MISSING
+        MISSING IN LIVE: uwow npc 75452 Bonemaw (1 sp) 17.4303 | dump 17.4303  <-- MISSING
+        MISSING IN LIVE: uwow npc 75451 Defiled Spirit (12 sp) 2.8436 | dump 2.8436  <-- MISSING
+        MISSING IN LIVE: uwow npc 75506 Shadowmoon Loyalist (7 sp) 8.2343 | dump 8.2343  <-- MISSING
+        MISSING IN LIVE: uwow npc 75509 Sadana Bloodfury (1 sp) 21.3393 | dump 21.3393  <-- MISSING
+        MISSING IN LIVE: uwow npc 75652 Void Spawn (9 sp) 2.4256 | dump 2.4256  <-- MISSING
+        MISSING IN LIVE: uwow npc 75715 Reanimated Ritual Bone (15 sp) 3.0515 | dump 3.0515  <-- MISSING
+        MISSING IN LIVE: uwow npc 75713 Shadowmoon Bone-Mender (3 sp) 9.512 | dump 9.512  <-- MISSING
+        MISSING IN LIVE: uwow npc 75829 Nhallish (1 sp) 24.2923 | dump 24.2923  <-- MISSING
+        MISSING IN LIVE: uwow npc 75839 Vigilant Kaathar (0 sp) 18.3191 | dump 18.3191  <-- MISSING
+        MISSING IN LIVE: uwow npc 75927 Azzakel (0 sp) 18.8179 | dump 18.8179  <-- MISSING
+        MISSING IN LIVE: uwow npc 75964 Ranjit (1 sp) 14.8539 | dump 14.8539  <-- MISSING
+        MISSING IN LIVE: uwow npc 75979 Exhumed Spirit (0 sp) 2.8436 | dump 2.8436  <-- MISSING
+        MISSING IN LIVE: uwow npc 76104 Monstrous Corpse Spide (7 sp) 5.3506 | dump 5.3506  <-- MISSING
+        MISSING IN LIVE: uwow npc 76141 Araknath (1 sp) 2.9804 | dump 2.9804  <-- MISSING
+        MISSING IN LIVE: uwow npc 76149 Dread Raven (0 sp) 0.4782 | dump 0.4782  <-- MISSING
+        MISSING IN LIVE: uwow npc 76177 Soulbinder Nyami (0 sp) 17.6552 | dump 17.6552  <-- MISSING
+        MISSING IN LIVE: uwow npc 76266 High Sage Viryx (1 sp) 5.5096 | dump 5.5096  <-- MISSING
+        MISSING IN LIVE: uwow npc 76407 Ner'zhul (1 sp) 12.922 | dump 12.922  <-- MISSING
+        MISSING IN LIVE: uwow npc 76446 Shadowmoon Enslaver (7 sp) 14.6612 | dump 14.6612  <-- MISSING
+        MISSING IN LIVE: uwow npc 76595 Sargerei Soulpriest (0 sp) 8.7869 | dump 8.7869  <-- MISSING
+        MISSING IN LIVE: uwow npc 77006 Corpse Skitterling (81 sp) 4.0811 | dump 4.0811  <-- MISSING
+        MISSING IN LIVE: uwow npc 77081 The Lanticore (0 sp) 0.2959 | dump 0.2959  <-- MISSING
+        MISSING IN LIVE: uwow npc 77080 Sargerei Arbiter (0 sp) 7.6923 | dump 7.6923  <-- MISSING
+        MISSING IN LIVE: uwow npc 77700 Shadowmoon Exhumer (4 sp) 10.7747 | dump 10.7747  <-- MISSING
+        MISSING IN LIVE: uwow npc 77889 Grom'tash the Destruct (1 sp) 0.1473 | dump 0.1473  <-- MISSING
+        MISSING IN LIVE: uwow npc 79093 Skyreach Sun Talon (9 sp) 0.0177 | dump 0.0177  <-- MISSING
+        MISSING IN LIVE: uwow npc 79208 Blackrock Enforcer (5 sp) 16.5059 | dump 16.5059  <-- MISSING
+        MISSING IN LIVE: uwow npc 79200 Blackrock Forge Specia (5 sp) 17.8176 | dump 17.8176  <-- MISSING
+        MISSING IN LIVE: uwow npc 80400 Iron Assembly Warden (0 sp) 12.1806 | dump 12.1806  <-- MISSING
+        MISSING IN LIVE: uwow npc 80409 Markog Aba'dir (1 sp) 14.7143 | dump 14.7143  <-- MISSING
+        MISSING IN LIVE: uwow npc 80411 Iron Marksman (1 sp) 22.3913 | dump 22.3913  <-- MISSING
+        MISSING IN LIVE: uwow npc 80422 Iron Marksman (1 sp) 19.1992 | dump 19.1992  <-- MISSING
+        MISSING IN LIVE: uwow npc 80677 Iron Journeyman (35 sp) 29.4524 | dump 29.4524  <-- MISSING
+        MISSING IN LIVE: uwow npc 80708 Iron Taskmaster (12 sp) 19.3958 | dump 19.3958  <-- MISSING
+        MISSING IN LIVE: uwow npc 81117 Karnor the Cruel (1 sp) 10.6285 | dump 10.6285  <-- MISSING
+        MISSING IN LIVE: uwow npc 81522 Witherbark (1 sp) 21.6028 | dump 21.6028  <-- MISSING
+        MISSING IN LIVE: uwow npc 82039 Rockspine Stinger (31 sp) 0.885 | dump 0.885  <-- MISSING
+        MISSING IN LIVE: uwow npc 82556 Drakonid Monstrosity (2 sp) 5.966 | dump 5.966  <-- MISSING
+        MISSING IN LIVE: uwow npc 82597 Grom'kar Captain (0 sp) 21.8939 | dump 21.8939  <-- MISSING
+        MISSING IN LIVE: uwow npc 82594 Grimrail Loader (0 sp) 21.7024 | dump 21.7024  <-- MISSING
+        MISSING IN LIVE: uwow npc 82682 Archmage Sol (1 sp) 21.3763 | dump 21.3763  <-- MISSING
+        MISSING IN LIVE: uwow npc 83578 Ogron Laborer (4 sp) 3.7715 | dump 3.7715  <-- MISSING
+        MISSING IN LIVE: uwow npc 83846 Yalnu (1 sp) 13.3565 | dump 13.3565  <-- MISSING
+        MISSING IN LIVE: uwow npc 83894 Dulhu (1 sp) 21.9516 | dump 21.9516  <-- MISSING
+        MISSING IN LIVE: uwow npc 84550 Xeri'tac (1 sp) 10.607 | dump 10.607  <-- MISSING
+        MISSING IN LIVE: uwow npc 84554 Venom-Crazed Pale One (0 sp) 0.1517 | dump 0.1517  <-- MISSING
+        MISSING IN LIVE: uwow npc 84841 Iron Dockworker (4 sp) 21.3447 | dump 21.3447  <-- MISSING
+        MISSING IN LIVE: uwow npc 84859 Iron Cleaver (2 sp) 10.1871 | dump 10.1871  <-- MISSING
+        MISSING IN LIVE: uwow npc 84860 Iron Earthbinder (1 sp) 13.3218 | dump 13.3218  <-- MISSING
+        MISSING IN LIVE: uwow npc 85711 Aquatic Technician (4 sp) 17.6282 | dump 17.6282  <-- MISSING
+        MISSING IN LIVE: uwow npc 85748 Iron Mauler (1 sp) 46.0541 | dump 46.0541  <-- MISSING
+        MISSING IN LIVE: uwow npc 86607 Iron Flame Technician (6 sp) 8.9872 | dump 8.9872  <-- MISSING
+        MISSING IN LIVE: uwow npc 86609 Iron Warmaster (3 sp) 9.1643 | dump 9.1643  <-- MISSING
+        MISSING IN LIVE: uwow npc 87252 Unruly Ogron (1 sp) 2.8571 | dump 2.8571  <-- MISSING
+        MISSING IN LIVE: uwow npc 87229 Iron Blood Mage (2 sp) 23.7203 | dump 23.7203  <-- MISSING
+        MISSING IN LIVE: uwow npc 87411 Workshop Guardian (6 sp) 11.5789 | dump 11.5789  <-- MISSING
+        MISSING IN LIVE: uwow npc 87515 Iron Flame Binder (6 sp) 12.6445 | dump 12.6445  <-- MISSING
+        MISSING IN LIVE: uwow npc 87521 Iron Slag-Shaper (2 sp) 8.2889 | dump 8.2889  <-- MISSING
+        MISSING IN LIVE: uwow npc 87719 Ogron Hauler (1 sp) 0.0857 | dump 0.0857  <-- MISSING
+        MISSING IN LIVE: uwow npc 87771 Slagshop Worker (10 sp) 31.0382 | dump 31.0382  <-- MISSING
+        MISSING IN LIVE: uwow npc 87780 Slagshop Brute (2 sp) 24.6265 | dump 24.6265  <-- MISSING
+        MISSING IN LIVE: uwow npc 87841 Grom'kar Firemender (1 sp) 12.8417 | dump 12.8417  <-- MISSING
+        MISSING IN LIVE: uwow npc 87989 Forgemistress Flamehan (1 sp) 4.1096 | dump 4.1096  <-- MISSING
+        MISSING IN LIVE: uwow npc 88902 Mol'dana Two-Blade (1 sp) 9.4065 | dump 9.4065  <-- MISSING
+        MISSING IN LIVE: uwow npc 75815 Iron Shredder (44 sp) 0.0146 | dump 0.0146  <-- MISSING
+        MISSING IN LIVE: uwow npc 77106 Thunderlord Wrangler (15 sp) 0.0051 | dump 0.0051  <-- MISSING
+        MISSING IN LIVE: uwow npc 77100 Iron Engineer (6 sp) 13.9051 | dump 13.9051  <-- MISSING
+        MISSING IN LIVE: uwow npc 78039 Iron Crag-Leaper (6 sp) 1.5972 | dump 1.5972  <-- MISSING
+        MISSING IN LIVE: uwow npc 78168 Darktide Guardian (18 sp) 0.1274 | dump 0.1274  <-- MISSING
+        MISSING IN LIVE: uwow npc 78190 Darktide Rylakinator-3 (2 sp) 0.0866 | dump 0.0866  <-- MISSING
+        MISSING IN LIVE: uwow npc 78196 Iron Horde Packbeast (3 sp) 0.0669 | dump 0.0669  <-- MISSING
+        MISSING IN LIVE: uwow npc 78210 Grom'kar Pulverizer (7 sp) 5.7803 | dump 5.7803  <-- MISSING
+        MISSING IN LIVE: uwow npc 78226 Iron Gladiator (12 sp) 1.2081 | dump 1.2081  <-- MISSING
+        MISSING IN LIVE: uwow npc 78328 Darktide Rylakinator-3 (10 sp) 0.0565 | dump 0.0565  <-- MISSING
+        MISSING IN LIVE: uwow npc 78550 Controlled Darkwing (10 sp) 0.0251 | dump 0.0251  <-- MISSING
+        MISSING IN LIVE: uwow npc 78673 Noxious Riverhopper (104 sp) 0.034 | dump 0.034  <-- MISSING
+        MISSING IN LIVE: uwow npc 79586 Iron Peon (36 sp) 10.3448 | dump 10.3448  <-- MISSING
+        MISSING IN LIVE: uwow npc 79591 Warsong Initiate (11 sp) 0.8465 | dump 0.8465  <-- MISSING
+        MISSING IN LIVE: uwow npc 79650 Highmaul Emissary Guar (6 sp) 0.2109 | dump 0.2109  <-- MISSING
+        MISSING IN LIVE: uwow npc 79725 Captain Ironbeard (1 sp) 0.2441 | dump 0.2441  <-- MISSING
+        MISSING IN LIVE: uwow npc 79754 Warsong Initiate (9 sp) 0.9221 | dump 0.9221  <-- MISSING
+        MISSING IN LIVE: uwow npc 80690 Goren Gouger (57 sp) 0.0049 | dump 0.0049  <-- MISSING
+        MISSING IN LIVE: uwow npc 81207 Drywind Bonepicker (22 sp) 0.0424 | dump 0.0424  <-- MISSING
+        MISSING IN LIVE: uwow npc 84002 Darkwing Matron (17 sp) 0.0021 | dump 0.0021  <-- MISSING
+        MISSING IN LIVE: uwow npc 85277 Iron Laborer (38 sp) 0.0232 | dump 0.0232  <-- MISSING
+        MISSING IN LIVE: uwow npc 85357 Darkwing Adolescent (13 sp) 0.0065 | dump 0.0065  <-- MISSING
+        MISSING IN LIVE: uwow npc 85511 Grom'kar Sharpshooter (16 sp) 29.4854 | dump 29.4854  <-- MISSING
+        MISSING IN LIVE: uwow npc 86405 Gruesome Torturer (3 sp) 0.0103 | dump 0.0103  <-- MISSING
+        MISSING IN LIVE: uwow npc 86571 Durp the Hated (1 sp) 0.0494 | dump 0.0494  <-- MISSING
+        MISSING IN LIVE: uwow npc 86582 Morgo Kain (1 sp) 0.1515 | dump 0.1515  <-- MISSING
+        MISSING IN LIVE: uwow npc 86577 Horgg (1 sp) 0.4732 | dump 0.4732  <-- MISSING
+        MISSING IN LIVE: uwow npc 89675 Commander Org'mok (1 sp) 0.4656 | dump 0.4656  <-- MISSING
+        MISSING IN LIVE: uwow npc 89703 Bleeding Hollow Cabali (10 sp) 5.2166 | dump 5.2166  <-- MISSING
+        MISSING IN LIVE: uwow npc 89706 Bleeding Hollow Brute (15 sp) 6.4374 | dump 6.4374  <-- MISSING
+        MISSING IN LIVE: uwow npc 89705 Bleeding Hollow Impale (18 sp) 5.5897 | dump 5.5897  <-- MISSING
+        MISSING IN LIVE: uwow npc 89714 Fel Ooze (27 sp) 0.0042 | dump 0.0042  <-- MISSING
+        MISSING IN LIVE: uwow npc 89699 Bleeding Hollow Hunter (31 sp) 5.5374 | dump 5.5374  <-- MISSING
+        MISSING IN LIVE: uwow npc 89748 Felborn Instructor (7 sp) 4.463 | dump 4.463  <-- MISSING
+        MISSING IN LIVE: uwow npc 89754 Felblood Warlock (13 sp) 4.6034 | dump 4.6034  <-- MISSING
+        MISSING IN LIVE: uwow npc 89777 Grom'kar Leadslinger (22 sp) 4.48 | dump 4.48  <-- MISSING
+        MISSING IN LIVE: uwow npc 89810 Grom'kar Reinforcement (12 sp) 4.4612 | dump 4.4612  <-- MISSING
+        MISSING IN LIVE: uwow npc 89936 Grom'kar Dockhand (2 sp) 4.3458 | dump 4.3458  <-- MISSING
+        MISSING IN LIVE: uwow npc 89952 Iron Rearguard (8 sp) 37.8573 | dump 37.8573  <-- MISSING
+        MISSING IN LIVE: uwow npc 89857 Grom'kar Sentry (18 sp) 15.5912 | dump 15.5912  <-- MISSING
+        MISSING IN LIVE: uwow npc 89935 Grom'kar Warsmith (15 sp) 4.3819 | dump 4.3819  <-- MISSING
+        MISSING IN LIVE: uwow npc 89973 Grom'kar Beastbreaker (12 sp) 4.7179 | dump 4.7179  <-- MISSING
+        MISSING IN LIVE: uwow npc 90024 Sergeant Mor'grak (1 sp) 0.4658 | dump 0.4658  <-- MISSING
+        MISSING IN LIVE: uwow npc 90066 Felblood Warrior (29 sp) 4.4335 | dump 4.4335  <-- MISSING
+        MISSING IN LIVE: uwow npc 90094 Harbormaster Korak (1 sp) 0.0398 | dump 0.0398  <-- MISSING
+        MISSING IN LIVE: uwow npc 90107 Demolitionist Megachar (0 sp) 13.7508 | dump 13.7508  <-- MISSING
+        MISSING IN LIVE: uwow npc 90122 Zoug the Heavy (1 sp) 0.0422 | dump 0.0422  <-- MISSING
+        MISSING IN LIVE: uwow npc 90163 Ogron Hauler (1 sp) 0.4662 | dump 0.4662  <-- MISSING
+        MISSING IN LIVE: uwow npc 90136 Grom'kar Cauterizer (7 sp) 4.9029 | dump 4.9029  <-- MISSING
+        MISSING IN LIVE: uwow npc 90189 Foreman Bruntza (0 sp) 33.4395 | dump 33.4395  <-- MISSING
+        MISSING IN LIVE: uwow npc 90221 Rulkrik the Pillager (0 sp) 40.4137 | dump 40.4137  <-- MISSING
+        MISSING IN LIVE: uwow npc 90222 Bleeding Hollow Looter (0 sp) 21.0526 | dump 21.0526  <-- MISSING
+        MISSING IN LIVE: uwow npc 90210 Bleeding Hollow Scaven (0 sp) 4.6762 | dump 4.6762  <-- MISSING
+        MISSING IN LIVE: uwow npc 90211 Bleeding Hollow Looter (0 sp) 30.9233 | dump 30.9233  <-- MISSING
+        MISSING IN LIVE: uwow npc 90224 Greater Warlock (0 sp) 32.9416 | dump 32.9416  <-- MISSING
+        MISSING IN LIVE: uwow npc 90225 Shadow Vanguard (0 sp) 42.9532 | dump 42.9532  <-- MISSING
+        MISSING IN LIVE: uwow npc 90245 Highlands Axebeak (11 sp) 0.0073 | dump 0.0073  <-- MISSING
+        MISSING IN LIVE: uwow npc 90312 Sethekk Neophyte (23 sp) 0.0778 | dump 0.0778  <-- MISSING
+        MISSING IN LIVE: uwow npc 90392 Grom'kar Deadeye (0 sp) 47.6667 | dump 47.6667  <-- MISSING
+        MISSING IN LIVE: uwow npc 90397 Grom'kar Punisher (21 sp) 40.4968 | dump 40.4968  <-- MISSING
+        MISSING IN LIVE: uwow npc 90399 Grom'kar Deadeye (12 sp) 39.1502 | dump 39.1502  <-- MISSING
+        MISSING IN LIVE: uwow npc 90393 Grom'kar Bulwark (0 sp) 32.3263 | dump 32.3263  <-- MISSING
+        MISSING IN LIVE: uwow npc 90398 Grom'kar Bulwark (21 sp) 42.3787 | dump 42.3787  <-- MISSING
+        MISSING IN LIVE: uwow npc 90482 Felsworn Berserker (10 sp) 3.269 | dump 3.269  <-- MISSING
+        MISSING IN LIVE: uwow npc 90483 Felsworn Berserker (7 sp) 2.57 | dump 2.57  <-- MISSING
+        MISSING IN LIVE: uwow npc 90497 Iron Sniper (10 sp) 3.3561 | dump 3.3561  <-- MISSING
+        MISSING IN LIVE: uwow npc 90510 Iron Siegesmith (15 sp) 4.7875 | dump 4.7875  <-- MISSING
+        MISSING IN LIVE: uwow npc 90519 Cindral the Wildfire (1 sp) 0.1722 | dump 0.1722  <-- MISSING
+        MISSING IN LIVE: uwow npc 90620 Felborn Enforcer (4 sp) 0.0835 | dump 0.0835  <-- MISSING
+        MISSING IN LIVE: uwow npc 90649 Sethekk Dreadclaw (18 sp) 0.0234 | dump 0.0234  <-- MISSING
+        MISSING IN LIVE: uwow npc 90851 Bleeding Hollow Cabali (0 sp) 15.5278 | dump 15.5278  <-- MISSING
+        MISSING IN LIVE: uwow npc 90885 Rogond the Tracker (1 sp) 0.1216 | dump 0.1216  <-- MISSING
+        MISSING IN LIVE: uwow npc 90884 Bilkor the Thrower (1 sp) 0.2935 | dump 0.2935  <-- MISSING
+        MISSING IN LIVE: uwow npc 90888 Drivnul (1 sp) 0.2233 | dump 0.2233  <-- MISSING
+        MISSING IN LIVE: uwow npc 90887 Dorg the Bloody (2 sp) 0.6954 | dump 0.6954  <-- MISSING
+        MISSING IN LIVE: uwow npc 90936 Bloodhunter Zulk (1 sp) 0.2123 | dump 0.2123  <-- MISSING
+        MISSING IN LIVE: uwow npc 91098 Felspark (1 sp) 0.1393 | dump 0.1393  <-- MISSING
+        MISSING IN LIVE: uwow npc 91106 Felsworn Reaver (32 sp) 4.2785 | dump 4.2785  <-- MISSING
+        MISSING IN LIVE: uwow npc 91232 Commander Krag'goth (2 sp) 0.0339 | dump 0.0339  <-- MISSING
+        MISSING IN LIVE: uwow npc 91243 Tho'gar Gorefist (1 sp) 0.3155 | dump 0.3155  <-- MISSING
+        MISSING IN LIVE: uwow npc 91251 Felsworn Bulwark (22 sp) 3.8681 | dump 3.8681  <-- MISSING
+        MISSING IN LIVE: uwow npc 91250 Iron Warwolf (0 sp) 0.4444 | dump 0.4444  <-- MISSING
+        MISSING IN LIVE: uwow npc 91314 Crimson Stinger (13 sp) 0.1067 | dump 0.1067  <-- MISSING
+        MISSING IN LIVE: uwow npc 91313 Enraged Blood Spirit (12 sp) 39.5237 | dump 39.5237  <-- MISSING
+        MISSING IN LIVE: uwow npc 91301 Bleeding Globule (19 sp) 0.0154 | dump 0.0154  <-- MISSING
+        MISSING IN LIVE: uwow npc 91380 Bleeding Hollow Ambush (0 sp) 97.9592 | dump 97.9592  <-- MISSING
+        MISSING IN LIVE: uwow npc 91599 Iron Grunt (5 sp) 37.7497 | dump 37.7497  <-- MISSING
+        MISSING IN LIVE: uwow npc 91596 Felsworn Prophet (1 sp) 43.3048 | dump 43.3048  <-- MISSING
+        MISSING IN LIVE: uwow npc 91595 Iron Reinforcement (6 sp) 39.7418 | dump 39.7418  <-- MISSING
+        MISSING IN LIVE: uwow npc 91601 Felsworn Soulpriest (7 sp) 37.4787 | dump 37.4787  <-- MISSING
+        MISSING IN LIVE: uwow npc 91597 Iron Piker (4 sp) 33.1585 | dump 33.1585  <-- MISSING
+        MISSING IN LIVE: uwow npc 91593 Iron Dockhand (8 sp) 39.7695 | dump 39.7695  <-- MISSING
+        MISSING IN LIVE: uwow npc 91695 Grand Warlock Nethekur (1 sp) 0.3661 | dump 0.3661  <-- MISSING
+        MISSING IN LIVE: uwow npc 91727 Executor Riloth (1 sp) 0.8569 | dump 0.8569  <-- MISSING
+        MISSING IN LIVE: uwow npc 91721 Forge Engineer (32 sp) 4.5068 | dump 4.5068  <-- MISSING
+        MISSING IN LIVE: uwow npc 91760 Felblood Overseer (9 sp) 4.5809 | dump 4.5809  <-- MISSING
+        MISSING IN LIVE: uwow npc 91764 Felblood Deadeye (13 sp) 4.6745 | dump 4.6745  <-- MISSING
+        MISSING IN LIVE: uwow npc 91832 Grom'kar Warrior (0 sp) 4.5621 | dump 4.5621  <-- MISSING
+        MISSING IN LIVE: uwow npc 91871 Argosh the Destroyer (1 sp) 0.5715 | dump 0.5715  <-- MISSING
+        MISSING IN LIVE: uwow npc 92010 Cyrukh (0 sp) 33.3333 | dump 33.3333  <-- MISSING
+        MISSING IN LIVE: uwow npc 92028 Herald of Chaos (7 sp) 0.0168 | dump 0.0168  <-- MISSING
+        MISSING IN LIVE: uwow npc 92026 Felguard Sentinel (30 sp) 0.0294 | dump 0.0294  <-- MISSING
+        MISSING IN LIVE: uwow npc 92082 Felflame Fiend (24 sp) 0.0011 | dump 0.0011  <-- MISSING
+        MISSING IN LIVE: uwow npc 92083 Shadowheart Fiend (11 sp) 0.0087 | dump 0.0087  <-- MISSING
+        MISSING IN LIVE: uwow npc 92191 Admiral Knar (0 sp) 3.3117 | dump 3.3117  <-- MISSING
+        MISSING IN LIVE: uwow npc 92274 Painmistress Selora (1 sp) 0.116 | dump 0.116  <-- MISSING
+        MISSING IN LIVE: uwow npc 92262 Felblood Corruptor (0 sp) 3.1169 | dump 3.1169  <-- MISSING
+        MISSING IN LIVE: uwow npc 92398 Felblood Evoker (8 sp) 2.2655 | dump 2.2655  <-- MISSING
+        MISSING IN LIVE: uwow npc 92397 Felblood Goliath (24 sp) 2.5351 | dump 2.5351  <-- MISSING
+        MISSING IN LIVE: uwow npc 92396 Felblood Corruptor (20 sp) 2.6502 | dump 2.6502  <-- MISSING
+        MISSING IN LIVE: uwow npc 92411 Overlord Ma'gruth (1 sp) 0.2655 | dump 0.2655  <-- MISSING
+        MISSING IN LIVE: uwow npc 92537 Pale Brute (7 sp) 0.1294 | dump 0.1294  <-- MISSING
+        MISSING IN LIVE: uwow npc 92529 Pale Stabber (16 sp) 0.1102 | dump 0.1102  <-- MISSING
+        MISSING IN LIVE: uwow npc 92531 Pale Spidermaster (7 sp) 0.0815 | dump 0.0815  <-- MISSING
+        MISSING IN LIVE: uwow npc 92552 Belgork (1 sp) 1.2981 | dump 1.2981  <-- MISSING
+        MISSING IN LIVE: uwow npc 92596 Bleeding Hollow Herbal (10 sp) 5.9798 | dump 5.9798  <-- MISSING
+        MISSING IN LIVE: uwow npc 92657 Bleeding Hollow Horror (1 sp) 0.1236 | dump 0.1236  <-- MISSING
+        MISSING IN LIVE: uwow npc 92640 Bleeding Hollow Scaven (17 sp) 6.6972 | dump 6.6972  <-- MISSING
+        MISSING IN LIVE: uwow npc 92647 Felsmith Damorka (1 sp) 0.0168 | dump 0.0168  <-- MISSING
+        MISSING IN LIVE: uwow npc 92706 Felblood Overseer (7 sp) 5.5594 | dump 5.5594  <-- MISSING
+        MISSING IN LIVE: uwow npc 92715 Felsworn Berserker (1 sp) 28.9398 | dump 28.9398  <-- MISSING
+        MISSING IN LIVE: uwow npc 92873 Felsworn Soultwister (11 sp) 3.2682 | dump 3.2682  <-- MISSING
+        MISSING IN LIVE: uwow npc 92922 Tortured Prisoner (3 sp) 0.6036 | dump 0.6036  <-- MISSING
+        MISSING IN LIVE: uwow npc 92977 The Iron Houndmaster (1 sp) 0.6447 | dump 0.6447  <-- MISSING
+        MISSING IN LIVE: uwow npc 93001 Szirek the Twisted (2 sp) 0.6776 | dump 0.6776  <-- MISSING
+        MISSING IN LIVE: uwow npc 93003 Tanaan Gloomhunter (32 sp) 0.0298 | dump 0.0298  <-- MISSING
+        MISSING IN LIVE: uwow npc 93024 Corrupting Fiend (21 sp) 0.0013 | dump 0.0013  <-- MISSING
+        MISSING IN LIVE: uwow npc 93057 Grannok (1 sp) 0.2764 | dump 0.2764  <-- MISSING
+        MISSING IN LIVE: uwow npc 93175 Uncontrolled Distortio (0 sp) 4.7319 | dump 4.7319  <-- MISSING
+        MISSING IN LIVE: uwow npc 93264 Captain Grok'mar (1 sp) 0.7924 | dump 0.7924  <-- MISSING
+        MISSING IN LIVE: uwow npc 93258 Felsworn Conjurer (5 sp) 3.8813 | dump 3.8813  <-- MISSING
+        MISSING IN LIVE: uwow npc 93267 Felsworn Hulk (6 sp) 4.9211 | dump 4.9211  <-- MISSING
+        MISSING IN LIVE: uwow npc 93265 Iron Grimshot (17 sp) 4.6791 | dump 4.6791  <-- MISSING
+        MISSING IN LIVE: uwow npc 93269 Avant-garde gangrelige (14 sp) 4.6014 | dump 4.6014  <-- MISSING
+        MISSING IN LIVE: uwow npc 93263 Iron Warsmith (12 sp) 5.0945 | dump 5.0945  <-- MISSING
+        MISSING IN LIVE: uwow npc 93370 Lok'goron Sentry (13 sp) 5.2468 | dump 5.2468  <-- MISSING
+        MISSING IN LIVE: uwow npc 93579 Iron Scout (37 sp) 43.7351 | dump 43.7351  <-- MISSING
+        MISSING IN LIVE: uwow npc 95053 Deathtalon (1 sp) 0.0196 | dump 0.0196  <-- MISSING
+        MISSING IN LIVE: uwow npc 95056 Doomroller (1 sp) 0.1024 | dump 0.1024  <-- MISSING
+        MISSING IN LIVE: uwow npc 95044 Terrorfist (2 sp) 0.0987 | dump 0.0987  <-- MISSING
+        MISSING IN LIVE: uwow npc 95159 Galthenos (0 sp) 0.0724 | dump 0.0724  <-- MISSING
+        MISSING IN LIVE: uwow npc 95165 Zekaveron (1 sp) 0.0571 | dump 0.0571  <-- MISSING
+        MISSING IN LIVE: uwow npc 95176 Sal'Vendris (0 sp) 0.1516 | dump 0.1516  <-- MISSING
+        MISSING IN LIVE: uwow npc 95170 Kath'naroc (0 sp) 0.3209 | dump 0.3209  <-- MISSING
+        MISSING IN LIVE: uwow npc 95172 Hal'Nazris (0 sp) 0.0624 | dump 0.0624  <-- MISSING
+        MISSING IN LIVE: uwow npc 95173 Xalgros (0 sp) 0.1744 | dump 0.1744  <-- MISSING
+        MISSING IN LIVE: uwow npc 96240 Lok'goron Hashslinger (1 sp) 5.3621 | dump 5.3621  <-- MISSING
+        MISSING IN LIVE: uwow npc 98408 Fel Overseer Mudlump (1 sp) 1.0603 | dump 1.0603  <-- MISSING
+        MISSING IN LIVE: uwow npc 98283 Drakum (1 sp) 0.039 | dump 0.039  <-- MISSING
+        MISSING IN LIVE: uwow npc 98284 Gondar (1 sp) 1.3995 | dump 1.3995  <-- MISSING
+        MISSING IN LIVE: uwow npc 98285 Smashum Grabb (1 sp) 1.2955 | dump 1.2955  <-- MISSING
+ 37045 Salvaging the Situation            item 118471 x1: [NO START; NO ENDER] 
+        spell 174798 creates it, cast by NOTHING FOUND
+ 37060 Lost in Transition                 item 118417 x5: [start: quest ID in scripts only; end: quest ID in scripts only] 
+        go-loot 237257 GO [] (0 sp) 100 | -100 | -100.0  <-- NO GO SPAWNED
+        go-loot 237039 GO [237039, 237257] (131 sp) 100 | -100 | -100.0
+ 37092 Scraps of Iron                     item 113681 x5: [NO START; NO ENDER] 
+        npc 85460 Grom'kar Deadeye (3 sp) 57 | 55.0152 | 55.0152
+        npc 85454 Grom'kar Bulwark (6 sp) 54 | 48.0732 | 48.0732
+        npc 84428 Iron Grunt (0 sp) 44 | 39.8691 | 39.8691  <-- NOT SPAWNED
+        npc 84429 Iron Shieldbearer (0 sp) 43 | 38.5798 | 38.5798  <-- NOT SPAWNED
+        npc 812367 Grimrail Technician (0 sp) 39 | - | -  <-- NOT SPAWNED
+        npc 812366 Grimrail Technician (0 sp) 39 | - | -  <-- NOT SPAWNED
+        npc 81236 Grimrail Technician (0 sp) 39 | 29.5154 | 29.5154  <-- NOT SPAWNED
+        npc 78223 Iron Berserker (3 sp) 39 | 44.2227 | 44.2227
+        npc 78195 Lieutenant O'rok (1 sp) 38 | 6.3081 | 6.3081
+        npc 85781 Grom'kar Grunt (21 sp) 38 | 35.1394 | 35.1394
+        npc 78197 Blackrock Guard (15 sp) 37 | 44.669 | 44.669
+        npc 77034 Black Iron Veteran (19 sp) 37 | 25.3996 | 25.3996
+        npc 77037 Black Iron Elite (4 sp) 36 | 27.1762 | 27.1762
+        npc 77035 Black Iron Dreadweaver (3 sp) 36 | 28.7011 | 28.7011
+        npc 581432 Grom'kar Technician (0 sp) 35 | - | -  <-- NOT SPAWNED
+        npc 81432 Grom'kar Technician (15 sp) 35 | 19.7426 | 19.7426
+        npc 76773 Black Iron Apprentice (7 sp) 35 | 23.161 | 23.161
+        npc 77036 Black Iron Summoner (3 sp) 35 | 29.778 | 29.778
+        npc 80678 Black Iron Flame Reave (4 sp) 35 | 25.2747 | 25.2747
+        npc 82418 Black Iron Rageguard (2 sp) 34 | 27.4911 | 27.4911
+        npc 86373 Ironwing Flamespitter (1 sp) 33 | - | -
+        npc 80649 Black Iron Wyrmcaller (5 sp) 33 | 25.8989 | 25.8989
+        npc 85459 Grom'kar Bulwark (8 sp) 33 | 46.5782 | 46.5782
+        npc 85775 Grom'kar Deadeye (19 sp) 31 | 27.7693 | 27.7693
+        npc 76176 Black Iron Berserker (8 sp) 31 | 23.5196 | 23.5196
+        npc 76101 Black Iron Engineer (2 sp) 31 | 24.2294 | 24.2294
+        npc 76100 Black Iron Alchemist (2 sp) 31 | 20.6814 | 20.6814
+        npc 76179 Black Iron Grunt (5 sp) 31 | 23.256 | 23.256
+        npc 79886 Iron Treasure Guardian (2 sp) 31 | 37.9909 | 37.9909
+        npc 79588 General Kull'krosh (1 sp) 29 | 34.8993 | 34.8993
+        npc 79584 Iron Arbalester (31 sp) 29 | 36.523 | 36.523
+        npc 85503 Grom'kar Siegebreaker (142 sp) 29 | 27.9976 | 27.9976
+        npc 76157 Black Iron Leadbelcher (7 sp) 28 | 21.8416 | 21.8416
+        npc 76151 Black Iron Warcaster (3 sp) 28 | 22.2145 | 22.2145
+        npc 85458 Grom'kar Punisher (13 sp) 28 | 42.983 | 42.983
+        npc 85457 Grom'kar Blademaster (4 sp) 28 | 44.5096 | 44.5096
+        npc 809356 Grom'kar Boomer (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 80935 Grom'kar Boomer (0 sp) 27 | 17.0363 | 17.0363  <-- NOT SPAWNED
+        npc 809355 Grom'kar Boomer (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 83390 Thunderlord Wrangler (7 sp) 27 | 18.854 | 18.854
+        npc 583390 Grom'kar Footsoldier (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 833900 Thunderlord Wrangler ( (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 833901 Thunderlord Wrangler ( (0 sp) 27 | - | -  <-- NOT SPAWNED
+        npc 80684 Iron Horde Liaison (1 sp) 27 | 37.0943 | 37.0943
+        npc 75089 Grom'kar Shieldbearer (6 sp) 26 | 18.3969 | 18.3969
+        npc 82047 Grom'kar Grunt (6 sp) 25 | 19.0646 | 19.0646
+        npc 85456 Grom'kar Blademaster (8 sp) 25 | 39.6628 | 39.6628
+        npc 85455 Grom'kar Punisher (6 sp) 25 | 47.8178 | 47.8178
+        npc 85450 Grom'kar Deadeye (16 sp) 25 | 46.1331 | 46.1331
+        npc 77033 Black Iron Siegebreake (4 sp) 24 | 12.0743 | 12.0743
+        npc 79581 Iron Guard (55 sp) 22 | 36.9771 | 36.9771
+        npc 277042 Sargerei Defender (2) (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 77042 Sargerei Defender (0 sp) 20 | 10.2821 | 10.2821  <-- NOT SPAWNED
+        npc 80303 Grom'kar Peon (16 sp) 20 | 21.1864 | 21.1864
+        npc 825901 Grimrail Scout (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 82590 Grimrail Scout (0 sp) 20 | 19.5799 | 19.5799  <-- NOT SPAWNED
+        npc 825900 Grimrail Scout (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 278735 Zar'shuul (2) (0 sp) 20 | - | -  <-- NOT SPAWNED
+        npc 78735 Zar'shuul (1 sp) 20 | - | -
+        npc 584520 Pitwarden Gwarnok (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 845201 Pitwarden Gwarnok (2) (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 84520 Pitwarden Gwarnok (1 sp) 19 | 18.6577 | 18.6577
+        npc 845200 Pitwarden Gwarnok (1) (0 sp) 19 | - | -  <-- NOT SPAWNED
+        npc 75091 Grom'kar Grunt (39 sp) 18 | 16.6369 | 16.6369
+        npc 76413 Orebender Gor'ashan (1 sp) 17 | 21.9845 | 21.9845
+        npc 276413 Tord-minerai Gor'ashan (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 83774 Gronnslaver Raz (1 sp) 17 | 15.6532 | 15.6532
+        npc 83025 Grom'kar Battlemaster (4 sp) 17 | 21.2375 | 21.2375
+        npc 583025 Grom'kar Footsoldier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 81603 Champion Druna (1 sp) 17 | 23.4388 | 23.4388
+        npc 581603 Champion Druna (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 814077 Grimrail Bombardier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 814078 Grimrail Bombardier (0 sp) 17 | - | -  <-- NOT SPAWNED
+        npc 81407 Grimrail Bombardier (0 sp) 17 | 15.2359 | 15.2359  <-- NOT SPAWNED
+        npc 80719 Iron Smith (8 sp) 16 | 20.5046 | 20.5046
+        npc 1780719 Iron Smith (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 76599 Black Iron Groundshake (2 sp) 16 | 10.2254 | 10.2254
+        npc 88163 Grom'kar Cinderseer (0 sp) 16 | 16.0604 | 16.0604  <-- NOT SPAWNED
+        npc 881633 Grom'kar Cinderseer (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 881634 Grom'kar Cinderseer (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 586526 Grom'kar Chainmaster (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 86526 Grom'kar Chainmaster (3 sp) 16 | 23.1967 | 23.1967
+        npc 83028 Grom'kar Dead Eye (6 sp) 16 | 19.3328 | 19.3328
+        npc 583028 Grom'kar Dead Eye (0 sp) 16 | - | -  <-- NOT SPAWNED
+        npc 79912 Commander Tharbek (1 sp) 15 | 23.7029 | 23.7029
+        npc 279912 Commandant Tharbek (2) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 586809 Grom'kar Incinerator (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 86809 Grom'kar Incinerator (5 sp) 15 | 19.1201 | 19.1201
+        npc 81235 Grimrail Laborer (0 sp) 15 | 16.7444 | 16.7444  <-- NOT SPAWNED
+        npc 812355 Grimrail Laborer (1) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 812356 Grimrail Laborer (2) (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 80938 Grom'kar Hulk (0 sp) 15 | 17.0878 | 17.0878  <-- NOT SPAWNED
+        npc 809388 Grom'kar Hulk (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 809389 Grom'kar Hulk (0 sp) 15 | - | -  <-- NOT SPAWNED
+        npc 86543 Murdor the Drunk (1 sp) 15 | 27.8195 | 27.8195
+        npc 80964 Iron Cannoneer (3 sp) 14 | 28.0352 | 28.0352  <-- LOW vs references
+        npc 74890 Iron Grunt (23 sp) 14 | - | -
+        npc 80676 Iron Flametwister (8 sp) 13 | 11.7647 | 11.7647
+        npc 1780676 Iron Flametwister (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 78832 Grom'kar Man-at-Arms (0 sp) 13 | 17.4303 | 17.4303  <-- NOT SPAWNED
+        npc 1778832 Grom'kar Man-at-Arms (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 76935 Black Iron Drake-Keepe (7 sp) 13 | 9.4429 | 9.4429
+        npc 825799 Grom'kar Far Seer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 825800 Grom'kar Far Seer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 82579 Grom'kar Far Seer (0 sp) 13 | 20.7675 | 20.7675  <-- NOT SPAWNED
+        npc 812123 Grimrail Overseer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 812122 Grimrail Overseer (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 81212 Grimrail Overseer (0 sp) 13 | 18.3948 | 18.3948  <-- NOT SPAWNED
+        npc 809400 Iron Infantry (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 80940 Iron Infantry (0 sp) 13 | 18.6791 | 18.6791  <-- NOT SPAWNED
+        npc 809401 Iron Infantry (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 80937 Grom'kar Gunner (0 sp) 13 | 17.5679 | 17.5679  <-- NOT SPAWNED
+        npc 809378 Grom'kar Gunner (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 809377 Grom'kar Gunner (0 sp) 13 | - | -  <-- NOT SPAWNED
+        npc 85997 Grom'kar Footsoldier (39 sp) 12 | 12.9378 | 12.9378
+        npc 859977 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 85973 Grom'kar Deadeye (15 sp) 12 | 13.5273 | 13.5273
+        npc 77944 Grom'kar Shocktrooper (27 sp) 12 | 12.5452 | 12.5452
+        npc 77940 Grom'kar Enforcer (27 sp) 12 | 13.3204 | 13.3204
+        npc 77945 Grom'kar Warforger (17 sp) 12 | 12.8754 | 12.8754
+        npc 812833 Grom'kar Footsoldier ( (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 581283 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 81283 Grom'kar Footsoldier (12 sp) 12 | 18.4772 | 18.4772
+        npc 812834 Grom'kar Footsoldier ( (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 81279 Grom'kar Footsoldier (0 sp) 12 | 27.2877 | 27.2877  <-- NOT SPAWNED
+        npc 581279 Grom'kar Footsoldier (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 583026 Siegemaster Olugar (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 83026 Siegemaster Olugar (1 sp) 11 | 19.5235 | 19.5235
+        npc 77812 Sargerei Soulbinder (1 sp) 11 | 9.9774 | 9.9774
+        npc 277812 Lieuse dǽ�?��?�ǟ��me s (0 sp) 11 | - | -  <-- NOT SPAWNED
+        creature-loot 76446 (no creature uses this lootid)
+        npc 80313 Peon (19 sp) 11 | 16.5192 | 16.5192
+        npc 76585 Ragewing the Untamed (1 sp) 10 | 21.7112 | 21.7112  <-- LOW vs references
+        npc 276585 Ragevolǟ��e l'Indompta (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 75786 Roltall (1 sp) 10 | 18.7096 | 18.7096
+        npc 275786 Roltall (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 875786 Roltall (8) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 74787 Slave Watcher Crushto (1 sp) 10 | 19.1473 | 19.1473
+        npc 274787 Surveillant des esclav (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 874787 Surveillant des esclav (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 74475 Magmolatus (1 sp) 10 | 18.4475 | 18.4475
+        npc 274475 Magmolatus (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 874475 Magmolatus (8) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 278437 Gul'kosh (2) (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 78437 Gul'kosh (1 sp) 10 | 8.4516 | 8.4516
+        npc 75814 Bloodmaul Earthbreaker (1 sp) 10 | 3.4286 | 3.4286
+        npc 75986 Ketya Shrediron (1 sp) 10 | 16 | 16.0
+        npc 75752 Grom'kar Grimshot (23 sp) 10 | 15.7494 | 15.7494
+        npc 81197 Iron Raider (1 sp) 10 | 21.562 | 21.562  <-- LOW vs references
+        npc 1781197 Iron Raider (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 583762 Grom'kar Deck-Hand (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 83762 Grom'kar Deck-Hand (6 sp) 9 | 22.4523 | 22.4523  <-- LOW vs references
+        npc 77131 Sargerei Spirit-Tender (1 sp) 9 | 8.3213 | 8.3213
+        npc 277131 Sargerei Spirit-Tender (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 75753 Grom'kar Shadowblade (28 sp) 9 | 14.6883 | 14.6883
+        npc 78409 Assistant Fexfuse (1 sp) 9 | 5.207 | 5.207
+        npc 76021 Kyrak (1 sp) 8 | 16.0069 | 16.0069  <-- LOW vs references
+        npc 276021 Kyrak (2) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 76696 Emberscale Adolescent (4 sp) 8 | 7.7351 | 7.7351
+        npc 840289 Siegemaster Rokra (2) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 584028 Siegemaster Rokra (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 84028 Siegemaster Rokra (1 sp) 8 | 27.5498 | 27.5498  <-- LOW vs references
+        npc 840288 Siegemaster Rokra (1) (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 583765 Grom'kar Footsoldier (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 83765 Grom'kar Footsoldier (11 sp) 8 | 7.7973 | 7.7973
+        creature-loot 77700 (no creature uses this lootid)
+        creature-loot 75713 (no creature uses this lootid)
+        creature-loot 75506 (no creature uses this lootid)
+        npc 78148 Darktide Pilferer (48 sp) 8 | 18.0353 | 18.0353  <-- LOW vs references
+        npc 276177 Soulbinder Nyami (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 275927 Azzakel (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 76694 Emberscale Whelpling (41 sp) 7 | 4.5666 | 4.5666
+        npc 79545 Nitrogg Thundertower (0 sp) 7 | 23.6409 | 23.6409  <-- NOT SPAWNED
+        npc 795455 Nitrogg Thundertower (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 795456 Nitrogg Thundertower (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 77935 Sargerei Warden (0 sp) 7 | 9.0957 | 9.0957  <-- NOT SPAWNED
+        npc 277935 Sargerei Warden (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 81254 Captain Brak (1 sp) 7 | 17.8218 | 17.8218  <-- LOW vs references
+        npc 86551 Gokrum Wolfgrinder (1 sp) 7 | 15.6764 | 15.6764  <-- LOW vs references
+        npc 75745 Warsong Overseer (7 sp) 7 | 18.0158 | 18.0158  <-- LOW vs references
+        npc 80816 Ahri'ok Dugru (1 sp) 7 | 16.9371 | 16.9371  <-- LOW vs references
+        npc 81305 Fleshrender Nok'gar (0 sp) 7 | 14.495 | 14.495  <-- NOT SPAWNED
+        npc 581305 Fleshrender Nok'gar (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 79852 Oshir (1 sp) 7 | 17.4142 | 17.4142  <-- LOW vs references
+        npc 83612 Skulloc (1 sp) 7 | 10.185 | 10.185
+        npc 77130 Sargerei Ritualist (3 sp) 6 | 8.7917 | 8.7917
+        npc 277130 Sargerei Ritualist (0 sp) 6 | - | -  <-- NOT SPAWNED
+        npc 77684 Ra'tok the Hammer (1 sp) 6 | 7.7626 | 7.7626
+        npc 81704 Grom'kar Lieutenant (1 sp) 6 | 9.2033 | 9.2033
+        npc 78999 Darktide Engineer (18 sp) 6 | 11.0399 | 11.0399
+        npc 78339 Darktide Engineer (11 sp) 6 | 10.3204 | 10.3204
+        npc 78231 Grom'kar Crippler (6 sp) 5 | 6.8313 | 6.8313
+        npc 77180 Emberscale Ironflight (3 sp) 5 | 5.3907 | 5.3907
+        npc 76018 Drakonid Monstrosity (2 sp) 5 | 3.3189 | 3.3189
+        npc 77133 Sargerei Hoplite (3 sp) 5 | 9.9287 | 9.9287
+        npc 277133 Sargerei Hoplite (0 sp) 5 | - | -  <-- NOT SPAWNED
+        npc 77132 Sargerei Zealot (3 sp) 5 | 8.8563 | 8.8563
+        npc 277132 Sargerei Zealot (0 sp) 5 | - | -  <-- NOT SPAWNED
+        npc 75358 Arnokk the Burner (5 sp) 5 | 11.6071 | 11.6071  <-- LOW vs references
+        npc 77147 Iron Thunderguard (20 sp) 5 | 8.3709 | 8.3709
+        npc 75749 Grom'kar Deadeye (24 sp) 5 | 10.2866 | 10.2866  <-- LOW vs references
+        npc 75747 Grom'kar Vanguard (18 sp) 5 | 9.9878 | 9.9878
+        npc 85088 Iron Looter (1 sp) 5 | 6.0071 | 6.0071
+        npc 76314 Sentry Cannon (9 sp) 5 | 3.7123 | 3.7123
+        npc 76181 Ragemaw Worg (4 sp) 5 | 4.1349 | 4.1349
+        npc 279511 Blazing Trickster (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 79511 Blazing Trickster (6 sp) 4 | 2.2615 | 2.2615
+        npc 77927 Son of the Beast (1 sp) 4 | 2.7163 | 2.7163
+        npc 84431 Greldrok the Cunning (1 sp) 4 | 3.3826 | 3.3826
+        npc 819833 Verdant Mandragora (1) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 81983 Verdant Mandragora (1 sp) 4 | 3.2405 | 3.2405
+        npc 819834 Verdant Mandragora (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 77816 Borka the Brute (0 sp) 4 | 21.8189 | 21.8189  <-- NOT SPAWNED
+        npc 277134 Sargerei Cleric (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 77134 Sargerei Cleric (1 sp) 4 | 5.4841 | 5.4841
+        creature-loot 76595 (no creature uses this lootid)
+        creature-loot 76104 (no creature uses this lootid)
+        npc 75210 Bloodmaul Warder (5 sp) 4 | 8.2588 | 8.2588  <-- LOW vs references
+        npc 75193 Bloodmaul Overseer (5 sp) 4 | 8.3309 | 8.3309  <-- LOW vs references
+        npc 78973 Razz Ricketroz (1 sp) 4 | 10.6639 | 10.6639  <-- LOW vs references
+        npc 77120 Warlord Zaela (3 sp) 3 | 12.4685 | 12.4685  <-- LOW vs references
+        npc 277120 Seigneur de guerre Zae (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 75194 Gnasher (1 sp) 3 | 0.4119 | 0.4119
+        npc 74790 Gug'rokk (1 sp) 3 | 9.0654 | 9.0654  <-- LOW vs references
+        npc 274790 Gugrokk (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 874790 Gugrokk (8) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 83389 Ironwing Flamespitter (4 sp) 3 | 2.1434 | 2.1434
+        npc 583389 Grom'kar Footsoldier (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 80524 Underseer Bloodmane (1 sp) 3 | 2.0088 | 2.0088
+        npc 84978 Bloodmaul Enforcer (8 sp) 3 | 6.3525 | 6.3525  <-- LOW vs references
+        npc 847677 Twisted Abomination (1 (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 84767 Twisted Abomination (7 sp) 3 | 3.8054 | 3.8054
+        npc 847678 Twisted Abomination (2 (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 81864 Dreadpetal (111 sp) 3 | 4.1773 | 4.1773
+        npc 281864 Dreadpetal (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 81767 Bloodmaul Flamespeaker (4 sp) 3 | 9.9635 | 9.9635  <-- LOW vs references
+        npc 81750 Bloodmaul Ogron (3 sp) 3 | 14.2011 | 14.2011  <-- LOW vs references
+        npc 800056 Skylord Tovra (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 800055 Skylord Tovra (1) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 80005 Skylord Tovra (0 sp) 3 | 10.9104 | 10.9104  <-- NOT SPAWNED
+        npc 276263 Sargerei Magus (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 500637 Sargerei Magus (1) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 500638 Sargerei Magus (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 76263 Sargerei Magus (0 sp) 3 | 9.7283 | 9.7283  <-- NOT SPAWNED
+        npc 75198 Bloodmaul Geomancer (5 sp) 3 | 8.239 | 8.239  <-- LOW vs references
+        npc 75191 Bloodmaul Slaver (16 sp) 3 | 5.9927 | 5.9927
+        npc 74349 Bloodmaul Magma Binder (3 sp) 3 | 6.2204 | 6.2204  <-- LOW vs references
+        npc 86106 Iron Cannoneer (4 sp) 3 | 22.1621 | 22.1621  <-- LOW vs references
+        npc 85822 Iron Cannoneer (5 sp) 3 | 19.0154 | 19.0154  <-- LOW vs references
+        npc 77024 Grom'kar Vanguard (41 sp) 3 | 12.6823 | 12.6823  <-- LOW vs references
+        npc 77023 Grom'kar Deadeye (39 sp) 3 | 13.0077 | 13.0077  <-- LOW vs references
+        npc 77561 Dr. Gloom (1 sp) 2 | 1.642 | 1.642
+        npc 84989 Infested Icecaller (4 sp) 2 | 1.8658 | 1.8658
+        npc 849900 Infested Icecaller (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 849899 Infested Icecaller (1) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 284989 Infested Icecaller (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 84957 Putrid Pyromancer (3 sp) 2 | 2.3673 | 2.3673
+        npc 849577 Putrid Pyromancer (1) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 849578 Putrid Pyromancer (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81985 Everbloom Tender (7 sp) 2 | 2.9188 | 2.9188
+        npc 819845 Gnarlroot (2) (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81984 Gnarlroot (1 sp) 2 | 4.3382 | 4.3382  <-- LOW vs references
+        npc 81820 Everbloom Mender (8 sp) 2 | 3.1283 | 3.1283
+        npc 818190 Everbloom Naturalist ( (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 818191 Everbloom Naturalist ( (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 81819 Everbloom Naturalist (16 sp) 2 | 3.1556 | 3.1556
+        npc 281819 Everbloom Naturalist (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 79510 Cackling Pyromaniac (12 sp) 2 | 2.4572 | 2.4572
+        npc 279510 Cackling Pyromaniac (0 sp) 2 | - | -  <-- NOT SPAWNED
+        npc 79508 Felborne Abyssal (0 sp) 2 | 2.0948 | 2.0948  <-- NOT SPAWNED
+        creature-loot 75979 (no creature uses this lootid)
+        creature-loot 75715 (no creature uses this lootid)
+        creature-loot 75652 (no creature uses this lootid)
+        creature-loot 75459 (no creature uses this lootid)
+        creature-loot 75451 (no creature uses this lootid)
+        npc 75272 Bloodmaul Ogre Mage (5 sp) 2 | 7.4194 | 7.4194  <-- LOW vs references
+        npc 86108 Iron Siegecaller (1 sp) 2 | 11.25 | 11.25  <-- LOW vs references
+        npc 84886 Iron Lookout (2 sp) 2 | 8.046 | 8.046  <-- LOW vs references
+        npc 77529 Yazheera the Incinerat (1 sp) 1 | 1.2682 | 1.2682
+        npc 77526 Scout Goreseeker (1 sp) 1 | 1.7124 | 1.7124
+        npc 863723 Melded Berserker (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 863722 Melded Berserker (1) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 86372 Melded Berserker (4 sp) 1 | 3.1757 | 3.1757  <-- LOW vs references
+        npc 852322 Infested Venomfang (1) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 85232 Infested Venomfang (1 sp) 1 | 1.4274 | 1.4274
+        npc 852323 Infested Venomfang (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 583392 Grom'kar Footsoldier (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 83392 Rampaging Clefthoof (4 sp) 1 | 1.8821 | 1.8821
+        npc 79507 Felguard (4 sp) 1 | 2.5675 | 2.5675  <-- LOW vs references
+        npc 279507 Felguard (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 278728 Shaadum (2) (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 78728 Shaadum (1 sp) 1 | 2.439 | 2.439  <-- LOW vs references
+        npc 75794 Burning Blademaster (15 sp) 1 | 1.9288 | 1.9288
+        npc 84944 Iron Horde Scout (8 sp) 1 | 10.585 | 10.585  <-- LOW vs references
+        npc 74892 Iron Boltblaster (0 sp) 1 | - | -  <-- NOT SPAWNED
+        npc 80552 Grom'kar Siegesmith (10 sp) 0.97 | 2.0569 | 2.0569  <-- LOW vs references
+        npc 72362 Ku'targ the Voidseer (1 sp) 0.84 | 1.124 | 1.124
+        npc 84990 Addled Arcanomancer (4 sp) 0.74 | 1.8199 | 1.8199  <-- LOW vs references
+        npc 84506 Kurgthuk the Merciless (1 sp) 0.67 | 4.4705 | 4.4705  <-- LOW vs references
+        npc 86499 Iron Warden (3 sp) 0.63 | 1.0357 | 1.0357
+        npc 75209 Molten Earth Elemental (2 sp) 0.61 | 2.0159 | 2.0159  <-- LOW vs references
+        npc 77047 Fireblade Invoker (9 sp) 0.61 | 1.7125 | 1.7125  <-- LOW vs references
+        npc 85136 Hulking Brute (4 sp) 0.52 | 1.1107 | 1.1107  <-- LOW vs references
+        npc 75211 Magma Lord (1 sp) 0.52 | 1.7019 | 1.7019  <-- LOW vs references
+        npc 85128 Iron Bloodburner (2 sp) 0.47 | 1.0355 | 1.0355  <-- LOW vs references
+        npc 75820 Vengeful Magma Element (3 sp) 0.42 | 1.5433 | 1.5433  <-- LOW vs references
+        npc 86528 Iron Deadshot (7 sp) 0.41 | 1.0206 | 1.0206  <-- LOW vs references
+        npc 75406 Slagna (1 sp) 0.41 | 1.7441 | 1.7441  <-- LOW vs references
+        npc 86536 Iron Bulwark (14 sp) 0.36 | 0.8912 | 0.8912  <-- LOW vs references
+        npc 85127 Iron Cauterizer (5 sp) 0.33 | 0.878 | 0.878  <-- LOW vs references
+        npc 85124 Iron Enforcer (4 sp) 0.31 | 0.9208 | 0.9208  <-- LOW vs references
+        npc 75043 Karnoth (0 sp) 0.2 | 0.1086 | 0.1086  <-- NOT SPAWNED
+        npc 76097 Solar Familiar (2 sp) 0.09 | 0.2075 | 0.2075  <-- LOW vs references
+        npc 276097 Solar Familiar (2) (0 sp) 0.09 | - | -  <-- NOT SPAWNED
+        npc 876097 Solar Familiar (8) (0 sp) 0.09 | - | -  <-- NOT SPAWNED
+        npc 76102 Air Familiar (1 sp) 0.56 | 0.0374 | 0.0374
+        npc 276102 Air Familiar (2) (0 sp) 0.56 | - | -  <-- NOT SPAWNED
+        npc 876102 Air Familiar (8) (0 sp) 0.56 | - | -  <-- NOT SPAWNED
+        npc 76145 Grand Defense Construc (1 sp) 2 | 1.5096 | 1.5096
+        npc 77559 Solar Magnifier (2 sp) 3 | 1.5384 | 1.5384
+        npc 277559 Solar Magnifier (2) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 877559 Solar Magnifier (8) (0 sp) 3 | - | -  <-- NOT SPAWNED
+        npc 76087 Defense Construct (1 sp) 4 | 2.3282 | 2.3282
+        npc 276087 Defense Construct (2) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 876087 Defense Construct (8) (0 sp) 4 | - | -  <-- NOT SPAWNED
+        npc 79463 Radiant Supernova (1 sp) 6 | 4.2301 | 4.2301
+        npc 79467 Adept of the Dawn (3 sp) 7 | 5.1429 | 5.1429
+        npc 279467 Adept of the Dawn (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 879467 Adept of the Dawn (8) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 78933 Herald of Sunrise (1 sp) 7 | 4.6681 | 4.6681
+        npc 278933 Herald of Sunrise (2) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 878933 Herald of Sunrise (8) (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 78932 Driving Gale-Caller (3 sp) 7 | 5.9733 | 5.9733
+        npc 278932 Driving Gale-Caller (2 (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 878932 Driving Gale-Caller (8 (0 sp) 7 | - | -  <-- NOT SPAWNED
+        npc 79469 Whirling Dervish (2 sp) 8 | 5.2533 | 5.2533
+        npc 76132 Soaring Chakram Master (4 sp) 8 | 4.9812 | 4.9812
+        npc 276132 Soaring Chrakram Maste (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 876132 Soaring Chrakram Maste (0 sp) 8 | - | -  <-- NOT SPAWNED
+        npc 79466 Initiate of the Rising (3 sp) 9 | 7.0717 | 7.0717
+        npc 79303 Adorned Bladetalon (3 sp) 9 | 6.6416 | 6.6416
+        npc 279303 Adorned Bladetalon (2) (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 879303 Adorned Bladetalon (8) (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 76205 Blooded Bladefeather (2 sp) 9 | 4.85 | 4.85
+        npc 276205 Blooded Bladefeather ( (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 876205 Blooded Bladefeather ( (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 76116 Diving Chakram Spinner (3 sp) 9 | 6.7389 | 6.7389
+        npc 276116 Diving Chakram Spinner (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 876116 Diving Chakram Spinner (0 sp) 9 | - | -  <-- NOT SPAWNED
+        npc 79462 Blinding Solar Flare (2 sp) 10 | 6.0051 | 6.0051
+        npc 279462 Blinding Solar Flare ( (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 879462 Blinding Solar Flare ( (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 76154 Skyreach Raven Whisper (1 sp) 10 | 6.0253 | 6.0253
+        npc 276154 Skyreach Raven Whisper (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 876154 Skyreach Raven Whisper (0 sp) 10 | - | -  <-- NOT SPAWNED
+        npc 77605 Whirling Dervish (1 sp) 11 | 6.5337 | 6.5337
+        npc 277605 Whirling Dervish (2) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 877605 Whirling Dervish (8) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 75975 Skyreach Overlord (1 sp) 11 | 7.2015 | 7.2015
+        npc 275975 Skyreach Overlord (2) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 875975 Skyreach Overlord (8) (0 sp) 11 | - | -  <-- NOT SPAWNED
+        npc 76376 Skyreach Arcanologist (1 sp) 12 | 20.0812 | 20.0812
+        npc 276376 Skyreach Arcanologist  (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 876376 Skyreach Arcanologist  (0 sp) 12 | - | -  <-- NOT SPAWNED
+        npc 87448 Ironworker (18 sp) -8 | 19.3041 | 19.3041  <-- LOW vs references
+        npc 1787448 Ironworker (0 sp) -8 | - | -  <-- NOT SPAWNED
+        go-loot 234164 GO [234164] (0 sp) -2.755 | -2.755 | -2.755  <-- NO GO SPAWNED
+        go-loot 234165 GO [234165] (0 sp) -15.9316 | -15.9316 | -15.9316  <-- NO GO SPAWNED
+        MISSING IN LIVE: uwow npc 75426 Bloodmaul Overseer (1 sp) 8.098 | dump 8.098  <-- MISSING
+        MISSING IN LIVE: uwow npc 75459 Plagued Bat (31 sp) 3.5305 | dump 3.5305  <-- MISSING
+        MISSING IN LIVE: uwow npc 75452 Bonemaw (1 sp) 17.4303 | dump 17.4303  <-- MISSING
+        MISSING IN LIVE: uwow npc 75451 Defiled Spirit (12 sp) 2.8436 | dump 2.8436  <-- MISSING
+        MISSING IN LIVE: uwow npc 75506 Shadowmoon Loyalist (7 sp) 8.2343 | dump 8.2343  <-- MISSING
+        MISSING IN LIVE: uwow npc 75509 Sadana Bloodfury (1 sp) 21.3393 | dump 21.3393  <-- MISSING
+        MISSING IN LIVE: uwow npc 75652 Void Spawn (9 sp) 2.4256 | dump 2.4256  <-- MISSING
+        MISSING IN LIVE: uwow npc 75715 Reanimated Ritual Bone (15 sp) 3.0515 | dump 3.0515  <-- MISSING
+        MISSING IN LIVE: uwow npc 75713 Shadowmoon Bone-Mender (3 sp) 9.512 | dump 9.512  <-- MISSING
+        MISSING IN LIVE: uwow npc 75829 Nhallish (1 sp) 24.2923 | dump 24.2923  <-- MISSING
+        MISSING IN LIVE: uwow npc 75839 Vigilant Kaathar (0 sp) 18.3191 | dump 18.3191  <-- MISSING
+        MISSING IN LIVE: uwow npc 75927 Azzakel (0 sp) 18.8179 | dump 18.8179  <-- MISSING
+        MISSING IN LIVE: uwow npc 75964 Ranjit (1 sp) 14.8539 | dump 14.8539  <-- MISSING
+        MISSING IN LIVE: uwow npc 75979 Exhumed Spirit (0 sp) 2.8436 | dump 2.8436  <-- MISSING
+        MISSING IN LIVE: uwow npc 76104 Monstrous Corpse Spide (7 sp) 5.3506 | dump 5.3506  <-- MISSING
+        MISSING IN LIVE: uwow npc 76141 Araknath (1 sp) 2.9804 | dump 2.9804  <-- MISSING
+        MISSING IN LIVE: uwow npc 76149 Dread Raven (0 sp) 0.4782 | dump 0.4782  <-- MISSING
+        MISSING IN LIVE: uwow npc 76177 Soulbinder Nyami (0 sp) 17.6552 | dump 17.6552  <-- MISSING
+        MISSING IN LIVE: uwow npc 76266 High Sage Viryx (1 sp) 5.5096 | dump 5.5096  <-- MISSING
+        MISSING IN LIVE: uwow npc 76407 Ner'zhul (1 sp) 12.922 | dump 12.922  <-- MISSING
+        MISSING IN LIVE: uwow npc 76446 Shadowmoon Enslaver (7 sp) 14.6612 | dump 14.6612  <-- MISSING
+        MISSING IN LIVE: uwow npc 76595 Sargerei Soulpriest (0 sp) 8.7869 | dump 8.7869  <-- MISSING
+        MISSING IN LIVE: uwow npc 77006 Corpse Skitterling (81 sp) 4.0811 | dump 4.0811  <-- MISSING
+        MISSING IN LIVE: uwow npc 77081 The Lanticore (0 sp) 0.2959 | dump 0.2959  <-- MISSING
+        MISSING IN LIVE: uwow npc 77080 Sargerei Arbiter (0 sp) 7.6923 | dump 7.6923  <-- MISSING
+        MISSING IN LIVE: uwow npc 77700 Shadowmoon Exhumer (4 sp) 10.7747 | dump 10.7747  <-- MISSING
+        MISSING IN LIVE: uwow npc 77889 Grom'tash the Destruct (1 sp) 0.1473 | dump 0.1473  <-- MISSING
+        MISSING IN LIVE: uwow npc 79093 Skyreach Sun Talon (9 sp) 0.0177 | dump 0.0177  <-- MISSING
+        MISSING IN LIVE: uwow npc 79208 Blackrock Enforcer (5 sp) 16.5059 | dump 16.5059  <-- MISSING
+        MISSING IN LIVE: uwow npc 79200 Blackrock Forge Specia (5 sp) 17.8176 | dump 17.8176  <-- MISSING
+        MISSING IN LIVE: uwow npc 80400 Iron Assembly Warden (0 sp) 12.1806 | dump 12.1806  <-- MISSING
+        MISSING IN LIVE: uwow npc 80409 Markog Aba'dir (1 sp) 14.7143 | dump 14.7143  <-- MISSING
+        MISSING IN LIVE: uwow npc 80411 Iron Marksman (1 sp) 22.3913 | dump 22.3913  <-- MISSING
+        MISSING IN LIVE: uwow npc 80422 Iron Marksman (1 sp) 19.1992 | dump 19.1992  <-- MISSING
+        MISSING IN LIVE: uwow npc 80677 Iron Journeyman (35 sp) 29.4524 | dump 29.4524  <-- MISSING
+        MISSING IN LIVE: uwow npc 80708 Iron Taskmaster (12 sp) 19.3958 | dump 19.3958  <-- MISSING
+        MISSING IN LIVE: uwow npc 81117 Karnor the Cruel (1 sp) 10.6285 | dump 10.6285  <-- MISSING
+        MISSING IN LIVE: uwow npc 81522 Witherbark (1 sp) 21.6028 | dump 21.6028  <-- MISSING
+        MISSING IN LIVE: uwow npc 82039 Rockspine Stinger (31 sp) 0.885 | dump 0.885  <-- MISSING
+        MISSING IN LIVE: uwow npc 82556 Drakonid Monstrosity (2 sp) 5.966 | dump 5.966  <-- MISSING
+        MISSING IN LIVE: uwow npc 82597 Grom'kar Captain (0 sp) 21.8939 | dump 21.8939  <-- MISSING
+        MISSING IN LIVE: uwow npc 82594 Grimrail Loader (0 sp) 21.7024 | dump 21.7024  <-- MISSING
+        MISSING IN LIVE: uwow npc 82682 Archmage Sol (1 sp) 21.3763 | dump 21.3763  <-- MISSING
+        MISSING IN LIVE: uwow npc 83578 Ogron Laborer (4 sp) 3.7715 | dump 3.7715  <-- MISSING
+        MISSING IN LIVE: uwow npc 83846 Yalnu (1 sp) 13.3565 | dump 13.3565  <-- MISSING
+        MISSING IN LIVE: uwow npc 83894 Dulhu (1 sp) 21.9516 | dump 21.9516  <-- MISSING
+        MISSING IN LIVE: uwow npc 84550 Xeri'tac (1 sp) 10.607 | dump 10.607  <-- MISSING
+        MISSING IN LIVE: uwow npc 84554 Venom-Crazed Pale One (0 sp) 0.1517 | dump 0.1517  <-- MISSING
+        MISSING IN LIVE: uwow npc 84841 Iron Dockworker (4 sp) 21.3447 | dump 21.3447  <-- MISSING
+        MISSING IN LIVE: uwow npc 84859 Iron Cleaver (2 sp) 10.1871 | dump 10.1871  <-- MISSING
+        MISSING IN LIVE: uwow npc 84860 Iron Earthbinder (1 sp) 13.3218 | dump 13.3218  <-- MISSING
+        MISSING IN LIVE: uwow npc 85711 Aquatic Technician (4 sp) 17.6282 | dump 17.6282  <-- MISSING
+        MISSING IN LIVE: uwow npc 85748 Iron Mauler (1 sp) 46.0541 | dump 46.0541  <-- MISSING
+        MISSING IN LIVE: uwow npc 86607 Iron Flame Technician (6 sp) 8.9872 | dump 8.9872  <-- MISSING
+        MISSING IN LIVE: uwow npc 86609 Iron Warmaster (3 sp) 9.1643 | dump 9.1643  <-- MISSING
+        MISSING IN LIVE: uwow npc 87252 Unruly Ogron (1 sp) 2.8571 | dump 2.8571  <-- MISSING
+        MISSING IN LIVE: uwow npc 87229 Iron Blood Mage (2 sp) 23.7203 | dump 23.7203  <-- MISSING
+        MISSING IN LIVE: uwow npc 87411 Workshop Guardian (6 sp) 11.5789 | dump 11.5789  <-- MISSING
+        MISSING IN LIVE: uwow npc 87515 Iron Flame Binder (6 sp) 12.6445 | dump 12.6445  <-- MISSING
+        MISSING IN LIVE: uwow npc 87521 Iron Slag-Shaper (2 sp) 8.2889 | dump 8.2889  <-- MISSING
+        MISSING IN LIVE: uwow npc 87719 Ogron Hauler (1 sp) 0.0857 | dump 0.0857  <-- MISSING
+        MISSING IN LIVE: uwow npc 87771 Slagshop Worker (10 sp) 31.0382 | dump 31.0382  <-- MISSING
+        MISSING IN LIVE: uwow npc 87780 Slagshop Brute (2 sp) 24.6265 | dump 24.6265  <-- MISSING
+        MISSING IN LIVE: uwow npc 87841 Grom'kar Firemender (1 sp) 12.8417 | dump 12.8417  <-- MISSING
+        MISSING IN LIVE: uwow npc 87989 Forgemistress Flamehan (1 sp) 4.1096 | dump 4.1096  <-- MISSING
+        MISSING IN LIVE: uwow npc 88902 Mol'dana Two-Blade (1 sp) 9.4065 | dump 9.4065  <-- MISSING
+        MISSING IN LIVE: uwow npc 75815 Iron Shredder (44 sp) 0.0146 | dump 0.0146  <-- MISSING
+        MISSING IN LIVE: uwow npc 77106 Thunderlord Wrangler (15 sp) 0.0051 | dump 0.0051  <-- MISSING
+        MISSING IN LIVE: uwow npc 77100 Iron Engineer (6 sp) 13.9051 | dump 13.9051  <-- MISSING
+        MISSING IN LIVE: uwow npc 78039 Iron Crag-Leaper (6 sp) 1.5972 | dump 1.5972  <-- MISSING
+        MISSING IN LIVE: uwow npc 78168 Darktide Guardian (18 sp) 0.1274 | dump 0.1274  <-- MISSING
+        MISSING IN LIVE: uwow npc 78190 Darktide Rylakinator-3 (2 sp) 0.0866 | dump 0.0866  <-- MISSING
+        MISSING IN LIVE: uwow npc 78196 Iron Horde Packbeast (3 sp) 0.0669 | dump 0.0669  <-- MISSING
+        MISSING IN LIVE: uwow npc 78210 Grom'kar Pulverizer (7 sp) 5.7803 | dump 5.7803  <-- MISSING
+        MISSING IN LIVE: uwow npc 78226 Iron Gladiator (12 sp) 1.2081 | dump 1.2081  <-- MISSING
+        MISSING IN LIVE: uwow npc 78328 Darktide Rylakinator-3 (10 sp) 0.0565 | dump 0.0565  <-- MISSING
+        MISSING IN LIVE: uwow npc 78550 Controlled Darkwing (10 sp) 0.0251 | dump 0.0251  <-- MISSING
+        MISSING IN LIVE: uwow npc 78673 Noxious Riverhopper (104 sp) 0.034 | dump 0.034  <-- MISSING
+        MISSING IN LIVE: uwow npc 79586 Iron Peon (36 sp) 10.3448 | dump 10.3448  <-- MISSING
+        MISSING IN LIVE: uwow npc 79591 Warsong Initiate (11 sp) 0.8465 | dump 0.8465  <-- MISSING
+        MISSING IN LIVE: uwow npc 79650 Highmaul Emissary Guar (6 sp) 0.2109 | dump 0.2109  <-- MISSING
+        MISSING IN LIVE: uwow npc 79725 Captain Ironbeard (1 sp) 0.2441 | dump 0.2441  <-- MISSING
+        MISSING IN LIVE: uwow npc 79754 Warsong Initiate (9 sp) 0.9221 | dump 0.9221  <-- MISSING
+        MISSING IN LIVE: uwow npc 80690 Goren Gouger (57 sp) 0.0049 | dump 0.0049  <-- MISSING
+        MISSING IN LIVE: uwow npc 81207 Drywind Bonepicker (22 sp) 0.0424 | dump 0.0424  <-- MISSING
+        MISSING IN LIVE: uwow npc 84002 Darkwing Matron (17 sp) 0.0021 | dump 0.0021  <-- MISSING
+        MISSING IN LIVE: uwow npc 85277 Iron Laborer (38 sp) 0.0232 | dump 0.0232  <-- MISSING
+        MISSING IN LIVE: uwow npc 85357 Darkwing Adolescent (13 sp) 0.0065 | dump 0.0065  <-- MISSING
+        MISSING IN LIVE: uwow npc 85511 Grom'kar Sharpshooter (16 sp) 29.4854 | dump 29.4854  <-- MISSING
+        MISSING IN LIVE: uwow npc 86405 Gruesome Torturer (3 sp) 0.0103 | dump 0.0103  <-- MISSING
+        MISSING IN LIVE: uwow npc 86571 Durp the Hated (1 sp) 0.0494 | dump 0.0494  <-- MISSING
+        MISSING IN LIVE: uwow npc 86582 Morgo Kain (1 sp) 0.1515 | dump 0.1515  <-- MISSING
+        MISSING IN LIVE: uwow npc 86577 Horgg (1 sp) 0.4732 | dump 0.4732  <-- MISSING
+        MISSING IN LIVE: uwow npc 89675 Commander Org'mok (1 sp) 0.4656 | dump 0.4656  <-- MISSING
+        MISSING IN LIVE: uwow npc 89703 Bleeding Hollow Cabali (10 sp) 5.2166 | dump 5.2166  <-- MISSING
+        MISSING IN LIVE: uwow npc 89706 Bleeding Hollow Brute (15 sp) 6.4374 | dump 6.4374  <-- MISSING
+        MISSING IN LIVE: uwow npc 89705 Bleeding Hollow Impale (18 sp) 5.5897 | dump 5.5897  <-- MISSING
+        MISSING IN LIVE: uwow npc 89714 Fel Ooze (27 sp) 0.0042 | dump 0.0042  <-- MISSING
+        MISSING IN LIVE: uwow npc 89699 Bleeding Hollow Hunter (31 sp) 5.5374 | dump 5.5374  <-- MISSING
+        MISSING IN LIVE: uwow npc 89748 Felborn Instructor (7 sp) 4.463 | dump 4.463  <-- MISSING
+        MISSING IN LIVE: uwow npc 89754 Felblood Warlock (13 sp) 4.6034 | dump 4.6034  <-- MISSING
+        MISSING IN LIVE: uwow npc 89777 Grom'kar Leadslinger (22 sp) 4.48 | dump 4.48  <-- MISSING
+        MISSING IN LIVE: uwow npc 89810 Grom'kar Reinforcement (12 sp) 4.4612 | dump 4.4612  <-- MISSING
+        MISSING IN LIVE: uwow npc 89936 Grom'kar Dockhand (2 sp) 4.3458 | dump 4.3458  <-- MISSING
+        MISSING IN LIVE: uwow npc 89952 Iron Rearguard (8 sp) 37.8573 | dump 37.8573  <-- MISSING
+        MISSING IN LIVE: uwow npc 89857 Grom'kar Sentry (18 sp) 15.5912 | dump 15.5912  <-- MISSING
+        MISSING IN LIVE: uwow npc 89935 Grom'kar Warsmith (15 sp) 4.3819 | dump 4.3819  <-- MISSING
+        MISSING IN LIVE: uwow npc 89973 Grom'kar Beastbreaker (12 sp) 4.7179 | dump 4.7179  <-- MISSING
+        MISSING IN LIVE: uwow npc 90024 Sergeant Mor'grak (1 sp) 0.4658 | dump 0.4658  <-- MISSING
+        MISSING IN LIVE: uwow npc 90066 Felblood Warrior (29 sp) 4.4335 | dump 4.4335  <-- MISSING
+        MISSING IN LIVE: uwow npc 90094 Harbormaster Korak (1 sp) 0.0398 | dump 0.0398  <-- MISSING
+        MISSING IN LIVE: uwow npc 90107 Demolitionist Megachar (0 sp) 13.7508 | dump 13.7508  <-- MISSING
+        MISSING IN LIVE: uwow npc 90122 Zoug the Heavy (1 sp) 0.0422 | dump 0.0422  <-- MISSING
+        MISSING IN LIVE: uwow npc 90163 Ogron Hauler (1 sp) 0.4662 | dump 0.4662  <-- MISSING
+        MISSING IN LIVE: uwow npc 90136 Grom'kar Cauterizer (7 sp) 4.9029 | dump 4.9029  <-- MISSING
+        MISSING IN LIVE: uwow npc 90189 Foreman Bruntza (0 sp) 33.4395 | dump 33.4395  <-- MISSING
+        MISSING IN LIVE: uwow npc 90221 Rulkrik the Pillager (0 sp) 40.4137 | dump 40.4137  <-- MISSING
+        MISSING IN LIVE: uwow npc 90222 Bleeding Hollow Looter (0 sp) 21.0526 | dump 21.0526  <-- MISSING
+        MISSING IN LIVE: uwow npc 90210 Bleeding Hollow Scaven (0 sp) 4.6762 | dump 4.6762  <-- MISSING
+        MISSING IN LIVE: uwow npc 90211 Bleeding Hollow Looter (0 sp) 30.9233 | dump 30.9233  <-- MISSING
+        MISSING IN LIVE: uwow npc 90224 Greater Warlock (0 sp) 32.9416 | dump 32.9416  <-- MISSING
+        MISSING IN LIVE: uwow npc 90225 Shadow Vanguard (0 sp) 42.9532 | dump 42.9532  <-- MISSING
+        MISSING IN LIVE: uwow npc 90245 Highlands Axebeak (11 sp) 0.0073 | dump 0.0073  <-- MISSING
+        MISSING IN LIVE: uwow npc 90312 Sethekk Neophyte (23 sp) 0.0778 | dump 0.0778  <-- MISSING
+        MISSING IN LIVE: uwow npc 90392 Grom'kar Deadeye (0 sp) 47.6667 | dump 47.6667  <-- MISSING
+        MISSING IN LIVE: uwow npc 90397 Grom'kar Punisher (21 sp) 40.4968 | dump 40.4968  <-- MISSING
+        MISSING IN LIVE: uwow npc 90399 Grom'kar Deadeye (12 sp) 39.1502 | dump 39.1502  <-- MISSING
+        MISSING IN LIVE: uwow npc 90393 Grom'kar Bulwark (0 sp) 32.3263 | dump 32.3263  <-- MISSING
+        MISSING IN LIVE: uwow npc 90398 Grom'kar Bulwark (21 sp) 42.3787 | dump 42.3787  <-- MISSING
+        MISSING IN LIVE: uwow npc 90482 Felsworn Berserker (10 sp) 3.269 | dump 3.269  <-- MISSING
+        MISSING IN LIVE: uwow npc 90483 Felsworn Berserker (7 sp) 2.57 | dump 2.57  <-- MISSING
+        MISSING IN LIVE: uwow npc 90497 Iron Sniper (10 sp) 3.3561 | dump 3.3561  <-- MISSING
+        MISSING IN LIVE: uwow npc 90510 Iron Siegesmith (15 sp) 4.7875 | dump 4.7875  <-- MISSING
+        MISSING IN LIVE: uwow npc 90519 Cindral the Wildfire (1 sp) 0.1722 | dump 0.1722  <-- MISSING
+        MISSING IN LIVE: uwow npc 90620 Felborn Enforcer (4 sp) 0.0835 | dump 0.0835  <-- MISSING
+        MISSING IN LIVE: uwow npc 90649 Sethekk Dreadclaw (18 sp) 0.0234 | dump 0.0234  <-- MISSING
+        MISSING IN LIVE: uwow npc 90851 Bleeding Hollow Cabali (0 sp) 15.5278 | dump 15.5278  <-- MISSING
+        MISSING IN LIVE: uwow npc 90885 Rogond the Tracker (1 sp) 0.1216 | dump 0.1216  <-- MISSING
+        MISSING IN LIVE: uwow npc 90884 Bilkor the Thrower (1 sp) 0.2935 | dump 0.2935  <-- MISSING
+        MISSING IN LIVE: uwow npc 90888 Drivnul (1 sp) 0.2233 | dump 0.2233  <-- MISSING
+        MISSING IN LIVE: uwow npc 90887 Dorg the Bloody (2 sp) 0.6954 | dump 0.6954  <-- MISSING
+        MISSING IN LIVE: uwow npc 90936 Bloodhunter Zulk (1 sp) 0.2123 | dump 0.2123  <-- MISSING
+        MISSING IN LIVE: uwow npc 91098 Felspark (1 sp) 0.1393 | dump 0.1393  <-- MISSING
+        MISSING IN LIVE: uwow npc 91106 Felsworn Reaver (32 sp) 4.2785 | dump 4.2785  <-- MISSING
+        MISSING IN LIVE: uwow npc 91232 Commander Krag'goth (2 sp) 0.0339 | dump 0.0339  <-- MISSING
+        MISSING IN LIVE: uwow npc 91243 Tho'gar Gorefist (1 sp) 0.3155 | dump 0.3155  <-- MISSING
+        MISSING IN LIVE: uwow npc 91251 Felsworn Bulwark (22 sp) 3.8681 | dump 3.8681  <-- MISSING
+        MISSING IN LIVE: uwow npc 91250 Iron Warwolf (0 sp) 0.4444 | dump 0.4444  <-- MISSING
+        MISSING IN LIVE: uwow npc 91314 Crimson Stinger (13 sp) 0.1067 | dump 0.1067  <-- MISSING
+        MISSING IN LIVE: uwow npc 91313 Enraged Blood Spirit (12 sp) 39.5237 | dump 39.5237  <-- MISSING
+        MISSING IN LIVE: uwow npc 91301 Bleeding Globule (19 sp) 0.0154 | dump 0.0154  <-- MISSING
+        MISSING IN LIVE: uwow npc 91380 Bleeding Hollow Ambush (0 sp) 97.9592 | dump 97.9592  <-- MISSING
+        MISSING IN LIVE: uwow npc 91599 Iron Grunt (5 sp) 37.7497 | dump 37.7497  <-- MISSING
+        MISSING IN LIVE: uwow npc 91596 Felsworn Prophet (1 sp) 43.3048 | dump 43.3048  <-- MISSING
+        MISSING IN LIVE: uwow npc 91595 Iron Reinforcement (6 sp) 39.7418 | dump 39.7418  <-- MISSING
+        MISSING IN LIVE: uwow npc 91601 Felsworn Soulpriest (7 sp) 37.4787 | dump 37.4787  <-- MISSING
+        MISSING IN LIVE: uwow npc 91597 Iron Piker (4 sp) 33.1585 | dump 33.1585  <-- MISSING
+        MISSING IN LIVE: uwow npc 91593 Iron Dockhand (8 sp) 39.7695 | dump 39.7695  <-- MISSING
+        MISSING IN LIVE: uwow npc 91695 Grand Warlock Nethekur (1 sp) 0.3661 | dump 0.3661  <-- MISSING
+        MISSING IN LIVE: uwow npc 91727 Executor Riloth (1 sp) 0.8569 | dump 0.8569  <-- MISSING
+        MISSING IN LIVE: uwow npc 91721 Forge Engineer (32 sp) 4.5068 | dump 4.5068  <-- MISSING
+        MISSING IN LIVE: uwow npc 91760 Felblood Overseer (9 sp) 4.5809 | dump 4.5809  <-- MISSING
+        MISSING IN LIVE: uwow npc 91764 Felblood Deadeye (13 sp) 4.6745 | dump 4.6745  <-- MISSING
+        MISSING IN LIVE: uwow npc 91832 Grom'kar Warrior (0 sp) 4.5621 | dump 4.5621  <-- MISSING
+        MISSING IN LIVE: uwow npc 91871 Argosh the Destroyer (1 sp) 0.5715 | dump 0.5715  <-- MISSING
+        MISSING IN LIVE: uwow npc 92010 Cyrukh (0 sp) 33.3333 | dump 33.3333  <-- MISSING
+        MISSING IN LIVE: uwow npc 92028 Herald of Chaos (7 sp) 0.0168 | dump 0.0168  <-- MISSING
+        MISSING IN LIVE: uwow npc 92026 Felguard Sentinel (30 sp) 0.0294 | dump 0.0294  <-- MISSING
+        MISSING IN LIVE: uwow npc 92082 Felflame Fiend (24 sp) 0.0011 | dump 0.0011  <-- MISSING
+        MISSING IN LIVE: uwow npc 92083 Shadowheart Fiend (11 sp) 0.0087 | dump 0.0087  <-- MISSING
+        MISSING IN LIVE: uwow npc 92191 Admiral Knar (0 sp) 3.3117 | dump 3.3117  <-- MISSING
+        MISSING IN LIVE: uwow npc 92274 Painmistress Selora (1 sp) 0.116 | dump 0.116  <-- MISSING
+        MISSING IN LIVE: uwow npc 92262 Felblood Corruptor (0 sp) 3.1169 | dump 3.1169  <-- MISSING
+        MISSING IN LIVE: uwow npc 92398 Felblood Evoker (8 sp) 2.2655 | dump 2.2655  <-- MISSING
+        MISSING IN LIVE: uwow npc 92397 Felblood Goliath (24 sp) 2.5351 | dump 2.5351  <-- MISSING
+        MISSING IN LIVE: uwow npc 92396 Felblood Corruptor (20 sp) 2.6502 | dump 2.6502  <-- MISSING
+        MISSING IN LIVE: uwow npc 92411 Overlord Ma'gruth (1 sp) 0.2655 | dump 0.2655  <-- MISSING
+        MISSING IN LIVE: uwow npc 92537 Pale Brute (7 sp) 0.1294 | dump 0.1294  <-- MISSING
+        MISSING IN LIVE: uwow npc 92529 Pale Stabber (16 sp) 0.1102 | dump 0.1102  <-- MISSING
+        MISSING IN LIVE: uwow npc 92531 Pale Spidermaster (7 sp) 0.0815 | dump 0.0815  <-- MISSING
+        MISSING IN LIVE: uwow npc 92552 Belgork (1 sp) 1.2981 | dump 1.2981  <-- MISSING
+        MISSING IN LIVE: uwow npc 92596 Bleeding Hollow Herbal (10 sp) 5.9798 | dump 5.9798  <-- MISSING
+        MISSING IN LIVE: uwow npc 92657 Bleeding Hollow Horror (1 sp) 0.1236 | dump 0.1236  <-- MISSING
+        MISSING IN LIVE: uwow npc 92640 Bleeding Hollow Scaven (17 sp) 6.6972 | dump 6.6972  <-- MISSING
+        MISSING IN LIVE: uwow npc 92647 Felsmith Damorka (1 sp) 0.0168 | dump 0.0168  <-- MISSING
+        MISSING IN LIVE: uwow npc 92706 Felblood Overseer (7 sp) 5.5594 | dump 5.5594  <-- MISSING
+        MISSING IN LIVE: uwow npc 92715 Felsworn Berserker (1 sp) 28.9398 | dump 28.9398  <-- MISSING
+        MISSING IN LIVE: uwow npc 92873 Felsworn Soultwister (11 sp) 3.2682 | dump 3.2682  <-- MISSING
+        MISSING IN LIVE: uwow npc 92922 Tortured Prisoner (3 sp) 0.6036 | dump 0.6036  <-- MISSING
+        MISSING IN LIVE: uwow npc 92977 The Iron Houndmaster (1 sp) 0.6447 | dump 0.6447  <-- MISSING
+        MISSING IN LIVE: uwow npc 93001 Szirek the Twisted (2 sp) 0.6776 | dump 0.6776  <-- MISSING
+        MISSING IN LIVE: uwow npc 93003 Tanaan Gloomhunter (32 sp) 0.0298 | dump 0.0298  <-- MISSING
+        MISSING IN LIVE: uwow npc 93024 Corrupting Fiend (21 sp) 0.0013 | dump 0.0013  <-- MISSING
+        MISSING IN LIVE: uwow npc 93057 Grannok (1 sp) 0.2764 | dump 0.2764  <-- MISSING
+        MISSING IN LIVE: uwow npc 93175 Uncontrolled Distortio (0 sp) 4.7319 | dump 4.7319  <-- MISSING
+        MISSING IN LIVE: uwow npc 93264 Captain Grok'mar (1 sp) 0.7924 | dump 0.7924  <-- MISSING
+        MISSING IN LIVE: uwow npc 93258 Felsworn Conjurer (5 sp) 3.8813 | dump 3.8813  <-- MISSING
+        MISSING IN LIVE: uwow npc 93267 Felsworn Hulk (6 sp) 4.9211 | dump 4.9211  <-- MISSING
+        MISSING IN LIVE: uwow npc 93265 Iron Grimshot (17 sp) 4.6791 | dump 4.6791  <-- MISSING
+        MISSING IN LIVE: uwow npc 93269 Avant-garde gangrelige (14 sp) 4.6014 | dump 4.6014  <-- MISSING
+        MISSING IN LIVE: uwow npc 93263 Iron Warsmith (12 sp) 5.0945 | dump 5.0945  <-- MISSING
+        MISSING IN LIVE: uwow npc 93370 Lok'goron Sentry (13 sp) 5.2468 | dump 5.2468  <-- MISSING
+        MISSING IN LIVE: uwow npc 93579 Iron Scout (37 sp) 43.7351 | dump 43.7351  <-- MISSING
+        MISSING IN LIVE: uwow npc 95053 Deathtalon (1 sp) 0.0196 | dump 0.0196  <-- MISSING
+        MISSING IN LIVE: uwow npc 95056 Doomroller (1 sp) 0.1024 | dump 0.1024  <-- MISSING
+        MISSING IN LIVE: uwow npc 95044 Terrorfist (2 sp) 0.0987 | dump 0.0987  <-- MISSING
+        MISSING IN LIVE: uwow npc 95159 Galthenos (0 sp) 0.0724 | dump 0.0724  <-- MISSING
+        MISSING IN LIVE: uwow npc 95165 Zekaveron (1 sp) 0.0571 | dump 0.0571  <-- MISSING
+        MISSING IN LIVE: uwow npc 95176 Sal'Vendris (0 sp) 0.1516 | dump 0.1516  <-- MISSING
+        MISSING IN LIVE: uwow npc 95170 Kath'naroc (0 sp) 0.3209 | dump 0.3209  <-- MISSING
+        MISSING IN LIVE: uwow npc 95172 Hal'Nazris (0 sp) 0.0624 | dump 0.0624  <-- MISSING
+        MISSING IN LIVE: uwow npc 95173 Xalgros (0 sp) 0.1744 | dump 0.1744  <-- MISSING
+        MISSING IN LIVE: uwow npc 96240 Lok'goron Hashslinger (1 sp) 5.3621 | dump 5.3621  <-- MISSING
+        MISSING IN LIVE: uwow npc 98408 Fel Overseer Mudlump (1 sp) 1.0603 | dump 1.0603  <-- MISSING
+        MISSING IN LIVE: uwow npc 98283 Drakum (1 sp) 0.039 | dump 0.039  <-- MISSING
+        MISSING IN LIVE: uwow npc 98284 Gondar (1 sp) 1.3995 | dump 1.3995  <-- MISSING
+        MISSING IN LIVE: uwow npc 98285 Smashum Grabb (1 sp) 1.2955 | dump 1.2955  <-- MISSING
+
+## Z - quest-related spawns in Frostfire that are under the ground (no walkable layer within 3 yd of Z)
+gameobject guid    4909265  226872 Fomic Ore Deposit          z=  101.12 terrain=  135.84 navmesh=[136.71]
+gameobject guid    4909264  226872 Fomic Ore Deposit          z=   86.54 terrain=  227.59 navmesh=[228.22]
+gameobject guid    4909263  226872 Fomic Ore Deposit          z=  100.75 terrain=  159.94 navmesh=[137.03, 159.8]
+gameobject guid    4909242  226872 Fomic Ore Deposit          z=   84.36 terrain=  195.00 navmesh=[195.65, 242.94, 377.17]
+gameobject guid   31141007  220621 Frostwolf Traveler's Pack  z=   67.52 terrain=  163.80 navmesh=[163.37]

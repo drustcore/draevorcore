@@ -1,0 +1,4 @@
+1c0347bd7e833f74750cc27f8573f8ed46c8ee0b *src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp
+ea132b776faa8fdc88eb87f33b7273957119c7b4 *src/server/scripts/Draenor/Garrison/GarrisonNPC.cpp
+d28ad60d3d264c849d11776497520874f360f5c5 *src/server/scripts/Draenor/Garrison/Buildings/Horde/HFrostwallMines.cpp
+6a59e028443c3468f49a6cdc744f37d8d602209c *src/server/scripts/Draenor/Garrison/Buildings/Alliance/ALunarfallExcavation.cpp

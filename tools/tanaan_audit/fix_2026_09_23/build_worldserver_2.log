@@ -1,0 +1,86 @@
+
+  zlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\zlib\RelWithDebInfo\zlib.lib
+  gsoap.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\gsoap\RelWithDebInfo\gsoap.lib
+  ace.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\ace.dll
+  Detour.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\recastnavigation\Detour\RelWithDebInfo\Detour.lib
+  game.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\RelWithDebInfo\game.lib
+  shared.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\shared\RelWithDebInfo\shared.lib
+  g3dlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\g3dlite\RelWithDebInfo\g3dlib.lib
+  tanaan_jungle.cpp
+  blasted_lands.cpp
+  collision.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\collision\RelWithDebInfo\collision.lib
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(114,17): warning C4553: '==': result of expression not used; did you intend '='? [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(329,38): warning C4060: switch statement contains no 'case' or 'default' labels [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(369,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(376,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(407,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(512,56): warning C4390: ';': empty controlled statement found; is this the intent? [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(506,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(720,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(726,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(845,36): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(863,36): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(868,36): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(1203,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(1218,36): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(1226,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\EasternKingdoms\blasted_lands.cpp(1373,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/EasternKingdoms/blasted_lands.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\TanaanIntro\tanaan_jungle.cpp(2297,6): warning C4552: '!': result of expression not used [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\TanaanIntro\tanaan_jungle.cpp(2301,6): warning C4552: '!': result of expression not used [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\TanaanIntro\tanaan_jungle.cpp(2332,13): warning C4101: 'target': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\TanaanIntro\tanaan_jungle.cpp(2804,4): warning C4060: switch statement contains no 'case' or 'default' labels [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp')
+  
+razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_razorfen_downs(void)" (?AddSC_razorfen_downs@@YAXXZ) already defined in razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_razorfen_downs(void)" (?AddSC_instance_razorfen_downs@@YAXXZ) already defined in instance_razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_amnennar_the_coldbringer.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_amnennar_the_coldbringer(void)" (?AddSC_boss_amnennar_the_coldbringer@@YAXXZ) already defined in boss_amnennar_the_coldbringer.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scarlet_monastery.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scarlet_monastery(void)" (?AddSC_instance_scarlet_monastery@@YAXXZ) already defined in instance_scarlet_monastery.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_headless_horseman.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_headless_horseman(void)" (?AddSC_boss_headless_horseman@@YAXXZ) already defined in boss_headless_horseman.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scholomance.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scholomance(void)" (?AddSC_instance_scholomance@@YAXXZ) already defined in instance_scholomance.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_darkmaster_gandling.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_darkmaster_gandling(void)" (?AddSC_boss_darkmaster_gandling@@YAXXZ) already defined in boss_darkmaster_gandling.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC1" (?NW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC2" (?NW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC1" (?SW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC2" (?SW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * N_WAYPOINT_LOC" (?N_WAYPOINT_LOC@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  scripts.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\RelWithDebInfo\scripts.lib
+  worldserver.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\worldserver.exe
+EXIT=0

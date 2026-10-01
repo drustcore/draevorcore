@@ -1,0 +1,104 @@
+6720	1116	0	Frostfire Ridge
+6742	1116	6720	Frostwind Crag
+6743	1116	6720	Throm'var
+6744	1116	6720	Daggermaw Ravine
+6745	1116	6720	Grulloc's Grotto
+6758	1116	6720	Icescar Boneyard
+6759	1116	6720	Lashwind Cleft
+6774	1116	6720	The Cracking Plains
+6775	1116	6720	Colossal's Fall
+6776	1116	6720	The Boneslag
+6777	1116	6720	Stonefang Outpost
+6778	1116	6720	Icewind Drifts
+6779	1116	6720	Grom'gar
+6781	1116	6720	Altar of Kron
+6782	1116	6720	Ascent of Frostfire
+6783	1116	6720	Refuse Pit
+6784	1116	6720	Magnarok
+6805	1116	6720	Gate of the Breakers
+6810	1116	6720	Giant's Fall
+6817	1116	6720	Grimfrost Hill
+6848	1116	6720	Turgall's Den
+6849	1116	6720	Sootstained Mines
+6850	1116	6720	Sootstained Mining Camp
+6861	1116	6720	Grulloc's Lair
+6864	1116	6720	Bladespire Citadel
+6867	1116	6720	Circle of Blood
+6868	1116	6720	Hall of the Great Hunt
+6869	1116	6720	Wor'gol
+6871	1116	6720	Farseer's Rock
+6875	1116	6720	Bladespire Throne
+6902	1116	6720	Reeg'ak's Nest
+6903	1116	6720	Melted Burrow
+6905	1116	6720	Gormaul Tower
+6906	1116	6720	Frostwall Approach
+6907	1116	6720	Mor'dul Tower
+6911	1116	6720	Pit of the Devourer
+6929	1116	6720	Frostboar Drifts
+6939	1116	6720	Butcher's Rise
+6956	1116	6720	Gronnstalkers' Cache
+6958	1116	6720	Pool of Visions
+6962	1116	6720	Bladespire Ravine
+6964	1116	6720	Stonefang Ridge
+6965	1116	6720	Thunder Pass
+6966	1116	6720	Shivering Trench
+6968	1116	6720	Stonefury Cliffs
+6969	1116	6720	Bloodmaul Slag Mines
+6983	1116	6720	Iron Siegeworks
+6994	1116	6720	Bones of Agurak
+6995	1116	6720	Agurak's Fall
+7004	1116	6720	Frostwall
+7005	1116	6720	Snowfall Alcove
+7006	1116	6720	Coldsnap Bluffs
+7009	1116	6720	Frost Den
+7011	1116	6720	Frostbite Hollow
+7012	1116	6720	Sleeper's Lair
+7013	1116	6720	Bloodmaul Stronghold
+7014	1116	6720	Thunder Pass
+7018	1116	6720	Ruins of Ata'gar
+7019	1116	6720	The Gloomspire
+7024	1116	6720	Iceblister Den
+7033	1116	6720	Darkspear's Edge
+7047	1116	6720	Forbidden Glacier
+7054	1116	6720	Blade's Edge Mountain
+7055	1116	6720	Southwind Cliffs
+7058	1116	6720	The Bleeding Mountain
+7062	1116	6720	The Burning Glacier
+7075	1116	6720	Wolf's Stand
+7076	1116	6720	Iron Waystation
+7079	1116	6720	Frostcave
+7096	1116	7004	$n's Outpost
+7103	1116	7004	$n's Garrison
+7104	1116	7004	$n's Level 4 Horde Garrison
+7113	1116	6720	Wolf's Stand
+7128	1116	6720	Raider's Hideout
+7209	1116	6720	Bladespire Span
+7210	1116	7004	$n's Fort
+7233	1116	6720	Frostangler Bay
+7234	1116	6720	Coldsnap Coast
+7235	1116	6720	Colossal Depths
+7236	1116	6720	Tor'goroth's Tooth
+7237	1116	6720	Bloodmaul Landing
+7238	1116	6720	Iron Sea
+7239	1116	6720	Zangar Sea
+7241	1116	6720	Southwind Inlet
+7242	1116	6720	The Pale Cove
+7243	1116	6720	Frostboar Point
+7244	1116	6720	Frostbite Deep
+7245	1116	6720	Ata'gar Promontory
+7247	1116	6720	Ozgor's Launch
+7248	1116	6720	Throm'var Landing
+7257	1116	6720	Glacier Bay
+7260	1116	6720	Frostchill Lagoon
+7261	1116	6720	Frostbite Wall
+7263	1116	6720	Bloodmaul Scar
+7318	1116	6720	The Sheltered Den
+7323	1116	6720	Ashen Crater
+7327	1116	7004	Frostwall Mine
+7328	1116	7004	Frostwall Mine
+7329	1116	7004	Frostwall Mine
+7450	1116	6720	The Savage Crag
+7493	1116	6720	Iron Siegeworks
+7494	1116	6720	Bones of Agurak
+7703	1116	6720	Frostwall Shipyard
+7765	1116	6720	Southwind Shore

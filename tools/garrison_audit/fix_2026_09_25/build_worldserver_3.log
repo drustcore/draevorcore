@@ -1,0 +1,43 @@
+﻿
+  zlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\zlib\RelWithDebInfo\zlib.lib
+  gsoap.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\gsoap\RelWithDebInfo\gsoap.lib
+  ace.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\ace.dll
+  shared.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\shared\RelWithDebInfo\shared.lib
+  QuestHandler.cpp
+  Detour.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\recastnavigation\Detour\RelWithDebInfo\Detour.lib
+  GarrisonAllianceLevel2.cpp
+  GarrisonAllianceLevel3.cpp
+  GarrisonHordeLevel2.cpp
+  GarrisonHordeLevel3.cpp
+  g3dlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\g3dlite\RelWithDebInfo\g3dlib.lib
+  collision.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\collision\RelWithDebInfo\collision.lib
+Player.obj : warning LNK4006: "public: class TradeData * __cdecl TradeData::GetTraderData(void)const " (?GetTraderData@TradeData@@QEBAPEAV1@XZ) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: class Item * __cdecl TradeData::GetItem(enum TradeSlots)const " (?GetItem@TradeData@@QEBAPEAVItem@@W4TradeSlots@@@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: bool __cdecl TradeData::HasItem(unsigned __int64)const " (?HasItem@TradeData@@QEBA_N_K@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: enum TradeSlots __cdecl TradeData::GetTradeSlotForItem(unsigned __int64)const " (?GetTradeSlotForItem@TradeData@@QEBA?AW4TradeSlots@@_K@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: void __cdecl TradeData::SetItem(enum TradeSlots,class Item *)" (?SetItem@TradeData@@QEAAXW4TradeSlots@@PEAVItem@@@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: void __cdecl TradeData::SetSpell(unsigned int,class Item *)" (?SetSpell@TradeData@@QEAAXIPEAVItem@@@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: class Item * __cdecl TradeData::GetSpellCastItem(void)const " (?GetSpellCastItem@TradeData@@QEBAPEAVItem@@XZ) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: void __cdecl TradeData::SetMoney(unsigned __int64)" (?SetMoney@TradeData@@QEAAX_K@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "public: void __cdecl TradeData::SetAccepted(bool,bool)" (?SetAccepted@TradeData@@QEAAX_N0@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+Player.obj : warning LNK4006: "private: void __cdecl TradeData::Update(bool)" (?Update@TradeData@@AEAAX_N@Z) already defined in TradeData.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+KillRewarder.obj : warning LNK4006: "public: __cdecl KillRewarder::KillRewarder(class Player *,class Unit *,bool)" (??0KillRewarder@@QEAA@PEAVPlayer@@PEAVUnit@@_N@Z) already defined in Player.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+KillRewarder.obj : warning LNK4006: "public: void __cdecl KillRewarder::Reward(void)" (?Reward@KillRewarder@@QEAAXXZ) already defined in Player.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+KillRewarder.obj : warning LNK4006: "private: void __cdecl KillRewarder::_RewardPlayer(class Player *,bool)" (?_RewardPlayer@KillRewarder@@AEAAXPEAVPlayer@@_N@Z) already defined in Player.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+KillRewarder.obj : warning LNK4006: "private: void __cdecl KillRewarder::_RewardGroup(void)" (?_RewardGroup@KillRewarder@@AEAAXXZ) already defined in Player.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\game.vcxproj]
+  game.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\RelWithDebInfo\game.lib
+razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_razorfen_downs(void)" (?AddSC_razorfen_downs@@YAXXZ) already defined in razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_razorfen_downs(void)" (?AddSC_instance_razorfen_downs@@YAXXZ) already defined in instance_razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_amnennar_the_coldbringer.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_amnennar_the_coldbringer(void)" (?AddSC_boss_amnennar_the_coldbringer@@YAXXZ) already defined in boss_amnennar_the_coldbringer.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scarlet_monastery.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scarlet_monastery(void)" (?AddSC_instance_scarlet_monastery@@YAXXZ) already defined in instance_scarlet_monastery.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_headless_horseman.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_headless_horseman(void)" (?AddSC_boss_headless_horseman@@YAXXZ) already defined in boss_headless_horseman.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scholomance.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scholomance(void)" (?AddSC_instance_scholomance@@YAXXZ) already defined in instance_scholomance.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_darkmaster_gandling.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_darkmaster_gandling(void)" (?AddSC_boss_darkmaster_gandling@@YAXXZ) already defined in boss_darkmaster_gandling.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC1" (?NW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC2" (?NW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC1" (?SW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC2" (?SW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * N_WAYPOINT_LOC" (?N_WAYPOINT_LOC@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  scripts.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\RelWithDebInfo\scripts.lib
+  worldserver.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\worldserver.exe
+EXIT=0

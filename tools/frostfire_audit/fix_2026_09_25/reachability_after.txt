@@ -1,0 +1,300 @@
+LIVE: 415 quests, offerable 135, turn-in possible 163, both 134
+
+Not offered or not ended by a visible NPC/GO, by reason:
+  [15] NO START
+      32793 Speak to Ga'nar
+      32982 Scavengers of Flame
+      33549 The Cost of Chaos
+      33921 Stolen Axes
+      33924 Saberon Matriarch
+      33952 The Hunting Party
+      34063 Enemies Above
+      34102 The Mark of Defiance
+      34376 Ore Not to Be
+      34377 The Portal Home
+      34588 The Bounty of Bladespire
+      35251 The Bounty of Bladespire
+      35341 Defection of Gronnstalker Rokash
+      35883 The Fists of Vaandaam
+      36953 It's a Matter of Strategy
+  [41] NO START; NO ENDER
+      32784 On the Trail of Blood
+      32797 END OF PROTOTYPE! [Return to Durotan at Ogre Citad
+      32799 Task: Retrieve Scorpar Husk Fragments
+      32801 Task: Retrieve Thunderlord Insignias
+      32802 Task: Retrieve Warm Frostpear Bulbs
+      33068 Task: Retrieve Thunderlord Armbands
+      33223 Task: Collect Ogre Queasine
+      33380 REUSE
+      33400 General Problems
+      33401 Torg's Trouble
+      33402 Verick's Vindicators
+      33407 REUSE
+      33449 Northwestern Medicine
+      33536 The Element of Demise
+      33914 Gut Guttra
+      33932 Avoiding Starvation
+      33956 Missing Frostwolves
+      33957 A Gift for Raa'la
+      34079 Mission Successful
+      34141 Frostboar Frenzy
+      34308 <UNUSED>
+      34317 <UNUSED>
+      34457 Bonus Objective: Ogron-Be-Gone
+      34500 Bonus Objective: Kill Ogron
+      34502 Bonus Objective: Kill Pale
+      34589 TEST - Quest Objective Completion Effect Not Firin
+      36142 Sharper Blades, Bigger Timber
+      36897 Nemesis: Becoming Death
+      36923 Nemesis: Becoming Death
+      36925 Nemesis: Becoming Death
+      36926 Nemesis: Gnomebane
+      36927 Nemesis: Becoming Death
+      36928 Nemesis: Worgen Hunter
+      36930 Nemesis: Draenei Destroyer
+      36933 Nemesis: Becoming Death
+      36934 Nemesis: Terror of the Tushui
+      37043 Scraps of Iron
+      37045 Salvaging the Situation
+      37092 Scraps of Iron
+      37121 The Black Claw
+      37563 The Frostwolves Stand Ready
+  [14] NO START; no ender needed (auto-complete)
+      32800 Task: Retrieve Wooly Clefthoof Pelts
+      33012 Task: Stonefang Outpost Fires
+      33015 Thunderlord War-Gronn
+      33148 Missing Hunting Party
+      33224 Task: Collect Ogre Queasine [FOR TESTING]
+      34268 Task: Kill Wildlife
+      34269 Task: Kill Wolf Boss
+      34327 Bonus Objective: Kill Ogron
+      34343 Bonus Objective: Kill Frostiron Magnaron
+      34360 SHWAYDER TEST
+      34506 Bonus Objective: Kill Grimfrost Ogres
+      36427 The Rise and Fall of Barov Industries: Alexi Barov
+      36429 The Rise and Fall of Barov Industries: Weldon Baro
+      37914 Treasure Contract: The Thunderlord Sage
+  [1] start via chain; NO ENDER
+      33381 Death of a Tyrant
+  [158] hidden (auto-rewarded tracking flag)
+      32803 Treasure: Thunderlord Cache 01
+      32911 Vignette: Ancient Clefthoof (Tracking Quest)
+      32913 Vignette: Arranok's Ritual (Tracking Quest)
+      32918 Vignette: Giant-Slayer Kul
+      32920 Vignette: Deathtoll
+      32921 Vignette: Skel'tik the Baleful
+      32941 Vignette: Oasis Icemother
+      33011 Vignette: Frostwolf Veteran's Keepsake
+      33014 Vignette: Cindermaw
+      33016 Treasure: Frostwolf Supply Cache
+      33017 Treasure: Iron Horde Supply Wagon
+      33145 Bonus Objective: Grimfrost Hill
+      33438 Vignette: Time-Warped Primalist
+      33439 Vignette: Time-Warped Brute Running
+      33440 Vignette: Time-Warped Brute Falling 1
+      33441 Thrall Vision
+      33443 Barrier Destroyed
+      33447 Treasure: Bladespire Craftsman
+      33456 Catapult Vision
+      33457 Catapult Vision
+      33458 Catapult Vision
+      33497 Vignette: Time-Warped Brute Falling 2
+      33498 Treasure: Bladespire Chef
+      33499 Treasure: Time-Warped Ogre
+      33500 Treasure: Slave's Stash
+      33501 Treasure: Arena Spectator
+      33502 Treasure: Carved Obsidian Idol
+      33504 Vignette: Shaman Fire Stone
+      33505 Treasure: Wiggling Chimaera Egg
+      33511 Vignette: Sacrifice Pit
+      33512 Vignette: Lava-Gorged Goren
+      33525 Treasure: Orc Couple
+      33531 Treasure: Fallen Ogre
+      33532 Treasure: Ogre Cache
+      33649 Treasure: Torched Iron Horde Scout
+      33843 Vignette: Broodmother Reeg'ak
+      33916 Treasure: Arena Master's Warhorn
+      33925 Treasure: Frostwolf Cache 01
+      33926 Treasure: Lagoon Pool
+      33930 Treasure: Saberon Stash
+      33933 Treasure: Deceptia's Smoldering Boots
+      33938 Vignette: Ogre Primalist
+      33940 Treasure: Crag-Leaper's Cache
+      33942 Treasure: Frostwolf Cache 02
+      33945 Treasure: Frostwolf Cache 03
+      33946 Treasure: Frostwolf Cache 04
+      33947 Treasure: Grimfrost Cache
+      33948 Treasure: Goren Leftovers
+      33949 Treasure: Frostwolf Cache 07
+      33975 Treasure: Blasting Charges - Rubble A
+      33989 Treasure: Blasting Charges - Cave A Cache
+      33990 Treasure: Blasting Charges - Rubble B
+      33991 Treasure: Blasting Charges - Cave B Cache
+      33995 Treasure: Blasting Charges - Rubble C
+      33996 Treasure: Blasting Charges - Cave C Cache
+      33997 Treasure: Blasting Charges - Rubble D
+      33998 Treasure: Blasting Charges - Cave D Cache
+      34129 Vignette: Coldstomp
+      34130 Vignette: Giantstalker Hunting Party
+      34131 Vignette: Coldtusk
+      34132 Vignette: Scout Goreseeker
+      34133 Vignette: The Beater
+      34361 Vignette: The Bone Crawler
+      34382 Vignette: Grand Warlock Duress
+      34453 Tracking Event: Gazlowe Arrived
+      34470 Vignette: Pale Gone Fishin'
+      34473 Envoy's Log
+      34476 Vignette/Treasure: Frozen Treasure
+      34477 Vignette: Cyclonic Fury
+      34497 Vignette: Breathless
+      34498 Vignette: Klikixx
+      34501 Bonus Objective: Frostbite Hollow
+      34505 Bonus Objective: Forbidden Glacier
+      34507 Treasure: Frozen Frostwolf Axe
+      34517 Vignette: Gargantuan Frostbeak
+      34519 Vignette: Brotoculus
+      34522 Vignette: Ug'lok the Frozen
+      34557 Tracking Quest: Treasure Map
+      34559 Vignette: Yaga the Scarred
+      34641 Vignette/Treasure: Waterlogged Journal
+      34642 Vignette/Treasure: Lucky Coin
+      34647 Vignette/Treasure: Snow-Covered Strongbox
+      34648 Vignette/Treasure: Gnawed Bone
+      34649 Vignette/Treasure: Smoldering True Iron Deposit
+      34652 Vignette/Treasure: Savage Clam
+      34708 Vignette: Jehil the Climber
+      34713 Treasure: Gronnstalker's Cache
+      34714 Frostfire Ridge: (RRP) - Treasure - Pale Leather C
+      34730 Blood Oath of Lokra
+      34825 Vignette: Gruuk
+      34839 Vignette: Skog
+      34841 Treasure: Ice-Covered Supplies
+      34843 Vignette: Chillfang
+      34851 Vignette: Gruuk
+      34859 Vignette: No'losh
+      34865 Vignette: Skog
+      34907 Vignette/Treasure: Lagoon Pool/Giant Clam
+      34931 Treasure: Frostwolf Cache 04
+      34936 Treasure: Lady Sena's Extra Stash
+      34937 Treasure: Skaggit's Extra Stash
+      34967 Treasure: Raided Loot
+      34968 Treasure: Ice-Covered Supplies
+      35252 Chest Reward Tracking Quest
+      35282 Treasure - Glowing Blue Mushroom
+      35347 Treasure: Ogre Booty 000
+      35367 Treasure: Ogre Booty 001
+      35368 Treasure: Ogre Booty 002
+      35369 Treasure: Ogre Booty 003
+      35370 Treasure: Ogre Booty 004
+      35371 Treasure: Ogre Booty 005
+      35373 Treasure: Ogre Booty 006
+      35567 Treasure: Ogre Booty 007
+      35568 Treasure: Ogre Booty 008
+      35569 Treasure: Ogre Booty 009
+      35570 Treasure: Ogre Booty 010
+      35599 Vignette: Blade-Dancer Aeryx
+      36053 Treasure: Unused Wood Pile
+      36211 6.0 Tanaan - Boots Bootstrap
+      36212 6.0 Tanaan - Wrist Bootstrap
+      36213 6.0 Tanaan - Ring Bootstrap
+      36214 6.0 Tanaan - Hands Bootstrap
+      36238 Mending A Broken Heart
+      36464 Tracking Quest: Treasure Map
+      36465 Tracking Quest: Treasure Map
+      36466 Tracking Quest: Treasure Map
+      36467 Tracking Quest: Treasure Map
+      36468 Tracking Quest: Treasure Map
+      36542 Garrison Max-level Choice Reward Summary: Group
+      36543 Garrison Max-level Choice Reward Summary: PvP
+      36544 Garrison Max-level Choice Reward Summary: Solo
+      36545 Garrison Max-level Choice Tracker: (GROUP) Gorgron
+      36546 Garrison Max-level Choice Tracker: (GROUP) Nagrand
+      36547 Garrison Max-level Choice Tracker: (GROUP) Talador
+      36548 Garrison Max-level Choice Tracker: (PVP) Ashran
+      36549 Garrison Max-level Choice Tracker: Frostfire Blood
+      36550 Garrison Max-level Choice Tracker: Frostfire Iron 
+      36551 Garrison Max-level Choice Tracker: Frostfire Magna
+      36552 Garrison Max-level Choice Tracker: Gorgrond Primal
+      36553 Garrison Max-level Choice Tracker: Nagrand Broken 
+      36554 Garrison Max-level Choice Tracker: Nagrand Mok'gol
+      36555 Garrison Max-level Choice Tracker: Shadowmoon Dark
+      36556 Garrison Max-level Choice Tracker: Shadowmoon Sanc
+      36557 Garrison Max-level Choice Tracker: Spires Mushroom
+      36558 Garrison Max-level Choice Tracker: Spires Shadowmo
+      36559 Garrison Max-level Choice Tracker: Spires Upper Sk
+      36561 Garrison Max-level Choice Tracker: Talador Shattra
+      36663 Garrison Max-level Choice Tracker: ANY CHOICE MADE
+      36665 Garrison Max-level Choice Tracker: ALL CHOICES DEB
+      36890 Nemesis Flag, Human/Orc
+      36891 Nemesis Flag, Dwarf/Forsaken
+      36892 Nemesis Flag, Gnome/Tauren
+      36893 Nemesis Flag, Night Elf/Troll
+      36894 Nemesis Flag, Draenei/Blood Elf
+      36895 Nemesis Flag, Worgen/Goblin
+      36896 Nemesis Flag, Pandaren (A/H)
+      36956 Nemesis Flag, Human
+      37544 Garrison Follower: Greatmother Geyah
+      37545 Garrison Follower: Kal'gor the Honorable
+  [2] start via chain
+      34722 Durotan Been Askin' For Ya
+      36207 Waruk the Frostforger
+  [1] start via chain; end: quest ID in scripts only
+      36138 Turning Timber into Profit
+  [3] start via chain; no ender needed (auto-complete)
+      37916 Gronnsbane: The Broken Spear
+      37917 Gronnsbane: The Blessing of Fire
+      37918 Gronnsbane: The Blessing of Frost
+  [3] start via item
+      34067 A Collection of Coils
+      34069 Getting the Points
+      36301 Trega's Tailoring Kit
+  [2] start via item; end: quest ID in scripts only
+      33954 The Bloodmaul Scheme
+      36205 The Fractured Hammer
+  [1] start via item; no ender needed (auto-complete)
+      35057 Vignette XP reward - Frostfire
+  [3] start via spell
+      33918 Wanted: Grondo's Bounty
+      37919 Gronnsbane: The Blessing of Beasts
+      37995 Gronnsbane: The Blessing of Beasts
+  [1] start via spell; end: quest ID in scripts only
+      33395 Speak to Thrall
+  [5] start: quest ID in scripts only
+      32914 Return to Ga'nar
+      33264 A Proper Burial
+      33868 The Home of the Frostwolves
+      33943 Outrider Urukag
+      36079 A Hero's Welcome
+  [25] start: quest ID in scripts only; end: quest ID in scripts only
+      36137 Easing into Lumberjacking
+      36182 Tree-i-cide
+      36263 A Strengthened Bond
+      36345 Breaking into the Trap Game
+      36874 Warlord of Draenor
+      36889 Nemesis: Hunter - Hunted
+      36912 Capturing a Clefthoof
+      36916 Capturing a Clefthoof
+      36921 Nemesis: Manslayer
+      36922 zzzzTITLE TEST
+      36924 Nemesis: Dwarfstalker
+      36929 Nemesis: Becoming Death
+      36931 Nemesis: Becoming Death
+      36932 Nemesis: Scourge of the Kaldorei
+      36972 Talbuk Training: Rakkiri
+      36984 Clefthoof Training: Rakkiri
+      37014 Auctioning for Parts
+      37044 Unconventional Inventions
+      37046 The Headhunter's Harvest
+      37049 Clefthoof Training: Rakkiri
+      37060 Lost in Transition
+      37062 Tricks of the Trade
+      37088 Tricks of the Trade
+      37094 Talbuk Training: Rakkiri
+      37119 The Headhunter's Harvest
+  [6] start: quest ID in scripts only; no ender needed (auto-complete)
+      32934 Task: Scorpid Stomp
+      33330 Task: Trapped Critters
+      34499 Bonus Objective: Kill Malevolent Breath
+      34733 Services of Dagg
+      34734 The Loyalty of Olin Umberhide
+      36296 Phylarch the Evergreen

@@ -1,0 +1,34 @@
+
+=== PRE-FIX (backup values)
+  Horde: 26 quests rewarded, reaches hand-off quest: True; quests that only a script AddQuest could grant: [34423]
+    order: 34398 > 35242 > 35933 > 34392 > 34393 > 34420 > 34421 > 34422 > 34423 > 34425 > 34427 > 34429 > 34737 > 34739 > 34740 > 34741 > 35005 > 34439 > 34442 > 34958 > 34987 > 34437 > 34925 > 35747 > 34445 > 34446
+  Alliance: 26 quests rewarded, reaches hand-off quest: True; quests that only a script AddQuest could grant: [34423]
+    order: 34398 > 35933 > 34392 > 34393 > 34420 > 34422 > 35240 > 35241 > 34423 > 34425 > 34478 > 34429 > 34431 > 34432 > 34434 > 34436 > 35019 > 34439 > 34442 > 34958 > 34987 > 34437 > 34925 > 35747 > 34445 > 35884
+  [FAIL] Horde side quests (34421+35241) do NOT unlock 35005/34439 (main-chain skip)
+  [PASS] Alliance side quest 35240 does NOT unlock 34423 without Blaze of Glory
+  [FAIL] Vengeance: Horde gets 35241 (Ashka -> Thrall), Alliance gets 35242 (Rephuura -> Maraad)
+  [FAIL] hand-off quests NOT offered at intro start - offered: [33868, 34575]
+  [FAIL] Tanaan quests NOT offered by the Kalimdor Khadgar spawn (map 1) - offered: [34420]
+  [FAIL] BWL-36881 NOT offered on the Tanaan map
+  [FAIL] Horde can take 34423 through DB rules after Blaze of Glory
+  [FAIL] 34398 takeable from a Warchief's Command board
+  [FAIL] 34393 / 34420 not auto-complete
+
+=== LIVE (after fix)
+  Horde: 26 quests rewarded, reaches hand-off quest: True; quests that only a script AddQuest could grant: none
+    order: 34398 > 35933 > 34392 > 34393 > 34420 > 34421 > 34422 > 35241 > 34423 > 34425 > 34427 > 34429 > 34737 > 34739 > 34740 > 34741 > 35005 > 34439 > 34442 > 34958 > 34987 > 34437 > 34925 > 35747 > 34445 > 34446
+  Alliance: 26 quests rewarded, reaches hand-off quest: True; quests that only a script AddQuest could grant: none
+    order: 34398 > 35242 > 35933 > 34392 > 34393 > 34420 > 34422 > 35240 > 34423 > 34425 > 34478 > 34429 > 34431 > 34432 > 34434 > 34436 > 35019 > 34439 > 34442 > 34958 > 34987 > 34437 > 34925 > 35747 > 34445 > 35884
+  [PASS] Horde side quests (34421+35241) do NOT unlock 35005/34439 (main-chain skip)
+  [PASS] Alliance side quest 35240 does NOT unlock 34423 without Blaze of Glory
+  [PASS] Vengeance: Horde gets 35241 (Ashka -> Thrall), Alliance gets 35242 (Rephuura -> Maraad)
+  [PASS] hand-off quests NOT offered at intro start
+  [PASS] Tanaan quests NOT offered by the Kalimdor Khadgar spawn (map 1)
+  [PASS] BWL-36881 NOT offered on the Tanaan map
+  [PASS] Horde can take 34423 through DB rules after Blaze of Glory
+  [PASS] 34398 takeable from a Warchief's Command board
+  [PASS] 34393 / 34420 not auto-complete
+
+SUMMARY
+  PRE-FIX (backup values): 1/9 checks pass
+  LIVE (after fix): 9/9 checks pass

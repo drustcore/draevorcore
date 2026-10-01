@@ -1,0 +1,84 @@
+date: 2026-09-24T17:21:01+02:00
+branch: master
+HEAD: 462f837562ad8c43e402a83dd096b80ffdd6be62
+
+ M src/server/game/CMakeLists.txt
+ M src/server/game/Entities/Object/Object.cpp
+ M src/server/game/Entities/Player/Player.cpp
+ M src/server/game/Handlers/MiscHandler.cpp
+ M src/server/game/Scripting/ScriptLoader.cpp
+ M src/server/game/World/World.cpp
+ M src/server/scripts/CMakeLists.txt
+ M src/server/scripts/Custom/CMakeLists.txt
+ M src/server/scripts/Draenor/Garrison/Buildings/Alliance/ALunarfallExcavation.cpp
+ M src/server/scripts/Draenor/Garrison/Buildings/Horde/HFrostwallMines.cpp
+ M src/server/scripts/Draenor/Garrison/GarrisonNPC.cpp
+ M src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp
+ M src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h
+ M src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp
+ M src/server/scripts/Draenor/frostfire_ridge.cpp
+ M src/server/scripts/Draenor/gorgrond.cpp
+ M src/server/scripts/EasternKingdoms/blasted_lands.cpp
+ M src/server/worldserver/CMakeLists.txt
+ M src/server/worldserver/Master.cpp
+ M src/server/worldserver/worldserver.conf.dist
+?? LegionCore_world_2020_04_25.sql
+?? authserver.conf
+?? changelog-en.html
+?? changelog.html
+?? client-mods/
+?? data_extracted/
+?? dep/json/
+?? docs/
+?? frostfire_missing_interact_spawns.tsv
+?? frostfire_quest_spawn_audit.tsv
+?? frostfire_real_quest_npc_spawn_audit.tsv
+?? musthave/Achievement.db2
+?? musthave/Achievement_Category.dbc
+?? musthave/AdventureJournal.db2
+?? musthave/AnimKit.dbc
+?? musthave/AnimKitBoneSet.dbc
+?? musthave/AnimKitBoneSetAlias.dbc
+?? musthave/AnimKitConfig.dbc
+?? musthave/AnimKitConfigBoneSet.dbc
+?? musthave/AnimKitPriority.dbc
+?? musthave/AnimKitSegment.dbc
+?? musthave/AnimReplacement.dbc
+?? musthave/AnimReplacementSet.dbc
+?? musthave/AnimationData.dbc
+?? musthave/AreaGroup.db2
+?? musthave/AreaGroupMember.db2
+?? musthave/AreaPOI.db2
+?? musthave/AreaPOIState.db2
+?? musthave/AreaTable.dbc
+?? musthave/AreaTrigger.dbc
+?? musthave/AreaTriggerActionSet.dbc
+?? musthave/AreaTriggerBox.dbc
+?? musthave/AreaTriggerCylinder.db2
+?? musthave/AreaTriggerSphere.dbc
+?? musthave/ArmorLocation.dbc
+?? musthave/AuctionHouse.db2
+?? musthave/BankBagSlotPrices.dbc
+?? musthave/BannedAddOns.dbc
+?? musthave/BarberShopStyle.db2
+?? musthave/BattlePetAbility.db2
+?? musthave/BattlePetAbilityEffect.db2
+?? musthave/BattlePetAbilityState.db2
+?? musthave/BattlePetAbilityTurn.db2
+?? musthave/BattlePetBreedQuality.db2
+?? musthave/BattlePetBreedState.db2
+?? musthave/BattlePetEffectProperties.db2
+?? musthave/BattlePetNPCTeamMember.db2
+?? musthave/BattlePetSpecies.db2
+?? musthave/BattlePetSpeciesState.db2
+?? musthave/BattlePetSpeciesXAbility.db2
+?? musthave/BattlePetState.db2
+?? musthave/BattlePetVisual.db2
+?? musthave/BattlemasterList.dbc
+?? musthave/BroadcastText.db2
+?? musthave/CameraMode.dbc
+?? musthave/CameraShakes.dbc
+?? musthave/CastableRaidBuffs.dbc
+?? musthave/Cfg_Categories.db2
+?? musthave/Cfg_Configs.db2
+?? musthave/Cfg_Regions.db2

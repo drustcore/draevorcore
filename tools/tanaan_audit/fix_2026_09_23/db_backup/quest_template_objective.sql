@@ -1,0 +1,12 @@
+REPLACE INTO `quest_template_objective` VALUES (273438,34393,0,0,78885,1,0,0,'Mark of the Burning Blade destroyed','2522',1);
+REPLACE INTO `quest_template_objective` VALUES (273556,34393,0,1,78886,1,0,0,'Mark of the Shattered Hand destroyed','2523',1);
+REPLACE INTO `quest_template_objective` VALUES (273557,34393,0,2,78887,1,0,0,'Mark of the Blackrock destroyed','2524',1);
+REPLACE INTO `quest_template_objective` VALUES (273930,34393,0,3,82573,1,0,0,'Enter Gul\'dan\'s prison','',1);
+REPLACE INTO `quest_template_objective` VALUES (273936,34393,0,4,78333,1,0,0,'Stasis Rune destroyed','2458 2875',1);
+REPLACE INTO `quest_template_objective` VALUES (272640,34398,0,0,78419,1,0,0,'Speak with Archmage Khadgar','2695',1);
+REPLACE INTO `quest_template_objective` VALUES (273075,34423,0,0,78556,1,0,0,'Speak with Ariok','2099',1);
+REPLACE INTO `quest_template_objective` VALUES (273677,34423,0,1,78975,1,0,0,'Escort Ariok to the Bleeding Altar','',1);
+REPLACE INTO `quest_template_objective` VALUES (273678,34423,0,2,78966,3,0,0,'Blood Ritual Orb destroyed','2573',1);
+REPLACE INTO `quest_template_objective` VALUES (274409,34423,0,3,84456,1,0,0,'Find Khadgar on Tar\'thog Bridge','2616',1);
+REPLACE INTO `quest_template_objective` VALUES (275352,36881,0,0,0,0,0,0,'Speak with Archmage Khadgar','2695',1);
+REPLACE INTO `quest_template_objective` VALUES (2657548,36881,0,0,10184,1,0,0,'Slay Onyxia',NULL,1);

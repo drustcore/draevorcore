@@ -1,0 +1,13 @@
+REPLACE INTO `smart_scripts` VALUES (81259,0,0,0,0,0,100,0,3000,5000,12000,15000,11,16044,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Cleave');
+REPLACE INTO `smart_scripts` VALUES (81260,0,0,0,0,0,100,0,3000,5000,12000,15000,11,16044,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Cleave');
+REPLACE INTO `smart_scripts` VALUES (81260,0,1,0,4,0,100,1,0,0,0,0,11,61241,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Heroic Leap on Aggro');
+REPLACE INTO `smart_scripts` VALUES (81260,0,2,0,13,0,100,0,5000,8000,20000,30000,11,175388,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Snap Kick on Player Spell Cast');
+REPLACE INTO `smart_scripts` VALUES (81263,0,0,0,11,0,100,1,0,0,0,0,11,32615,0,0,0,0,0,1,0,0,0,0,0,0,0,'Cast Stealth on Spawn');
+REPLACE INTO `smart_scripts` VALUES (81263,0,1,0,7,0,100,1,0,0,0,0,11,32615,0,0,0,0,0,1,0,0,0,0,0,0,0,'Cast Stealth on Evade');
+REPLACE INTO `smart_scripts` VALUES (81263,0,2,0,9,0,100,0,0,8,15000,25000,11,96098,0,0,0,0,0,1,0,0,0,0,0,0,0,'Cast Fan of Knives on Close');
+REPLACE INTO `smart_scripts` VALUES (81263,0,3,0,2,0,100,0,0,40,22000,25000,11,165768,2,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Shadowstep at 40% HP');
+REPLACE INTO `smart_scripts` VALUES (81264,0,0,0,0,0,100,0,3000,5000,12000,15000,11,15588,0,0,0,0,0,1,0,0,0,0,0,0,0,'Cast Thunderclap');
+REPLACE INTO `smart_scripts` VALUES (81265,0,0,0,0,0,100,0,4000,5500,12000,15000,11,173342,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Paralysis');
+REPLACE INTO `smart_scripts` VALUES (81266,0,0,0,0,0,100,0,0,0,3400,4700,11,51287,64,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Chaos Bolt');
+REPLACE INTO `smart_scripts` VALUES (81266,0,1,0,0,0,100,0,10000,10000,18000,20000,11,175847,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Illusory Nightmares');
+REPLACE INTO `smart_scripts` VALUES (81372,0,0,0,0,0,100,0,3000,5000,12000,15000,11,173342,0,0,0,0,0,2,0,0,0,0,0,0,0,'Cast Paralysis');

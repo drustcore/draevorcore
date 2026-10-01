@@ -1,0 +1,22 @@
+[PASS] BUG-1 (partial)              Player.cpp only auto-adds 36881 when it is the WoD intro quest (QuestSort -402)
+[PASS] BUG-1 (partial)              36881 not acceptable / no mark on map 1265
+[PASS] BUG-1 (partial)              35933/34392/34393/34420 only on map 1265
+[PASS] BUG-1 (kept, by rule)        36881 BWL row, its relations and 7490/7495 left untouched
+[PASS] BUG-2                        34393 Method 2, no AUTOCOMPLETE flag
+[PASS] BUG-2                        34420 Method 2
+[PASS] BUG-3                        34398 Prev 0, MinLevel 90, title 'The Dark Portal'
+[PASS] BUG-4                        78558 no longer starts 33868/34575
+[PASS] BUG-4                        script still grants 33868/34575 after The Home Stretch
+[PASS] BUG-5                        34423 all races, 34422/35240 no negative exclusive group
+[PASS] BUG-6                        78553 ScriptName cleared
+[PASS] BUG-7 (not changed)          785560/827810 still in header - no verified ID exists
+[PASS] MUHTEMEL-1                   duplicate go_platform_tanaan registration removed
+[PASS] MUHTEMEL-2                   SetCastOnTeron inside the quest check
+[PASS] MUHTEMEL-3                   12922/42874 no longer bound to npc_generic_tanaan_guardian
+[PASS] MUHTEMEL-4                   blasted_lands.cpp no longer checks 36881
+[PASS] MUHTEMEL-5                   Home Stretch condition has correct precedence
+[PASS] REGRESSION (proposal 0007)   35241 Horde (Ashka->Thrall), 35242 Alliance (Rephuura->Maraad)
+[PASS] REGRESSION (proposal 0007)   enum names match the data
+[PASS] NEW (sim)                    34421/35241/35240 do not unlock main-chain quests
+
+20/20 pass

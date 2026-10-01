@@ -1,0 +1,10 @@
+REPLACE INTO `creature_queststarter` VALUES (78558,7490);
+REPLACE INTO `creature_queststarter` VALUES (78558,7495);
+REPLACE INTO `creature_queststarter` VALUES (78558,33868);
+REPLACE INTO `creature_queststarter` VALUES (78558,34392);
+REPLACE INTO `creature_queststarter` VALUES (78558,34393);
+REPLACE INTO `creature_queststarter` VALUES (78558,34420);
+REPLACE INTO `creature_queststarter` VALUES (78558,34575);
+REPLACE INTO `creature_queststarter` VALUES (78558,35933);
+REPLACE INTO `creature_queststarter` VALUES (78558,36881);
+REPLACE INTO `creature_queststarter` VALUES (78559,34423);

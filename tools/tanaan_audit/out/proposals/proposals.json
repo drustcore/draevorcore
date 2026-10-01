@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-09-23T19:18:43.892560+00:00",
+  "source_report": "C:\\Users\\murdoc\\Desktop\\Draenor-Core\\tools\\tanaan_audit\\out\\tanaan_audit.json",
+  "proposal_count": 4,
+  "proposals": [
+    {
+      "id": "proposal_0001",
+      "status": "PENDING",
+      "change_type": "remove_duplicate_spawn",
+      "table": "creature",
+      "evidence": {
+        "category": "creature_duplicate_spawn",
+        "severity": "LIKELY_DEFECT",
+        "subject_type": "creature",
+        "subject_id": "81990",
+        "faction": "n/a",
+        "title": "entry 81990 on map 1265: 8 spawn rows (guids 1384954, 1455698, 10123211, 10123381, 10123551, 10123721, 10123891, 10124061) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+        "evidence": "8 creature rows for entry 81990 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (1384954) and removes the rest (1455698, 10123211, 10123381, 10123551, 10123721, 10123891, 10124061).",
+        "source_refs": [
+          "creature.guid=1384954",
+          "creature.guid=1455698",
+          "creature.guid=10123211",
+          "creature.guid=10123381",
+          "creature.guid=10123551",
+          "creature.guid=10123721",
+          "creature.guid=10123891",
+          "creature.guid=10124061"
+        ]
+      },
+      "action": {
+        "keep_guid": 1384954,
+        "remove_guids": [
+          1455698,
+          10123211,
+          10123381,
+          10123551,
+          10123721,
+          10123891,
+          10124061
+        ]
+      }
+    },
+    {
+      "id": "proposal_0002",
+      "status": "PENDING",
+      "change_type": "remove_duplicate_spawn",
+      "table": "creature",
+      "evidence": {
+        "category": "creature_duplicate_spawn",
+        "severity": "LIKELY_DEFECT",
+        "subject_type": "creature",
+        "subject_id": "81999",
+        "faction": "n/a",
+        "title": "entry 81999 on map 1265: 2 spawn rows (guids 1383671, 1385452) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+        "evidence": "2 creature rows for entry 81999 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (1383671) and removes the rest (1385452).",
+        "source_refs": [
+          "creature.guid=1383671",
+          "creature.guid=1385452"
+        ]
+      },
+      "action": {
+        "keep_guid": 1383671,
+        "remove_guids": [
+          1385452
+        ]
+      }
+    },
+    {
+      "id": "proposal_0003",
+      "status": "PENDING",
+      "change_type": "remove_duplicate_spawn",
+      "table": "creature",
+      "evidence": {
+        "category": "creature_duplicate_spawn",
+        "severity": "LIKELY_DEFECT",
+        "subject_type": "creature",
+        "subject_id": "82057",
+        "faction": "n/a",
+        "title": "entry 82057 on map 1265: 2 spawn rows (guids 610112004, 610112006) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+        "evidence": "2 creature rows for entry 82057 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (610112004) and removes the rest (610112006).",
+        "source_refs": [
+          "creature.guid=610112004",
+          "creature.guid=610112006"
+        ]
+      },
+      "action": {
+        "keep_guid": 610112004,
+        "remove_guids": [
+          610112006
+        ]
+      }
+    },
+    {
+      "id": "proposal_0004",
+      "status": "PENDING",
+      "change_type": "remove_duplicate_spawn",
+      "table": "creature",
+      "evidence": {
+        "category": "creature_duplicate_spawn",
+        "severity": "LIKELY_DEFECT",
+        "subject_type": "creature",
+        "subject_id": "82057",
+        "faction": "n/a",
+        "title": "entry 82057 on map 1265: 2 spawn rows (guids 610111997, 610112001) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+        "evidence": "2 creature rows for entry 82057 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (610111997) and removes the rest (610112001).",
+        "source_refs": [
+          "creature.guid=610111997",
+          "creature.guid=610112001"
+        ]
+      },
+      "action": {
+        "keep_guid": 610111997,
+        "remove_guids": [
+          610112001
+        ]
+      }
+    }
+  ]
+}

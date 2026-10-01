@@ -1,0 +1,152 @@
+
+  zlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\zlib\RelWithDebInfo\zlib.lib
+  gsoap.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\gsoap\RelWithDebInfo\gsoap.lib
+  ace.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\ace.dll
+  shared.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\shared\RelWithDebInfo\shared.lib
+  game.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\RelWithDebInfo\game.lib
+  Detour.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\recastnavigation\Detour\RelWithDebInfo\Detour.lib
+  g3dlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\g3dlite\RelWithDebInfo\g3dlib.lib
+  GarrisonNPC.cpp
+  draenor_shadowmoon_valley.cpp
+  collision.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\collision\RelWithDebInfo\collision.lib
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(215,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(304,13): warning C4101: 'p_Player': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(305,15): warning C4101: 'p_Creature': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(409,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(421,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(406,13): warning C4101: 'p_Player': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(407,15): warning C4101: 'p_Creature': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(499,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(496,13): warning C4101: 'p_Player': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(497,15): warning C4101: 'p_Creature': unreferenced local variable [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(843,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(848,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(853,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1261,34): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1322,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1327,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1389,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1394,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1400,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1411,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1416,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1482,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1488,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1837,58): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1850,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1887,58): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1900,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1937,58): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1950,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(1987,58): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2000,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2059,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2079,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2099,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2119,35): warning C4244: 'argument': conversion from 'double' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\draenor_shadowmoon_valley.cpp(2234,4): warning C4065: switch statement contains 'default' but no 'case' labels [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/draenor_shadowmoon_valley.cpp')
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(98,118): warning C4244: 'argument': conversion from 'uint64' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/Garrison/GarrisonNPC.cpp')
+      C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(98,118):
+      the template instantiation context (the oldest one first) is
+          C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\GarrisonNPC.cpp(1282,27):
+          see reference to class template instantiation 'MS::Garrison::GatheringBuildingMaster<&MS::Garrison::g_HordeHerbGardenFlowerPlot,&MS::Garrison::g_AllianceTreeFruitsPosition>' being compiled
+          C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(55,26):
+          while compiling class template member function 'void MS::Garrison::GatheringBuildingMaster<&MS::Garrison::g_HordeHerbGardenFlowerPlot,&MS::Garrison::g_AllianceTreeFruitsPosition>::UpdateAI(const uint32)'
+  
+C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(362,50): warning C4244: 'initializing': conversion from 'time_t' to 'uint32', possible loss of data [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  (compiling source file '../../../src/server/scripts/Draenor/Garrison/GarrisonNPC.cpp')
+      C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(362,50):
+      the template instantiation context (the oldest one first) is
+          C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(295,18):
+          while compiling class template member function 'void MS::Garrison::GatheringBuildingMaster<&MS::Garrison::g_HordeHerbGardenFlowerPlot,&MS::Garrison::g_AllianceTreeFruitsPosition>::UpdateGatheringPlots(int)'
+              C:\Users\murdoc\Desktop\Draenor-Core\src\server\scripts\Draenor\Garrison\Buildings\GatheringBuilding.hpp(61,41):
+              see the first reference to 'MS::Garrison::GatheringBuildingMaster<&MS::Garrison::g_HordeHerbGardenFlowerPlot,&MS::Garrison::g_AllianceTreeFruitsPosition>::UpdateGatheringPlots' in 'MS::Garrison::GatheringBuildingMaster<&MS::Garrison::g_HordeHerbGardenFlowerPlot,&MS::Garrison::g_AllianceTreeFruitsPosition>::UpdateAI'
+  
+razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_razorfen_downs(void)" (?AddSC_razorfen_downs@@YAXXZ) already defined in razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_razorfen_downs.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_razorfen_downs(void)" (?AddSC_instance_razorfen_downs@@YAXXZ) already defined in instance_razorfen_downs.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_amnennar_the_coldbringer.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_amnennar_the_coldbringer(void)" (?AddSC_boss_amnennar_the_coldbringer@@YAXXZ) already defined in boss_amnennar_the_coldbringer.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scarlet_monastery.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scarlet_monastery(void)" (?AddSC_instance_scarlet_monastery@@YAXXZ) already defined in instance_scarlet_monastery.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_headless_horseman.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_headless_horseman(void)" (?AddSC_boss_headless_horseman@@YAXXZ) already defined in boss_headless_horseman.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+instance_scholomance.cpp.obj : warning LNK4006: "void __cdecl AddSC_instance_scholomance(void)" (?AddSC_instance_scholomance@@YAXXZ) already defined in instance_scholomance.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+boss_darkmaster_gandling.cpp.obj : warning LNK4006: "void __cdecl AddSC_boss_darkmaster_gandling(void)" (?AddSC_boss_darkmaster_gandling@@YAXXZ) already defined in boss_darkmaster_gandling.cpp.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC1" (?NW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * NW_WAYPOINT_LOC2" (?NW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC1" (?SW_WAYPOINT_LOC1@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * SW_WAYPOINT_LOC2" (?SW_WAYPOINT_LOC2@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+Duskhaven.obj : warning LNK4006: "struct Waypoint * N_WAYPOINT_LOC" (?N_WAYPOINT_LOC@@3PAUWaypoint@@A) already defined in Gilneas_city_part3.obj; second definition ignored [C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\scripts.vcxproj]
+  scripts.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\RelWithDebInfo\scripts.lib
+  worldserver.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\worldserver.exe
+EXIT=0

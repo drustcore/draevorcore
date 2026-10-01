@@ -1,0 +1,8 @@
+[PASS] T1    15 story-step phase masks restored (2026_09_06_00 ... _07 values)
+[PASS] T2    no same-entry stack on map 1265 exceeds uwow's count at that spot
+[PASS] T2    Grommash 82624, Moriccalas 81990 and Khadgar 78560 (4226, -2812) each once at their spot
+[PASS] T3    only the quest-giver Yrel 79794 at the start of the Yrel escort; turn-in Yrel 1384305 kept
+[PASS] T4    quest-giver Yrel phase also cleared once the Yrel quest is rewarded
+[PASS] kept  crowds uwow also stacks are kept (Blackrock/Iron Grunt, arena brawlers)
+
+6/6 pass

@@ -1,0 +1,12 @@
+REPLACE INTO `creature_questender` VALUES (29611,7495);
+REPLACE INTO `creature_questender` VALUES (76411,33868);
+REPLACE INTO `creature_questender` VALUES (76441,33868);
+REPLACE INTO `creature_questender` VALUES (78558,34392);
+REPLACE INTO `creature_questender` VALUES (78558,34393);
+REPLACE INTO `creature_questender` VALUES (78558,34398);
+REPLACE INTO `creature_questender` VALUES (78558,35933);
+REPLACE INTO `creature_questender` VALUES (78558,36881);
+REPLACE INTO `creature_questender` VALUES (78559,34420);
+REPLACE INTO `creature_questender` VALUES (78560,34423);
+REPLACE INTO `creature_questender` VALUES (79206,34575);
+REPLACE INTO `creature_questender` VALUES (86832,7490);

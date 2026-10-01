@@ -1,0 +1,2 @@
+REPLACE INTO `gossip_menu_option` VALUES (100005,0,0,'I choose the Lowlands Lumber Yard.',1,1,0,0,0,0,'The Lowlands Lumber Yard will provide daily materials and reduce the cost of other buildings and specializations.\n\nOnce fully operational, the Lowlands Lumber Yard grants the use of [Summon Mechashredder 5000] within Gorgrond.');
+REPLACE INTO `gossip_menu_option` VALUES (100005,1,0,'I choose the Savage Fight Club.',1,1,0,0,0,0,'The Savage Fight Club will provide training missions to improve existing followers.\n\nUse of [Champion\'s Honor] within Gorgrond.');

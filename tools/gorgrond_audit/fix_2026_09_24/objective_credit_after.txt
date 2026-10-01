@@ -1,0 +1,223 @@
+ 33516 Un-Safety First              obj271736 idx0 GO        225671 x1                             -> NO gameobject_template
+ 33516 Un-Safety First              obj271737 idx1 GO        225672 x1                             -> NO gameobject_template
+ 33516 Un-Safety First              obj271738 idx2 GO        225673 x1                             -> NO gameobject_template
+ 33516 Un-Safety First              obj271739 idx3 GO        225674 x1                             -> NO gameobject_template
+ 33533 The Secrets of Gorgrond      obj274860 idx0 TALKTO     81103 x1    Dungar Longdrink         -> OK: gossip on 3 spawn(s)
+ 33543 The Laughing Skull           obj271524 idx0 NPC        75218 x1    Kill Credit: Laughing Sk -> OK: SmartAI ['0:75218']; spell 151883; spell 163354; C++ literal
+ 33544 Goren, Goren, Gone!          obj271519 idx0 NPC        79416 x8    Acidtooth Devourer       -> OK: kill 8 spawn(s)
+ 33548 We Die Laughing!             obj271516 idx0 ITEM      107338 x5                             -> (not judged)
+ 33557 Muddy Waters                 obj271527 idx0 ITEM      107364 x8                             -> (not judged)
+ 33557 Muddy Waters                 obj271588 idx1 NPC        75350 x1    Kill Credit Bunny        -> OK: spell 151717
+ 33563 Eye Candy                    obj271547 idx0 ITEM      114229 x1                             -> (not judged)
+ 33592 Beastly Beastmaster          obj271565 idx0 NPC        75297 x1    Iron Beastmaster         -> NO CREDIT SOURCE FOUND
+ 33593 A Flare for the Dramatic     obj274639 idx0 NPC        85147 x1    Penny Clobberbottom      -> OK: spell 170555
+ 33633 Rooter the Ravenous          obj271652 idx0 ITEM      107609 x5                             -> (not judged)
+ 33660 The Sacking of the Saberon   obj273834 idx0 ITEM      115442 x8                             -> (not judged)
+ 33661 Steamscar "Reagents"         obj273817 idx0 ITEM      115443 x10                            -> (not judged)
+ 33663 Shredder vs. Saberon         obj273816 idx0 NPC        82369 x1    Kill Credit: Shredder Br -> OK: spell 170025
+ 33685 Ambassador to the Ancient    obj273653 idx0 NPC        81723 x1    Birchus                  -> OK: kill 1 spawn(s)
+ 33689 Plant Pruning                obj273651 idx0 NPC        81721 x12   Dionor Seedpriest        -> OK: kill 36 spawn(s); KillCredit of ['81769']
+ 33695 Taking the Death Bloom       obj273884 idx1 ITEM      113187 x1                             -> (not judged)
+ 33705 Sacking the Saberon Strongho obj273872 idx0 NPC        82368 x1    Kill Credit: Ogre Breaks -> NO CREDIT SOURCE FOUND
+ 33705 Sacking the Saberon Strongho obj273873 idx1 ITEM      113187 x1                             -> (not judged)
+ 33706 Laying Dionor to Rest        obj273871 idx0 NPC        82384 x1    Kill Credit: Resurrect D -> OK: SmartAI ['0:82302', '0:82302']
+ 33709 Let's Go!                    obj271779 idx0 NPC        77162 x1    Alliance Transition 02 Q -> OK: spell 153042
+ 33713 TASK: Kill Ogre Slavers      obj271950 idx0 NPC        75819 x12   Stonemaul Guard          -> OK: kill 23 spawn(s); KillCredit of ['75835']; C++ literal
+ 33746 [DEPRECATED]Y'kish Joins the obj271869 idx1 NPC        75618 x1    Kill Credit Bunny        -> OK: spell 152207
+ 33753 Y'kish the Wingless          obj271875 idx1 NPC        75974 x1    Kill Credit Bunny        -> OK: spell 153172
+ 33766 The Thing in the Cave        obj271930 idx0 ITEM      107930 x1                             -> (not judged)
+ 33767 The Thing in the Cave        obj271931 idx0 ITEM      107930 x1                             -> (not judged)
+ 34012 Need More Teeth              obj272239 idx0 ITEM      108898 x30                            -> (not judged)
+ 34413 Lumberstruck                 obj272666 idx0 NPC        78490 x100  Lumber                   -> NO CREDIT SOURCE FOUND
+ 34698 Slave Hunters                obj272936 idx0 ITEM      108899 x1                             -> (not judged)
+ 34698 Slave Hunters                obj272937 idx1 ITEM      111527 x1                             -> (not judged)
+ 34698 Slave Hunters                obj272938 idx2 ITEM      111528 x1                             -> (not judged)
+ 34699 Getting Gladiators           obj273503 idx1 GO        233308 x1    Entrave                  -> OK: GO type 10 1 spawn(s)
+ 34699 Getting Gladiators           obj273504 idx2 GO        233317 x1    Entrave                  -> OK: GO type 10 1 spawn(s)
+ 34699 Getting Gladiators           obj273505 idx3 GO        233284 x1    Entrave                  -> OK: GO type 10 1 spawn(s)
+ 34700 Nazgrel                      obj272944 idx0 GO        233369 x1    Nazgrel's Cage           -> OK: GO type 10 1 spawn(s)
+ 34702 Krav'ogra                    obj272955 idx0 NPC        75864 x1    Slavemaster Ok'mok       -> OK: kill 1 spawn(s)
+ 34703 The Axe of Kor'gall          obj272940 idx0 ITEM      109023 x1                             -> (not judged)
+ 35016 Basic Skulltaking            obj273337 idx0 ITEM      112640 x5                             -> (not judged)
+ 35017 Skulltaker's Revenge         obj273338 idx0 NPC        80714 x7    Fungal Lurcher           -> OK: kill 46 spawn(s)
+ 35025 We Have Company              obj273417 idx0 NPC        81056 x1    Dying Beast              -> OK: SmartAI ['0:81056']; spell 163729; spell 164138 via ['smart 0:81056']; C++ literal
+ 35026 On the Mend                  obj273418 idx0 ITEM      113009 x100                           -> (not judged)
+ 35027 Clearing the Way             obj273372 idx0 NPC        80721 x6    Fungus Covered Shambler  -> OK: kill 51 spawn(s); C++ literal
+ 35029 The Secret of the Fungus     obj273409 idx0 ITEM      112672 x5                             -> (not judged)
+ 35030 A Grim Harvest               obj273376 idx0 ITEM      112394 x3                             -> (not judged)
+ 35031 A Heartfelt Search           obj273390 idx0 GO        231229 x1    Drained Fungal Heart     -> OK: GO type 10 1 spawn(s)
+ 35033 Welcome to Gorgrond          obj273370 idx0 NPC        75218 x1    Kill Credit: Laughing Sk -> OK: SmartAI ['0:75218']; spell 151883; spell 163354; C++ literal
+ 35033 Welcome to Gorgrond          obj273393 idx2 NPC        80921 x1    Rangari D'kaan           -> OK: kill 1 spawn(s); spell 163442; C++ literal
+ 35035 Seedbearers of Bad News      obj273377 idx0 NPC        82392 x5    Ancient Seedbearer       -> OK: kill 7 spawn(s); spell 167108 via ['spellclick 82392']
+ 35036 Is This One of Yours?        obj274891 idx0 NPC        83569 x1    Rexxar                   -> OK: spell 167575
+ 35037 Bad at Breaking              obj274229 idx2 NPC        83774 x1    Gronnslaver Raz          -> OK: kill 1 spawn(s); C++ literal
+ 35037 Bad at Breaking              obj274978 idx3 NPC        85988 x1    Mangled Boulderbreaker   -> OK: kill 1 spawn(s)
+ 35038 What the Bony Xuk?           obj273453 idx0 ITEM      112911 x25                            -> (not judged)
+ 35040 Heart of the Fen             obj273408 idx0 NPC        86157 x1    Grulkor                  -> OK: kill 1 spawn(s)
+ 35041 Xuk It!                      obj273481 idx0 NPC        81646 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8149300']; C++ literal
+ 35041 Xuk It!                      obj273586 idx1 NPC        81647 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8160700']
+ 35041 Xuk It!                      obj273587 idx2 NPC        81648 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8160800']
+ 35041 Xuk It!                      obj274430 idx3 ITEM      114963 x1                             -> (not judged)
+ 35041 Xuk It!                      obj274431 idx4 NPC        88151 x1    "Goren Tunnel" Quest Kil -> OK: spell 164361 via ['GO 231883']
+ 35041 Xuk It!                      obj275028 idx5 NPC        86022 x1    Bluff Rylak              -> OK: kill 1 spawn(s); spell 171988; C++ literal
+ 35050 Rescue Rangari               obj273398 idx0 TALKTO     81018 x1    Rangari Kolaan           -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 35050 Rescue Rangari               obj273399 idx1 TALKTO     81013 x1    Rangari Rajess           -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 35050 Rescue Rangari               obj273400 idx2 TALKTO     81020 x1    Rangari Jonaa            -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 35055 Lost Mole Machines           obj274504 idx0 TALKTO     84766 x1    Glirin                   -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 35055 Lost Mole Machines           obj274529 idx1 NPC        84766 x1    Glirin                   -> OK: kill 1 spawn(s); spell 169506 via ['smart 0:84766']; C++ literal
+ 35063 We Need An Outpost           obj273414 idx0 NPC        81119 x1    Drafting Table           -> OK: C++ literal
+ 35065 A Harvester Has Come         obj273415 idx0 NPC        84373 x1    Harvester Ommru          -> OK: kill 1 spawn(s); C++ literal
+ 35128 Fair Warning                 obj273476 idx0 NPC        81240 x8    Ogron Spinecrusher       -> OK: kill 21 spawn(s)
+ 35128 Fair Warning                 obj274434 idx2 NPC        81043 x1    Borogahn                 -> OK: kill 3 spawn(s)
+ 35129 Leave Every Soldier Behind   obj273477 idx0 NPC        81213 x1    Corporal Thukmar         -> OK: kill 1 spawn(s); spell 164155; spell 167806 via ['smart 0:81213']
+ 35129 Leave Every Soldier Behind   obj274271 idx1 ITEM      113629 x1                             -> (not judged)
+ 35136 Chains of Iron               obj273484 idx0 ITEM      112680 x1                             -> (not judged)
+ 35136 Chains of Iron               obj273486 idx2 NPC        81254 x1    Captain Brak             -> OK: kill 1 spawn(s); spell 173466
+ 35139 Eye in the Sky               obj274368 idx0 NPC        83933 x1    Nisha                    -> OK: spell 168597 via ['smart 0:83933']
+ 35202 Xuk Me, Right?               obj273555 idx0 ITEM      112786 x9                             -> (not judged)
+ 35204 Pollen Power                 obj273565 idx0 ITEM      112909 x20                            -> (not judged)
+ 35205 Burn the Bodies              obj273567 idx0 NPC        85563 x6    Mulching Body            -> OK: KillCredit of ['85593']; SmartAI ['0:85563', '0:85593']
+ 35206 Bushwhacker                  obj273564 idx0 NPC        81575 x7    Bloom Weaver             -> OK: kill 20 spawn(s)
+ 35207 Coalpart's Revenge           obj273606 idx0 NPC        81553 x3    Dew Master               -> OK: kill 5 spawn(s); C++ literal
+ 35209 The Life Spring              obj273563 idx0 ITEM      112905 x1                             -> (not judged)
+ 35210 A Great Escape               obj274996 idx1 NPC        88164 x1    "Goren Tunnel" Quest Kil -> OK: spell 170549
+ 35213 The Razorbloom               obj273599 idx0 TALKTO     81676 x1    Lera Ashtoes             -> OK: gossip on 1 spawn(s)
+ 35213 The Razorbloom               obj273600 idx1 TALKTO     81675 x1    Nori Sootstash           -> OK: gossip on 1 spawn(s)
+ 35213 The Razorbloom               obj273601 idx2 TALKTO     81659 x1    Razzlebeard              -> OK: gossip on 1 spawn(s)
+ 35214 The Infested                 obj273584 idx0 NPC        81617 x6    Infested Orc             -> OK: kill 55 spawn(s); KillCredit of ['82841', '86886']
+ 35215 The Voice of Iyu             obj273583 idx0 NPC        81634 x1    Voice of Iyu             -> OK: kill 1 spawn(s)
+ 35216 Super Seeds                  obj273602 idx0 ITEM      112970 x1                             -> (not judged)
+ 35225 A Heavy Helping Hand         obj273619 idx0 NPC        75710 x1    Hansel Heavyhands        -> OK: kill 1 spawn(s); SmartAI ['0:75710']
+ 35229 Down the Goren Hole          obj273627 idx0 NPC        81690 x5    Acidmouth Breacher       -> OK: kill 3 spawn(s); KillCredit of ['81691']; C++ literal
+ 35233 Just In Case                 obj273629 idx0 ITEM      112990 x4                             -> (not judged)
+ 35234 Will of the Genesaur         obj273630 idx0 ITEM      112993 x1                             -> (not judged)
+ 35235 Iyu                          obj273646 idx0 NPC        78819 x1    Iyu                      -> OK: kill 1 spawn(s); spell 177758; C++ literal
+ 35247 Zero Xuks Given              obj274973 idx0 NPC        84748 x1    Bony Xuk                 -> OK: kill 1 spawn(s); spell 171501 via ['smart 0:84748']
+ 35248 A Harsh Reminder             obj273660 idx1 NPC        88169 x8    Breaker Kill Credit      -> OK: KillCredit of ['80685', '80689', '80690', '80691']; C++ literal
+ 35399 Mossy Fate                   obj273791 idx0 TALKTO     82215 x1    Meka the Face Chewer     -> OK: gossip on 1 spawn(s)
+ 35399 Mossy Fate                   obj273803 idx1 TALKTO     82217 x1    Chag the Noseless        -> OK: gossip on 1 spawn(s)
+ 35399 Mossy Fate                   obj273804 idx2 TALKTO     82193 x1    Torg Earkeeper           -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 35400 The Infested                 obj273794 idx0 NPC        81617 x6    Infested Orc             -> OK: kill 55 spawn(s); KillCredit of ['82841', '86886']
+ 35402 The Voice of Iyu             obj273795 idx0 NPC        81634 x1    Voice of Iyu             -> OK: kill 1 spawn(s)
+ 35406 Super Seeds                  obj273796 idx0 ITEM      112970 x1                             -> (not judged)
+ 35429 Pollen Power                 obj273809 idx0 ITEM      112909 x20                            -> (not judged)
+ 35431 The Best Poison              obj273811 idx0 ITEM      112912 x8                             -> (not judged)
+ 35432 Bushwhacker                  obj273812 idx0 NPC        81575 x7    Bloom Weaver             -> OK: kill 20 spawn(s)
+ 35433 Cut Them Down                obj273813 idx0 NPC        81553 x3    Dew Master               -> OK: kill 5 spawn(s); C++ literal
+ 35434 The Life Spring              obj273814 idx0 ITEM      112905 x1                             -> (not judged)
+ 35487 We Burn the Dead             obj273847 idx0 NPC        85563 x6    Mulching Body            -> OK: KillCredit of ['85593']; SmartAI ['0:85563', '0:85593']
+ 35501 Doomshot                     obj273855 idx0 ITEM      112990 x4                             -> (not judged)
+ 35506 Growing Wood                 obj273859 idx0 ITEM      113136 x100                           -> (not judged)
+ 35507 Down the Goren Hole          obj273860 idx0 NPC        81690 x7    Acidmouth Breacher       -> OK: kill 3 spawn(s); KillCredit of ['81691']; C++ literal
+ 35508 Chapter I: Plant Food        obj273861 idx0 GO        232491 x8    Pollen Pod               -> OK: GO type 10 24 spawn(s); script go_gorgrond_pollen_pod
+ 35509 Will of the Genesaur         obj273862 idx0 ITEM      112993 x1                             -> (not judged)
+ 35510 Iyu                          obj273863 idx0 NPC        78819 x1    Iyu                      -> OK: kill 1 spawn(s); spell 177758; C++ literal
+ 35524 Chapter III: Ritual of the C obj273868 idx0 NPC        82360 x4    Greenbough Ancient       -> OK: kill 13 spawn(s); KillCredit of ['82284', '85250', '86899', '82365']
+ 35527 Chapter II: The Harvest      obj273869 idx0 NPC        82372 x1    Ontogen the Harvester    -> OK: kill 1 spawn(s)
+ 35556 The Secrets of Gorgrond      obj274861 idx0 TALKTO     81103 x1    Dungar Longdrink         -> OK: gossip on 3 spawn(s)
+ 35633 Scout Forensics              obj273912 idx0 ITEM      113243 x5                             -> (not judged)
+ 35640 Vengeance for the Fallen     obj273927 idx0 NPC        80714 x7    Fungal Lurcher           -> OK: kill 46 spawn(s)
+ 35644 Mercy for the Living         obj273933 idx0 NPC        80721 x6    Fungus Covered Shambler  -> OK: kill 51 spawn(s); C++ literal
+ 35645 The Secret of the Fungus     obj273934 idx0 ITEM      112672 x5                             -> (not judged)
+ 35647 A Grim Harvest               obj273935 idx0 ITEM      112394 x3                             -> (not judged)
+ 35650 Chapter III: Ritual of the C obj273942 idx0 NPC        82360 x4    Greenbough Ancient       -> OK: kill 13 spawn(s); KillCredit of ['82284', '85250', '86899', '82365']
+ 35651 Chapter II: The Harvest      obj273943 idx0 NPC        82372 x1    Ontogen the Harvester    -> OK: kill 1 spawn(s)
+ 35652 Growing Wood                 obj273944 idx0 ITEM      113136 x100                           -> (not judged)
+ 35654 Chapter I: Plant Food        obj273947 idx0 GO        232491 x8    Pollen Pod               -> OK: GO type 10 24 spawn(s); script go_gorgrond_pollen_pod
+ 35656 A Heartfelt Search           obj273950 idx0 GO        233046 x1    Drained Fungal Heart     -> OK: GO type 10 1 spawn(s)
+ 35659 Heart of the Fen             obj273952 idx0 NPC        86282 x1    Khaano                   -> OK: kill 1 spawn(s)
+ 35664 Seedbearers of Bad News      obj273964 idx0 NPC        82392 x5    Ancient Seedbearer       -> OK: kill 7 spawn(s); spell 167108 via ['spellclick 82392']
+ 35665 We Have Company              obj273965 idx0 NPC        81056 x1    Dying Beast              -> OK: SmartAI ['0:81056']; spell 163729; spell 164138 via ['smart 0:81056']; C++ literal
+ 35686 Rage and Wisdom              obj273982 idx2 NPC        81074 x1    Rangari Rajess           -> OK: kill 1 spawn(s); SmartAI ['0:75127', '0:75127']; spell 171589
+ 35693 A Harsh Reminder             obj273989 idx1 NPC        88169 x8    Breaker Kill Credit      -> OK: KillCredit of ['80685', '80689', '80690', '80691']; C++ literal
+ 35702 Chains of Iron               obj273999 idx0 ITEM      112680 x1                             -> (not judged)
+ 35702 Chains of Iron               obj273998 idx2 NPC        81254 x1    Captain Brak             -> OK: kill 1 spawn(s); spell 173466
+ 35730 Cauterizing Wounds           obj274017 idx0 ITEM      113398 x1                             -> (not judged)
+ 35730 Cauterizing Wounds           obj274019 idx1 NPC        82802 x1    Nisha                    -> OK: spell 166661 via ['spellclick 82802']
+ 35834 Wake of the Genesaur         obj274101 idx0 NPC        84402 x9    Podling Scavenger        -> OK: kill 42 spawn(s); KillCredit of ['84391', '84862']; C++ literal
+ 35870 Basilisk Butcher             obj274142 idx0 ITEM      113504 x9                             -> (not judged)
+ 35925 The Gronn Strategy           obj274786 idx0 ITEM      116909 x1                             -> (not judged)
+ 35934 Nisha's Vengeance            obj274211 idx2 NPC        75091 x10   Grom'kar Grunt           -> OK: kill 39 spawn(s)
+ 36208 The Crystal Shard            obj274436 idx0 ITEM      112911 x25                            -> (not judged)
+ 36209 What's Under There?          obj274437 idx0 NPC        81646 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8149300']; C++ literal
+ 36209 What's Under There?          obj274438 idx1 NPC        86022 x1    Bluff Rylak              -> OK: kill 1 spawn(s); spell 171988; C++ literal
+ 36209 What's Under There?          obj274439 idx2 NPC        81648 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8160800']
+ 36209 What's Under There?          obj274440 idx3 ITEM      114963 x1                             -> (not judged)
+ 36209 What's Under There?          obj274441 idx4 NPC        88151 x1    "Goren Tunnel" Quest Kil -> OK: spell 164361 via ['GO 231883']
+ 36209 What's Under There?          obj275040 idx5 NPC        81647 x1    "Goren Tunnel" Quest Kil -> OK: SmartAI ['9:8160700']
+ 36210 Hard Shell                   obj274442 idx0 ITEM      112786 x9                             -> (not judged)
+ 36223 Leave Every Soldier Behind   obj274450 idx0 NPC        81213 x1    Corporal Thukmar         -> OK: kill 1 spawn(s); spell 164155; spell 167806 via ['smart 0:81213']
+ 36223 Leave Every Soldier Behind   obj274451 idx1 ITEM      113629 x1                             -> (not judged)
+ 36272 Feeding An Army              obj274540 idx0 NPC        84883 x1    Trap L2 Quest Kill Credi -> OK: spell 169164; C++ literal
+ 36272 Feeding An Army              obj276192 idx1 CRITERIA   40672 x1                             -> (not judged)
+ 36344 Feeding An Army              obj274626 idx0 NPC        84883 x1    Trap L2 Quest Kill Credi -> OK: spell 169164; C++ literal
+ 36344 Feeding An Army              obj276193 idx1 CRITERIA   40674 x1                             -> (not judged)
+ 36436 Plant Pruning                obj274767 idx0 NPC        81721 x12   Dionor Seedpriest        -> OK: kill 36 spawn(s); KillCredit of ['81769']
+ 36437 Ambassador to the Ancient    obj274768 idx0 NPC        81723 x1    Birchus                  -> OK: kill 1 spawn(s)
+ 36439 Shredder vs. Saberon         obj274770 idx0 NPC        82369 x1    Kill Credit: Shredder Br -> OK: spell 170025
+ 36440 Saberon Population Reduction obj274771 idx0 NPC        81738 x10   Steamscar Warrior        -> OK: kill 19 spawn(s); KillCredit of ['81747']
+ 36441 Reclaiming Property          obj274772 idx0 ITEM      115442 x8                             -> (not judged)
+ 36442 Taking the Death Bloom       obj274773 idx1 ITEM      113187 x1                             -> (not judged)
+ 36443 Laying Dionor to Rest        obj274774 idx0 NPC        82384 x1    Kill Credit: Resurrect D -> OK: SmartAI ['0:82302', '0:82302']
+ 36460 Just Another Stick in the Wa obj274793 idx0 GO        234558 x1    Penny's Plunger          -> OK: GO type 10 2 spawn(s)
+ 36473 Bonus Objective: Affliction  obj274799 idx0 NPC        81786 x25   Breaker and Primal Kill  -> OK: KillCredit of ['80685', '80689', '80690', '80691']
+ 36473 Bonus Objective: Affliction  obj274800 idx1 NPC        85524 x5    Ancient Seedbearer       -> OK: spell 170769 via ['spellclick 85524']; C++ literal
+ 36476 Bonus Objective: South Gronn obj274806 idx0 NPC        85540 x8    Grom'kar Peon            -> OK: spell 170792 via ['spellclick 85540']; C++ literal
+ 36476 Bonus Objective: South Gronn obj274803 idx2 NPC        85528 x15   Goren/Gronnling Credit   -> OK: KillCredit of ['81206', '81207', '81518']; C++ literal
+ 36476 Bonus Objective: South Gronn obj274804 idx3 NPC        75091 x10   Grom'kar Grunt           -> OK: kill 39 spawn(s)
+ 36480 Bonus Objective: Valley of D obj274816 idx1 NPC        81246 x5    Canyon Boulderbreaker    -> OK: kill 19 spawn(s)
+ 36480 Bonus Objective: Valley of D obj274817 idx4 NPC        81775 x20   Goren Nibbler            -> OK: kill 4 spawn(s)
+ 36480 Bonus Objective: Valley of D obj274818 idx5 NPC        85567 x15   Goren Egg                -> OK: kill 10 spawn(s); SmartAI ['0:85567']
+ 36482 A Green Ogron?               obj274820 idx0 NPC        82062 x1    Infested Ogron           -> OK: kill 1 spawn(s)
+ 36500 Bonus Objective: The Razorbl obj274855 idx0 NPC        81617 x12   Infested Orc             -> OK: kill 55 spawn(s); KillCredit of ['82841', '86886']
+ 36500 Bonus Objective: The Razorbl obj274880 idx1 NPC        85732 x25   Toxic Slimemold          -> OK: SmartAI ['0:85732']; C++ literal
+ 36500 Bonus Objective: The Razorbl obj274857 idx2 NPC        81634 x1    Voice of Iyu             -> OK: kill 1 spawn(s)
+ 36504 Bonus Objective: Evermorn Sp obj274868 idx1 NPC        81575 x10   Bloom Weaver             -> OK: kill 20 spawn(s)
+ 36504 Bonus Objective: Evermorn Sp obj274869 idx3 NPC        82062 x1    Infested Ogron           -> OK: kill 1 spawn(s)
+ 36504 Bonus Objective: Evermorn Sp obj274870 idx4 NPC        81553 x3    Dew Master               -> OK: kill 5 spawn(s); C++ literal
+ 36508 Is This One of Yours?        obj274890 idx0 NPC        83569 x1    Rexxar                   -> OK: spell 167575
+ 36523 A Green Ogron?               obj274904 idx0 NPC        82062 x1    Infested Ogron           -> OK: kill 1 spawn(s)
+ 36563 Bonus Objective: Mistcreep M obj274913 idx3 NPC        85693 x5    Lernaea Vilescale        -> OK: kill 25 spawn(s)
+ 36563 Bonus Objective: Mistcreep M obj274914 idx4 NPC        85786 x25   Hydra Egg                -> OK: kill 47 spawn(s)
+ 36564 Bonus Objective: Tangleheart obj274918 idx0 NPC        82322 x15   Tangleheart Cultivator   -> OK: kill 23 spawn(s)
+ 36564 Bonus Objective: Tangleheart obj274919 idx1 GO        232491 x10   Pollen Pod               -> OK: GO type 10 24 spawn(s); script go_gorgrond_pollen_pod
+ 36564 Bonus Objective: Tangleheart obj274920 idx2 NPC        82372 x1    Ontogen the Harvester    -> OK: kill 1 spawn(s)
+ 36566 Bonus Objective: Stonemaul A obj274922 idx0 NPC        75819 x20   Stonemaul Guard          -> OK: kill 23 spawn(s); KillCredit of ['75835']; C++ literal
+ 36566 Bonus Objective: Stonemaul A obj274927 idx1 GO        235916 x15   Keg of Grog              -> OK: GO type 10 6 spawn(s); script go_gorgrond_keg_of_grog; C++ literal
+ 36566 Bonus Objective: Stonemaul A obj274924 idx2 NPC        79623 x1    Slave Hunter Krag        -> OK: kill 1 spawn(s)
+ 36566 Bonus Objective: Stonemaul A obj274925 idx3 NPC        79621 x1    Slave Hunter Brol        -> OK: kill 1 spawn(s)
+ 36566 Bonus Objective: Stonemaul A obj274926 idx4 NPC        79626 x1    Slave Hunter Mol         -> OK: kill 2 spawn(s); C++ literal
+ 36571 Bonus Objective: Iyun Weald  obj274933 idx0 NPC        80744 x12   Thorny Stabber           -> OK: kill 41 spawn(s)
+ 36571 Bonus Objective: Iyun Weald  obj274934 idx1 NPC        85815 x20   Podling Punt Credit      -> OK: C++ literal
+ 36571 Bonus Objective: Iyun Weald  obj274935 idx2 NPC        85807 x6    Weald Stinger            -> OK: kill 27 spawn(s)
+ 36573 Strike While the Iron is Hot obj274962 idx0 NPC        81055 x1    Grinslicer               -> OK: kill 1 spawn(s); SmartAI ['0:74594', '0:74594']; spell 171593; C++ literal
+ 36573 Strike While the Iron is Hot obj274963 idx1 CRITERIA   38400 x1                             -> (not judged)
+ 36574 Strike While the Iron is Hot obj274964 idx0 NPC        81055 x1    Grinslicer               -> OK: kill 1 spawn(s); SmartAI ['0:74594', '0:74594']; spell 171593; C++ literal
+ 36574 Strike While the Iron is Hot obj274965 idx1 CRITERIA   38411 x1                             -> (not judged)
+ 36575 Strike While the Iron is Hot obj274959 idx0 NPC        81074 x1    Rangari Rajess           -> OK: kill 1 spawn(s); SmartAI ['0:75127', '0:75127']; spell 171589
+ 36575 Strike While the Iron is Hot obj274960 idx1 CRITERIA   38396 x1                             -> (not judged)
+ 36576 Strike While the Iron is Hot obj274958 idx0 NPC        81074 x1    Rangari Rajess           -> OK: kill 1 spawn(s); SmartAI ['0:75127', '0:75127']; spell 171589
+ 36576 Strike While the Iron is Hot obj275317 idx1 CRITERIA   38398 x1                             -> (not judged)
+ 36595 He Drew Aggro...culture      obj274957 idx0 TALKTO     80874 x1    Thaelin Darkanvil        -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 36603 Bonus Objective: Brimstone S obj274969 idx3 NPC        85924 x8    Lesser Brimfury          -> OK: kill 32 spawn(s); KillCredit of ['85742']
+ 36603 Bonus Objective: Brimstone S obj274970 idx4 NPC        85960 x15   Sulfuric Ooze            -> OK: kill 66 spawn(s)
+ 36603 Bonus Objective: Brimstone S obj274971 idx5 NPC        85942 x3    Grievous Depthworm       -> OK: kill 7 spawn(s)
+ 36632 The Secrets of Gorgrond      obj274999 idx0 TALKTO     84507 x1    Rangari Yaval            -> OK: gossip on 1 spawn(s)
+ 36913 Besting a Boar               obj275397 idx0 NPC        87013 x1    Boar Kill Credit         -> OK: spell 174099; C++ literal
+ 36944 Besting a Boar               obj275442 idx0 NPC        87013 x1    Boar Kill Credit         -> OK: spell 174099; C++ literal
+ 36973 Talbuk Training: Riplash     obj275466 idx0 NPC        87189 x1    Riplash                  -> OK: spell 174339
+ 36985 Clefthoof Training: Riplash  obj275480 idx0 NPC        87192 x1    Riplash                  -> OK: spell 174340
+ 36995 Boar Training: Riplash       obj275490 idx0 NPC        87193 x1    Riplash                  -> OK: spell 174341
+ 37032 Boar Training: Riplash       obj275542 idx0 NPC        87193 x1    Riplash                  -> OK: spell 174341
+ 37050 Clefthoof Training: Riplash  obj275561 idx0 NPC        87192 x1    Riplash                  -> OK: spell 174340
+ 37095 Talbuk Training: Riplash     obj275596 idx0 NPC        87189 x1    Riplash                  -> OK: spell 174339
+ 37941 Treasure Contract: The Infec obj277123 idx0 NPC        90333 x1    Credit  Bunny            -> OK: spell 179940
+ 37942 The Silent Skull: The First  obj277124 idx0 NPC        90328 x1    Credit  Bunny            -> OK: spell 179932
+ 37943 The Silent Skull: The Second obj2787045 idx0 NPC        90327 x1    Credit  Bunny            -> OK: spell 179931
+ 37944 The Silent Skull: The Third  obj277126 idx0 NPC        90330 x1    Credit  Bunny            -> OK: spell 179933
+ 37945 The Silent Skull: Taking fro obj277128 idx1 TALKTO     90285 x1    Gu'rakh                  -> NO CREDIT SOURCE FOUND
+ 37945 The Silent Skull: Taking fro obj277137 idx3 GO        239964 x1                             -> NO gameobject_template
+ 37996 The Silent Skull: Taking fro obj277285 idx1 TALKTO     90285 x1    Gu'rakh                  -> NO CREDIT SOURCE FOUND
+ 37996 The Silent Skull: Taking fro obj2787046 idx3 GO        239964 x1                             -> NO gameobject_template
+
+11 objective(s) without any credit source

@@ -1,0 +1,32 @@
+
+=== PRE-FIX (backup values)
+  Horde: reaches 'Bigger is Better' (36567): True; steps 73; blocked: none
+    33868 > 32929 > 32981 > 33013 > 33119 > 33125 > 33412 > 33462 > 33467 > 33468 > 33785 > 33815 > 33826 > 33828 > 33838 > 33898 > 33915 > 33919 > 33955 > 34070 > 34093 > 34252 > 34344 > 34345 > 34346 > 34729 > 34731 > 34732 > 34824 > 34960 > 35104 > 35106 > 35344 > 35345 > 35905 > 36054 > 36055 > 36056 > 36057 > 36177
+  Alliance: reaches 'Bigger is Better' (36592): False; steps 146; blocked: none
+    34575 > 32929 > 33013 > 33070 > 33077 > 33078 > 33084 > 33119 > 33125 > 33256 > 33271 > 33412 > 33419 > 33461 > 33462 > 33467 > 33468 > 33785 > 33787 > 33788 > 33793 > 33808 > 33813 > 33826 > 33828 > 33833 > 33834 > 33836 > 33838 > 33898 > 33905 > 33915 > 33919 > 33955 > 34070 > 34093 > 34252 > 34344 > 34345 > 34346
+  [FAIL] Alliance cannot take any Horde-only garrison quest offered on map 1116
+  [PASS] Horde cannot take any Alliance-only garrison quest offered on map 1116
+  [FAIL] 'What We Got' (34824) not available before Establish Your Garrison
+  [FAIL] Alliance 'Building for Professions' (36100) obtainable in the garrison
+  [FAIL] 'Back to Work' (34375) has its objective and >= 6 visible Tree Markings
+  [FAIL] 'Armed and Dangerous' (33344) has its objective
+  [FAIL] Horde Master Surveyor visible (phase 1)
+  [FAIL] Alliance 'My Very Own Castle' needs level 100 like the Horde one
+
+=== LIVE (after fix)
+  Horde: reaches 'Bigger is Better' (36567): True; steps 96; blocked: none
+    33868 > 32929 > 32981 > 33013 > 33119 > 33125 > 33412 > 33462 > 33467 > 33468 > 33785 > 33815 > 33826 > 33828 > 33838 > 33898 > 33915 > 33919 > 33955 > 34070 > 34093 > 34252 > 34344 > 34345 > 34346 > 34729 > 34731 > 34732 > 34960 > 35104 > 35106 > 35344 > 35345 > 35905 > 36054 > 36055 > 36056 > 36057 > 36177 > 36185
+  Alliance: reaches 'Bigger is Better' (36592): True; steps 132; blocked: none
+    34575 > 32929 > 33013 > 33070 > 33077 > 33078 > 33084 > 33119 > 33125 > 33256 > 33271 > 33412 > 33419 > 33461 > 33462 > 33467 > 33468 > 33785 > 33787 > 33788 > 33793 > 33808 > 33813 > 33826 > 33828 > 33833 > 33834 > 33836 > 33838 > 33898 > 33905 > 33915 > 33919 > 33955 > 34070 > 34093 > 34252 > 34344 > 34345 > 34346
+  [PASS] Alliance cannot take any Horde-only garrison quest offered on map 1116
+  [PASS] Horde cannot take any Alliance-only garrison quest offered on map 1116
+  [PASS] 'What We Got' (34824) not available before Establish Your Garrison
+  [PASS] Alliance 'Building for Professions' (36100) obtainable in the garrison
+  [PASS] 'Back to Work' (34375) has its objective and >= 6 visible Tree Markings
+  [PASS] 'Armed and Dangerous' (33344) has its objective
+  [PASS] Horde Master Surveyor visible (phase 1)
+  [PASS] Alliance 'My Very Own Castle' needs level 100 like the Horde one
+
+SUMMARY
+  PRE-FIX (backup values): 1/8 checks pass
+  LIVE (after fix): 8/8 checks pass

@@ -1,0 +1,22 @@
+-- Rollback of 2026_09_30_11_world_reported_quests_batch3.sql
+UPDATE `creature_template` SET `KillCredit1`=0 WHERE `entry`=82458 AND `KillCredit1`=82918;
+UPDATE `creature_template` SET `rank`=1, `minlevel`=102, `maxlevel`=102 WHERE `entry`=77702;
+DELETE FROM `gossip_menu_option` WHERE (`menu_id`=15742 OR `menu_id`=16886) AND `id`=0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId`=15 AND `SourceGroup` IN (15742,16886) AND `SourceEntry`=0;
+DELETE FROM `smart_scripts` WHERE `entryorguid`=70941 AND `source_type`=0 AND `id` IN (23,24);
+DELETE FROM `smart_scripts` WHERE `entryorguid`=70863 AND `source_type`=0 AND `id`=7;
+DELETE FROM `smart_scripts` WHERE `entryorguid`=82302 AND `source_type`=0 AND `id`=4;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId`=22 AND ((`SourceGroup`=5 AND `SourceEntry`=82302) OR (`SourceGroup`=3 AND `SourceEntry`=76745)) AND `SourceId`=0;
+DELETE FROM `smart_scripts` WHERE `source_type`=0 AND ((`entryorguid`=70941 AND `id` IN (0,21)) OR (`entryorguid`=81769 AND `id`=2));
+INSERT INTO `creature` (`guid`, `id`, `map`, `zoneId`, `areaId`, `spawnMask`, `phaseMask`, `PhaseID`, `PhaseGroupID`, `modelid`, `equipment_id`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecs`, `spawndist`, `currentwaypoint`, `curhealth`, `curmana`, `MovementType`, `npcflag`, `npcflag2`, `unit_flags`, `unit_flags2`, `unit_flags3`, `dynamicflags`, `WorldEffectID`, `isActive`, `protec_anti_doublet`) VALUES (90040467,82918,1190,4,1437,1,1,0,0,0,0,-10859.2,-2662.9,54.9774,4.83572,120,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL);
+INSERT INTO `creature` (`guid`, `id`, `map`, `zoneId`, `areaId`, `spawnMask`, `phaseMask`, `PhaseID`, `PhaseGroupID`, `modelid`, `equipment_id`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecs`, `spawndist`, `currentwaypoint`, `curhealth`, `curmana`, `MovementType`, `npcflag`, `npcflag2`, `unit_flags`, `unit_flags2`, `unit_flags3`, `dynamicflags`, `WorldEffectID`, `isActive`, `protec_anti_doublet`) VALUES (610112685,81723,1116,6721,7190,1,65535,0,0,0,0,7000,955,80.0833,5.06145,180,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL);
+INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_type`, `event_phase_mask`, `event_chance`, `event_flags`, `event_param1`, `event_param2`, `event_param3`, `event_param4`, `action_type`, `action_param1`, `action_param2`, `action_param3`, `action_param4`, `action_param5`, `action_param6`, `target_type`, `target_param1`, `target_param2`, `target_param3`, `target_x`, `target_y`, `target_z`, `target_o`, `comment`) VALUES (70941,0,0,0,62,0,100,0,15742,0,0,0,53,0,70941,0,0,0,0,1,0,0,0,0,0,0,0,'Ð“Ð°\'Ð½Ð°Ñ€ - Start Waypoint');
+INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_type`, `event_phase_mask`, `event_chance`, `event_flags`, `event_param1`, `event_param2`, `event_param3`, `event_param4`, `action_type`, `action_param1`, `action_param2`, `action_param3`, `action_param4`, `action_param5`, `action_param6`, `target_type`, `target_param1`, `target_param2`, `target_param3`, `target_x`, `target_y`, `target_z`, `target_o`, `comment`) VALUES (70941,0,21,0,62,0,100,0,15742,0,0,0,81,0,0,0,0,0,0,1,0,0,0,0,0,0,0,'Ð“Ð°\'Ð½Ð°Ñ€ - Set Dynamic Flags');
+INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_type`, `event_phase_mask`, `event_chance`, `event_flags`, `event_param1`, `event_param2`, `event_param3`, `event_param4`, `action_type`, `action_param1`, `action_param2`, `action_param3`, `action_param4`, `action_param5`, `action_param6`, `target_type`, `target_param1`, `target_param2`, `target_param3`, `target_x`, `target_y`, `target_z`, `target_o`, `comment`) VALUES (81769,0,2,0,9,0,100,0,0,8,15000,25000,11,154828,0,0,0,0,0,1,0,0,0,0,0,0,0,'Cast Swipe on Close');
+DELETE FROM `smart_scripts` WHERE `entryorguid`=84748 AND `source_type`=0 AND `id`=1;
+DELETE FROM `smart_scripts` WHERE `entryorguid`=76745 AND `source_type`=0 AND `id` IN (2,3);
+DELETE FROM `creature` WHERE `guid` IN (90040474,90040475);
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId`=13 AND `SourceEntry`=171204;
+DELETE FROM `smart_scripts` WHERE `entryorguid`=72162 AND `source_type`=0 AND `id` IN (1,2);
+DELETE FROM `creature_loot_template` WHERE `entry` IN (72833,72752,73490,73698) AND `item`=116351;
+INSERT INTO `creature_loot_template` (`entry`,`item`,`ChanceOrQuestChance`,`lootmode`,`groupid`,`mincountOrRef`,`maxcount`,`itemBonuses`) VALUES (72162,116195,-100,1,0,1,1,''),(72162,116351,-100,1,0,1,1,'');

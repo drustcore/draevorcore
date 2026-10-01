@@ -1,0 +1,21 @@
+[PASS] FF1  Eatercology: Burning Slagmaw drops Mote of Frostfire at -7.4891 (was -0.22)
+[PASS] FF2  Tar Get of Opportunity: Black Tar has lootid 77103 and drops Glob of Sticky Tar (-45.1047)
+[PASS] FF3  Lurkers: Engorged Ice Lurker has lootid 80030 and drops Dose of Lurker Venom (-22.8261)
+[PASS] FF4  Dorogg the Ruthless drops the quest-starting items 114965 / 114973 without the quest (positive chance)
+[PASS] FF5  From Their Cold Dead Hands: Grimfrost Wolfslayer chance -0.7153 (was 0)
+[PASS] FF6  Smeltcraft: Fomic Ore Deposit 226872 uses quest loot 51463 (Fomic Ore at -100, so the chest is quest-activated) and is consumable
+[PASS] K1   Kron 72631 (Fury of Frostfire kill objective) at the sniffed objective POI (6641, 3238) on the ground; the user's Eatercology Draka kept
+[PASS] GZ1  Gazlowe 77928 at the sniffed Thunder Pass POIs: (6027, 2725) ends 34034 / starts 34035, (5984, 2613) ends 34035 / starts 34040-34041; on the ground
+[PASS] GE1  Goblin Engineer 78323 at the sniffed giver points (6033, 2219), (6393, 2251, fortress floor) and the user's spot (6226, 2236); starts 34039, 34042, 34078
+[PASS] PD1  34078 Payment Due for Services Rendered is auto-complete (0x100000, user request; escort objective has no source)
+[PASS] POI1 34039 turn-in POI (blob 0, objective -1) is one point at the working Goblin Engineer (6033, 2219)
+[PASS] AW1  36136 Awakening: Choluna 88530 at the sniffed turn-in POI (7245, 1719) on the ground, ends 36136 / starts 36342, gossip hello -> credit 84185
+[PASS] PF1  36342 Primal Fury: Rokhan / Gorgorek / Azuka / Choluna / Witness bunny spawned on the ground at the sniffed POIs, each gives its credit
+[PASS] AW2  36136 Awakening: Duurg's POI blob (2) is tied to his objective (Index 1), not to 'Speak to Choluna'
+[PASS] Z1   Farseer Drek'Thar 74330 (Fury of Frostfire giver) stands on the ground
+[PASS] Z2   Frostwolf Champion 73097 (Where's My Wolf?! giver) stands on the ground
+[PASS] Z0   Farseer's Rock Draka / Drek'Thar / Goren on the ground (garrison pass G21)
+[PASS] R1   Goblin Engineer 78323 starts 34039 Wanted: Overlord Blackhammer and 34042 A Fellow Gearhead
+[PASS] R2   Kal'gor the Honorable 74223 spawned (uwow / dump position) on the ground, ender of 32804 and 32929
+
+19/19 pass

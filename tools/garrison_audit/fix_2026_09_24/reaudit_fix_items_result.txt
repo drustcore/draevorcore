@@ -1,0 +1,21 @@
+[PASS] G1         no inert phase_definitions left in 6719/6720
+[PASS] G2         objective 272601 belongs to 34375 again
+[PASS] G2         all 20 Tree Markings visible in phase 1
+[PASS] G3         objective 271265 (33344, NPC 76238 x10) restored
+[PASS] G4         35 garrison quests limited to their faction
+[PASS] G4 (kept)  Fish Fight 34846 still available to both factions
+[PASS] G5         36615 MinLevel 100, 36592 MinLevel 90, 36706 MinLevel 90
+[PASS] G5         34824 What We Got requires 34378
+[PASS] G6         36100 started by 77209 Baros Alexston
+[PASS] G7         Master Surveyor visible
+[PASS] G7         Master Surveyor script gated to Horde + 34378 in progress
+[PASS] G8         Garrison Ford only for players who reached their Establish quest
+[PASS] G8         Ford Horde credit uses the GO objective type
+[PASS] G9         Eventide Landing no longer forces phase 4 on everyone
+[PASS] G10        Things Are Not Goren Our Way 35154 / 34192 require garrison level 2 (Mine plot)
+[PASS] G10        Gorsol / Timothy Leens offer the quest only when CanTakeQuest passes
+[PASS] G11        Scrappin' 36662 / Battle Pet Roundup 36483 require garrison level 3 (Menagerie plot); Lio 85418 starts 36483
+[PASS] kept       Alliance Baros gossip still gated by 34586 (already correct)
+[PASS] kept       33527 Last Steps still auto-complete (owner request 2026_09_13_04)
+
+19/19 pass

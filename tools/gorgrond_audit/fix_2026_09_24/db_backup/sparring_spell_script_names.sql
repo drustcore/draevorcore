@@ -1,0 +1,11 @@
+REPLACE INTO `spell_script_names` VALUES (163869,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164012,'spell_outpost_champions_honor');
+REPLACE INTO `spell_script_names` VALUES (164107,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164123,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164139,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164151,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164213,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164221,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164407,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164415,'spell_outpost_champions_honor_summon');
+REPLACE INTO `spell_script_names` VALUES (164420,'spell_outpost_champions_honor_summon');

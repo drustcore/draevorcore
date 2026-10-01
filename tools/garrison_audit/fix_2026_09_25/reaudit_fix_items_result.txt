@@ -1,0 +1,22 @@
+[PASS] G12  Thrall 74808 SmartAI event 0 gated: 34380 complete + no Durotan 76557 within 100 yd
+[PASS] G12  same two conditions as uwow (reference)
+[PASS] G12  Thrall rule itself unchanged (OOC LOS 10 yd -> invoker cast 154500)
+[PASS] C1   UpdateData records block ends and can split (BuildPackets, 256 KB of data per packet)
+[PASS] C1   out-of-range GUIDs only in the first part
+[PASS] C1   visibility update (login / teleport) sends through BuildPackets
+[PASS] C2   WorldSocket drops (and logs) packets over the 19-bit header size instead of desyncing the client
+[PASS] Q1   quest without progress text: reward window only when the quest can be completed
+[PASS] G13  Back to Work (34375) casts no spell on reward (uwow, world, MCP local_wod_export: none)
+[PASS] G13  no character keeps the stray phase aura 55857 (or its effect rows)
+[PASS] G14  Bron Skyhorn 79407 uses gossip menu 42010 with the flight map + Talador/Ashran/Nagrand options (uwow + LegionCore dump)
+[PASS] G14  option conditions as in uwow (Nagrand: 34794 or 36952 complete)
+[PASS] G14  each quest option has its taxi spell (1 -> 164201, 2 -> 172428, 3 -> 164317); gossip-hello credit kept
+[PASS] G15  questgiver status: an unaccepted auto-complete quest only gives the '?' at an NPC that also starts it (Rokhan / News from Spires of Arak)
+[PASS] G16  Building for Professions credit also in the level 2 / 3 site scripts (Horde 42282, Alliance 37435)
+[PASS] G17  currency objective types 16 (have, only rises) and 17 (obtain) updated on currency change and on accept
+[PASS] G18  Fjks has My Very Own Fortress (36614) in the log again, not rewarded
+[PASS] G19  spell-cast quest flight paths (source node == destination node) are checked against the path's first waypoint
+[PASS] G20  Farseer's Rock: Flaming Goren spawn ignores NPCs (IMMUNE_TO_NPC) so it no longer fights Draka; Draka / Drek'Thar unchanged
+[PASS] G21  Farseer's Rock: Draka / Drek'Thar / Goren stand on the ground (-0.05 to +1 yd from the .map terrain), Draka and Drek'Thar in area 6871
+
+20/20 pass

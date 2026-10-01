@@ -1,0 +1,12 @@
+
+  zlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\zlib\RelWithDebInfo\zlib.lib
+  gsoap.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\gsoap\RelWithDebInfo\gsoap.lib
+  ace.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\ace.dll
+  shared.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\shared\RelWithDebInfo\shared.lib
+  game.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\game\RelWithDebInfo\game.lib
+  scripts.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\scripts\RelWithDebInfo\scripts.lib
+  Detour.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\recastnavigation\Detour\RelWithDebInfo\Detour.lib
+  g3dlib.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\dep\g3dlite\RelWithDebInfo\g3dlib.lib
+  collision.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\src\server\collision\RelWithDebInfo\collision.lib
+  worldserver.vcxproj -> C:\Users\murdoc\Desktop\Draenor-Core\build\bin\RelWithDebInfo\worldserver.exe
+EXIT=0

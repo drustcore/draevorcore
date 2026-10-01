@@ -1,0 +1,297 @@
+ 32784 On the Trail of Blood        obj270423 idx0 NPC        71730 x1    Funeral Pyre             -> OK: spell 143976
+ 32792 Leave Nothing Behind!        obj270425 idx0 NPC        71669 x1    Kur'ak the Binder        -> OK: kill 2 spawn(s)
+ 32792 Leave Nothing Behind!        obj270656 idx1 NPC        71667 x1    Thunderlord Supplies     -> OK: KillCredit of ['71669']; spell 149530 via ['GO 220578', 'GO 220579']
+ 32792 Leave Nothing Behind!        obj270657 idx2 GO        220568 x1    Thunderlord Ballista     -> OK: GO type 10 3 spawn(s)
+ 32794 Wrath of Gronn               obj271184 idx0 NPC        74162 x3    Captive Gronn            -> OK: kill 7 spawn(s)
+ 32795 The Eldest                   obj270427 idx0 NPC        70863 x1    Grulloc                  -> OK: kill 1 spawn(s)
+ 32795 The Eldest                   obj271142 idx1 NPC        74006 x1    Hatock the Gronnmaster   -> OK: kill 1 spawn(s); SmartAI ['0:70863', '0:70863']; spell 164566
+ 32795 The Eldest                   obj271179 idx2 TALKTO     70941 x1    Ga'nar                   -> OK: gossip on 1 spawn(s)
+ 32799 Task: Retrieve Scorpar Husk  obj270476 idx0 ITEM       97729 x20                            -> (not judged)
+ 32800 Task: Retrieve Wooly Cleftho obj270475 idx0 ITEM       97730 x8                             -> (not judged)
+ 32801 Task: Retrieve Thunderlord I obj270473 idx0 ITEM       97731 x15                            -> (not judged)
+ 32802 Task: Retrieve Warm Frostpea obj270474 idx0 NPC        71768 x9    Credit: Frostpear Bulb   -> OK: spell 143889
+ 32804 Articles of the Fallen       obj270472 idx0 ITEM      100899 x10                            -> (not judged)
+ 32929 They Rely on Numbers         obj270669 idx0 NPC        71647 x15   Thunderlord Spearhand    -> OK: kill 58 spawn(s); KillCredit of ['70898', '71669', '74154', '74160']
+ 32934 Task: Scorpid Stomp          obj270675 idx0 NPC        71776 x50   Frostwind Scorpid        -> NO CREDIT SOURCE FOUND
+ 32979 Garrison Campaign: Farseer's obj270773 idx0 TALKTO     72230 x1    Draka                    -> OK: gossip on 1 spawn(s)
+ 32980 Eaters of the Elements       obj270772 idx0 NPC        74352 x1    Flaming Goren            -> OK: kill 1 spawn(s); C++ literal
+ 32980 Eaters of the Elements       obj271266 idx1 NPC        74359 x1    Kill Credit: Goren Wave  -> OK: SmartAI ['0:74352']; spell 145130
+ 32980 Eaters of the Elements       obj271267 idx2 NPC        74360 x1    Kill Credit: Goren Wave  -> OK: SmartAI ['0:74352']; spell 149718
+ 32981 Only the Winner              obj270774 idx0 ITEM      113101 x1                             -> (not judged)
+ 32982 Scavengers of Flame          obj270779 idx0 NPC        74587 x1    Asher                    -> NO CREDIT SOURCE FOUND
+ 32983 In the Shadow of Giants      obj270784 idx0 NPC        74589 x1    Flamrog                  -> OK: C++ literal
+ 32983 In the Shadow of Giants      obj271350 idx2 NPC        74591 x1    Kindler                  -> OK: C++ literal
+ 32984 The Ascent                   obj270786 idx1 NPC        72377 x1    Exurotus                 -> OK: spell 145322; spell 145502
+ 32985 Fury of Frostfire            obj270788 idx0 NPC        72631 x1    Kron                     -> NO CREDIT SOURCE FOUND
+ 32990 They Who Held Fast           obj270796 idx0 TALKTO     72380 x1    Dungar Frostmane         -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 32990 They Who Held Fast           obj270797 idx1 TALKTO     72383 x1    Matron Suma              -> OK: gossip on 1 spawn(s)
+ 32990 They Who Held Fast           obj270798 idx2 TALKTO     72381 x1    Rota Surehide            -> OK: gossip on 1 spawn(s)
+ 32990 They Who Held Fast           obj270799 idx3 TALKTO     72449 x1    Frostwolf Warrior        -> OK: gossip on 1 spawn(s)
+ 32991 Into the Boneslag            obj270814 idx0 TALKTO     72400 x1    Roknor                   -> OK: gossip on 1 spawn(s)
+ 32991 Into the Boneslag            obj270815 idx1 TALKTO     72399 x1    Makar Stonebinder        -> OK: gossip on 1 spawn(s)
+ 32991 Into the Boneslag            obj270816 idx2 TALKTO     72494 x1    Gana Surehide            -> OK: gossip on 1 spawn(s)
+ 32992 Moving Target                obj272067 idx0 NPC        72865 x1    Lokra                    -> OK: kill 1 spawn(s); C++ literal
+ 32994 Enfilade                     obj272041 idx0 GO        222870 x5    Iron Horde Cannon        -> OK: GO type 10 11 spawn(s)
+ 33010 The Iron Wolf                obj271198 idx0 NPC        74225 x1    The Iron Wolf            -> OK: kill 1 spawn(s)
+ 33012 Task: Stonefang Outpost Fire obj270807 idx0 NPC        72466 x1    Inn Fire                 -> NO CREDIT SOURCE FOUND
+ 33012 Task: Stonefang Outpost Fire obj270808 idx1 NPC        72474 x1    Hut Fire                 -> NO CREDIT SOURCE FOUND
+ 33012 Task: Stonefang Outpost Fire obj270809 idx2 NPC        72475 x1    Blacksmith Fire          -> NO CREDIT SOURCE FOUND
+ 33012 Task: Stonefang Outpost Fire obj270810 idx3 NPC        72476 x1    Banner Fire              -> OK: C++ literal
+ 33013 Of Fire and Thunder          obj270859 idx0 GO        221379 x1    Siege Munitions          -> OK: GO type 10 1 spawn(s)
+ 33013 Of Fire and Thunder          obj270860 idx1 GO        221378 x1    Heavy Plating            -> OK: GO type 10 1 spawn(s)
+ 33015 Thunderlord War-Gronn        obj270864 idx0 NPC        74448 x3    Thunderlord War-Gronn    -> OK: kill 11 spawn(s)
+ 33068 Task: Retrieve Thunderlord A obj270836 idx0 ITEM      102156 x10                            -> (not judged)
+ 33119 Slavery and Strife           obj270873 idx0 TALKTO     72880 x5    Frostwolf Slave          -> OK: gossip on 20 spawn(s)
+ 33119 Slavery and Strife           obj273604 idx1 TALKTO     79047 x1    Mulverick                -> OK: gossip on 1 spawn(s)
+ 33125 A Proper Parting             obj270892 idx0 NPC        72959 x1    Outrider Vorg            -> OK: kill 1 spawn(s); KillCredit of ['72965']; C++ literal
+ 33125 A Proper Parting             obj270967 idx1 NPC        73467 x1    Outrider Lukar           -> OK: kill 1 spawn(s); KillCredit of ['72959']
+ 33125 A Proper Parting             obj270968 idx2 NPC        73466 x1    Outrider Balul           -> OK: kill 1 spawn(s)
+ 33132 Gut Guttra                   obj270901 idx0 NPC        72967 x1    Guttra Wolfchew          -> OK: kill 1 spawn(s)
+ 33145 Bonus Objective: Grimfrost H obj270941 idx0 NPC        73284 x3    Captured Frost Wolf      -> OK: SmartAI ['0:73284']; C++ literal
+ 33145 Bonus Objective: Grimfrost H obj274612 idx1 NPC        72953 x8    Grimfrost Wolfslayer     -> OK: kill 10 spawn(s); KillCredit of ['72955', '72987', '73032', '75235']
+ 33148 Missing Hunting Party        obj270946 idx0 TALKTO     72976 x1    Outrider Urukag          -> OK: gossip on 1 spawn(s)
+ 33223 Task: Collect Ogre Queasine  obj270995 idx0 NPC        73652 x9    Credit: Delectable Ogre  -> NO CREDIT SOURCE FOUND
+ 33224 Task: Collect Ogre Queasine  obj270996 idx0 ITEM      104196 x10                            -> (not judged)
+ 33264 A Proper Burial              obj271052 idx0 NPC        72959 x1    Outrider Vorg            -> OK: kill 1 spawn(s); KillCredit of ['72965']; C++ literal
+ 33264 A Proper Burial              obj271053 idx1 NPC        73467 x1    Outrider Lukar           -> OK: kill 1 spawn(s); KillCredit of ['72959']
+ 33264 A Proper Burial              obj271054 idx2 NPC        73466 x1    Outrider Balul           -> OK: kill 1 spawn(s)
+ 33330 Task: Trapped Critters       obj271088 idx0 NPC        73284 x3    Captured Frost Wolf      -> OK: SmartAI ['0:73284']; C++ literal
+ 33344 Armed and Dangerous          obj271265 idx3 NPC        76238 x10   Frostwolf Slave          -> OK: kill 7 spawn(s); KillCredit of ['76547']; SmartAI ['0:76547', '0:76238']
+ 33380 REUSE                        obj271173 idx0 NPC        73624 x1    Ga'nar                   -> OK: spell 149567
+ 33380 REUSE                        obj271174 idx1 NPC        73608 x1    Ligra                    -> OK: spell 149103
+ 33380 REUSE                        obj271175 idx2 NPC        73994 x1    Ligra the Unyielding     -> OK: spell 149632
+ 33381 Death of a Tyrant            obj271176 idx0 NPC        74105 x1    Gorr'thog                -> OK: kill 1 spawn(s); spell 149343; spell 150542
+ 33381 Death of a Tyrant            obj271398 idx1 NPC        74117 x1    Ga'nar                   -> OK: spell 150271
+ 33407 REUSE                        obj271216 idx0 NPC        73624 x1    Ga'nar                   -> OK: spell 149567
+ 33407 REUSE                        obj271217 idx1 NPC        73608 x1    Ligra                    -> OK: spell 149103
+ 33407 REUSE                        obj271218 idx2 NPC        73994 x1    Ligra the Unyielding     -> OK: spell 149632
+ 33408 Great Balls of Fire!         obj271232 idx0 TALKTO     73994 x1    Ligra the Unyielding     -> OK: gossip on 1 spawn(s)
+ 33408 Great Balls of Fire!         obj271233 idx1 NPC        74285 x1    Bladespire Barricade     -> OK: kill 1 spawn(s); spell 151148
+ 33410 The Butcher of Bladespire    obj271226 idx0 NPC        74254 x1    Dorogg the Ruthless      -> OK: kill 1 spawn(s)
+ 33444 Eatercology                  obj271352 idx0 ITEM      102091 x10                            -> (not judged)
+ 33449 Northwestern Medicine        obj271358 idx0 ITEM      106941 x20                            -> (not judged)
+ 33450 The Warlord's Guard          obj271359 idx0 ITEM      106943 x1                             -> (not judged)
+ 33450 The Warlord's Guard          obj271360 idx1 ITEM      106944 x1                             -> (not judged)
+ 33450 The Warlord's Guard          obj271361 idx2 ITEM      106942 x1                             -> (not judged)
+ 33454 The Cure                     obj271387 idx0 NPC        74672 x5    Frostwolf Gladiator      -> OK: kill 6 spawn(s); KillCredit of ['76740']
+ 33462 Thunderlord for a Day        obj271394 idx0 ITEM      101691 x5                             -> (not judged)
+ 33462 Thunderlord for a Day        obj271395 idx1 ITEM      101690 x5                             -> (not judged)
+ 33467 The Fall of the Warlord      obj271399 idx0 NPC        73763 x1    Warlord Bult             -> OK: kill 1 spawn(s); C++ literal
+ 33468 Save Wolf Home               obj271970 idx0 NPC        81666 x1    Wor'gol Entered Credit   -> OK: SmartAI ['0:231005']; spell 164454
+ 33468 Save Wolf Home               obj271971 idx1 NPC        74700 x1    Gronnstalker Korhol      -> OK: kill 2 spawn(s)
+ 33468 Save Wolf Home               obj271972 idx2 NPC        74708 x1    Beastmaster Trokar       -> OK: kill 1 spawn(s)
+ 33468 Save Wolf Home               obj271973 idx3 NPC        74702 x1    Giantslayer Zhakta       -> OK: kill 1 spawn(s)
+ 33468 Save Wolf Home               obj271989 idx4 NPC        74329 x15   Thunderlord Invader      -> OK: kill 76 spawn(s); KillCredit of ['74514', '76289', '78073', '78304']
+ 33469 The Farseer                  obj271408 idx0 NPC        74653 x1    Warleader Gargrak        -> OK: kill 1 spawn(s)
+ 33470 Pool of Visions              obj271990 idx0 NPC        76207 x1    "Pool of Visions" Quest  -> OK: SmartAI ['0:76207', '0:74272']; C++ literal
+ 33483 Mulverick's Plight           obj271961 idx0 GO        225826 x1    Mulverick's Cage         -> OK: GO type 10 1 spawn(s)
+ 33483 Mulverick's Plight           obj271425 idx1 ITEM      107075 x1                             -> (not judged)
+ 33483 Mulverick's Plight           obj271427 idx3 ITEM      107066 x2                             -> (not judged)
+ 33526 These Colors Don't Run       obj271484 idx0 NPC        75098 x8    Frostwolf Banner Credit  -> OK: spell 151088; spell 152318
+ 33527 Last Steps                   obj271482 idx0 NPC        75101 x1    Chain Bunny              -> NO CREDIT SOURCE FOUND
+ 33527 Last Steps                   obj271483 idx1 NPC        75757 x1    Gorr'thog Kill Credit    -> NO CREDIT SOURCE FOUND
+ 33536 The Element of Demise        obj271504 idx0 NPC        75144 x1    Cyclone Totem            -> OK: spell 151192
+ 33546 Deeds Left Undone            obj271638 idx0 NPC        75167 x1    Gol'kosh the Axe         -> OK: kill 1 spawn(s); SmartAI ['0:75167']
+ 33546 Deeds Left Undone            obj271513 idx1 ITEM      107361 x5                             -> (not judged)
+ 33622 To the Slaughter             obj271640 idx0 NPC        73469 x10   Bladespire Brute         -> OK: kill 20 spawn(s); KillCredit of ['72752', '72833', '73490', '73555']
+ 33657 Moving In                    obj271686 idx0 NPC        75560 x1    Frost Wolf Howler        -> OK: kill 1 spawn(s)
+ 33784 Gormaul Tower                obj271975 idx0 TALKTO     76240 x1    Durotan                  -> OK: gossip on 1 spawn(s)
+ 33784 Gormaul Tower                obj271976 idx1 NPC        78969 x1    Kill Credit: Gormaul Tow -> OK: SmartAI ['0:770190', '0:231001']
+ 33784 Gormaul Tower                obj272791 idx2 NPC        78970 x1    Kill Credit: Gormaul Tow -> OK: SmartAI ['0:770190']
+ 33784 Gormaul Tower                obj272792 idx3 NPC        76208 x1    Razortusk the Untamed    -> OK: spell 156014
+ 33784 Gormaul Tower                obj273120 idx4 NPC        35755 x1    Tharkul Ironskull        -> OK: SmartAI ['0:708600']
+ 33785 Karg Unchained               obj271977 idx0 NPC        74186 x25   Thunderlord Orc          -> OK: KillCredit of ['72232', '72328', '72378', '72863']
+ 33807 Free Our Brothers and Sister obj272017 idx0 NPC        74544 x6    Frost Wolf               -> OK: kill 14 spawn(s); SmartAI ['0:74544', '0:74339']
+ 33815 A Song of Frost and Fire     obj272643 idx0 NPC        78272 x1    Durotan                  -> OK: kill 3 spawn(s); SmartAI ['0:76411']
+ 33816 Honor Has Its Rewards        obj272094 idx1 NPC        76411 x1    Farseer Drek'Thar        -> OK: kill 4 spawn(s); spell 154253 via ['smart 1:230544']; spell 155347 via ['smart 1:230544']; C++ literal
+ 33826 Where's My Wolf?!            obj272073 idx0 NPC        72864 x1    Beastmaster Torash       -> OK: kill 2 spawn(s)
+ 33826 Where's My Wolf?!            obj272074 idx1 NPC        72500 x1    Nerok                    -> OK: kill 1 spawn(s); SmartAI ['0:72500']
+ 33828 The Master Siegesmith        obj272085 idx0 NPC        76594 x1    Master Siegesmith Uratok -> OK: kill 4 spawn(s)
+ 33838 Smeltcraft                   obj272055 idx0 ITEM      108492 x20                            -> (not judged)
+ 33898 Slaying Slavers              obj272122 idx0 NPC        72833 x12   Sootstained Enforcer     -> OK: kill 15 spawn(s); KillCredit of ['72752', '73490', '73698', '76706']; C++ literal
+ 33914 Gut Guttra                   obj272159 idx0 NPC        72967 x1    Guttra Wolfchew          -> OK: kill 1 spawn(s)
+ 33915 Young Hearts                 obj290089 idx0 TALKTO     76820 x1    Orac                     -> OK: gossip on 1 spawn(s)
+ 33918 Wanted: Grondo's Bounty      obj272161 idx0 NPC        76848 x1    Grondo                   -> OK: kill 1 spawn(s)
+ 33919 Wanted: Gutsmash the Destroy obj272162 idx0 NPC        76846 x1    Gutsmash the Destroyer   -> OK: kill 1 spawn(s)
+ 33921 Stolen Axes                  obj272165 idx0 ITEM      108734 x8                             -> (not judged)
+ 33924 Saberon Matriarch            obj272168 idx0 NPC        76863 x1    Saberon Pridematron      -> NO CREDIT SOURCE FOUND
+ 33929 Shivertail's Den             obj272172 idx0 NPC        76896 x1    Shivertail's Father      -> OK: kill 1 spawn(s); SmartAI ['0:76896']
+ 33929 Shivertail's Den             obj272173 idx1 NPC        77348 x1    Pale Tormentor           -> OK: kill 1 spawn(s); SmartAI ['0:76897']
+ 33932 Avoiding Starvation          obj272175 idx0 ITEM      108741 x3                             -> (not judged)
+ 33954 The Bloodmaul Scheme         obj272199 idx0 ITEM      108746 x1                             -> (not judged)
+ 33957 A Gift for Raa'la            obj272204 idx0 ITEM      109566 x1                             -> (not judged)
+ 34039 Wanted: Overlord Blackhammer obj272673 idx0 NPC        77175 x1    Overlord Blackhammer     -> OK: kill 1 spawn(s)
+ 34040 Maker's Mark                 obj272534 idx0 NPC        78126 x5    Siege Parts Kill Credit  -> NO CREDIT SOURCE FOUND
+ 34041 Four Finger Discount         obj272541 idx0 GO        228733 x1    Blackrock Cog            -> NO CREDIT SOURCE FOUND
+ 34041 Four Finger Discount         obj272542 idx1 GO        228735 x1    Condensed Geyser Gas     -> NO CREDIT SOURCE FOUND
+ 34041 Four Finger Discount         obj272543 idx2 GO        228736 x1    Carbonfrost Flamecore    -> NO CREDIT SOURCE FOUND
+ 34042 A Fellow Gearhead            obj272611 idx0 NPC        77161 x1    Thaelin Darkanvil        -> NO CREDIT SOURCE FOUND
+ 34066 Savage Vengeance             obj272295 idx0 NPC        77147 x10   Iron Thunderguard        -> OK: kill 20 spawn(s)
+ 34067 A Collection of Coils        obj272296 idx0 ITEM      109055 x5                             -> (not judged)
+ 34069 Getting the Points           obj272300 idx0 ITEM      109056 x5                             -> (not judged)
+ 34070 At the End of Your Rope      obj272314 idx1 NPC        77111 x5    Thunderlord Sky Rider    -> OK: kill 21 spawn(s)
+ 34072 Tar Get of Opportunity       obj272303 idx0 ITEM      109080 x5                             -> (not judged)
+ 34073 Burn Them Down               obj272419 idx0 NPC        77702 x1    West Incubator Cage      -> OK: kill 1 spawn(s); spell 156711
+ 34073 Burn Them Down               obj272315 idx1 NPC        77539 x1    North Incubator Cage     -> OK: spell 156372
+ 34073 Burn Them Down               obj272420 idx2 NPC        77703 x1    South Incubator Cage     -> OK: spell 156712
+ 34075 Vul'gath's End               obj272317 idx1 NPC        77104 x1    General Vul'gath         -> OK: kill 1 spawn(s)
+ 34093 Getting the Points           obj272342 idx0 ITEM      109056 x5                             -> (not judged)
+ 34102 The Mark of Defiance         obj272355 idx1 NPC        77427 x6    Thunderlord Corpses Cred -> OK: spell 156223
+ 34124 The Battle of Thunder Pass   obj272363 idx0 NPC        76491 x1    Maggoc                   -> OK: kill 1 spawn(s); KillCredit of ['88120', '88249']; SmartAI ['0:76487']
+ 34141 Frostboar Frenzy             obj272376 idx0 NPC        75416 x5    Coldsnout Boar           -> OK: kill 38 spawn(s); KillCredit of ['76914', '87577']
+ 34227 What Must Be Done            obj272442 idx0 GO        228029 x1    Grave Mound              -> OK: GO type 10 1 spawn(s)
+ 34227 What Must Be Done            obj276471 idx1 NPC        89137 x1    "What Must Be Done" Coll -> OK: KillCredit of ['73205']; spell 178397
+ 34228 A Clew of Worms              obj272447 idx0 NPC        73227 x15   Wastes Rockworm          -> OK: kill 78 spawn(s)
+ 34229 The Sleeper Has Awakened     obj272441 idx0 NPC        70844 x1    Shui Halad               -> OK: kill 1 spawn(s)
+ 34230 Eye Need That                obj272476 idx0 ITEM      109700 x1                             -> (not judged)
+ 34264 A Collection of Coils        obj272454 idx0 ITEM      109055 x5                             -> (not judged)
+ 34268 Task: Kill Wildlife          obj272462 idx0 ITEM      110313 x5                             -> (not judged)
+ 34268 Task: Kill Wildlife          obj272463 idx1 NPC        75416 x5    Coldsnout Boar           -> OK: kill 38 spawn(s); KillCredit of ['76914', '87577']
+ 34269 Task: Kill Wolf Boss         obj272466 idx2 NPC        77924 x1    Snowstalker              -> NO CREDIT SOURCE FOUND
+ 34277 Stop the Flow                obj272488 idx0 NPC        73372 x7    Summoning Circle         -> OK: KillCredit of ['73320']
+ 34278 Desecration of the Dead      obj272490 idx0 NPC        73320 x15   Necrophyte               -> OK: kill 27 spawn(s); KillCredit of ['73325']
+ 34280 All is Revealed              obj272670 idx0 NPC        73832 x1    "All is Revealed" Quest  -> OK: spell 147734
+ 34281 Out of the Chains            obj272554 idx0 GO        228534 x1    Owynn's Shackle Unlocked -> OK: GO type 10 1 spawn(s)
+ 34281 Out of the Chains            obj272553 idx1 ITEM      110116 x1                             -> (not judged)
+ 34284 Garrison Campaign: The Searc obj272496 idx0 NPC        78060 x1    Kill Credit: Clue 1      -> OK: SmartAI ['0:78659']; spell 157692
+ 34284 Garrison Campaign: The Searc obj275090 idx3 NPC        86322 x1    Kill Credit: Took Flight -> OK: spell 172432
+ 34285 Gearing Up                   obj272559 idx0 ITEM      110229 x1                             -> (not judged)
+ 34285 Gearing Up                   obj272560 idx1 ITEM      110149 x1                             -> (not judged)
+ 34285 Gearing Up                   obj272563 idx2 ITEM      110232 x1                             -> (not judged)
+ 34291 Have a Heart                 obj272500 idx0 ITEM      110150 x1                             -> (not judged)
+ 34292 Eliminate the Shadow Council obj272709 idx0 NPC        73899 x12   Ata'gar Warrior          -> OK: kill 25 spawn(s); KillCredit of ['73834']; C++ literal
+ 34293 Eliminate the Shadow Council obj272715 idx0 NPC        73899 x12   Ata'gar Warrior          -> OK: kill 25 spawn(s); KillCredit of ['73834']; C++ literal
+ 34294 The Fel Crystals             obj272719 idx3 NPC        78652 x1    Fel Crystal              -> OK: kill 1 spawn(s)
+ 34294 The Fel Crystals             obj272720 idx4 NPC        78653 x1    Fel Crystal              -> OK: kill 1 spawn(s)
+ 34294 The Fel Crystals             obj272721 idx5 NPC        78656 x1    Fel Crystal              -> OK: kill 1 spawn(s)
+ 34295 To Capture Gul'dan           obj272729 idx0 NPC        74749 x1    Gul'dan                  -> OK: kill 1 spawn(s); KillCredit of ['75933']
+ 34295 To Capture Gul'dan           obj272730 idx1 NPC        75933 x1    Giselda the Beautiful    -> OK: kill 1 spawn(s)
+ 34309 Garrison Campaign: The Searc obj272527 idx0 NPC        78060 x1    Kill Credit: Clue 1      -> OK: SmartAI ['0:78659']; spell 157692
+ 34314 Out of the Chains            obj272536 idx0 GO        229414 x1    Bwu'ja's Shackle         -> OK: GO type 10 1 spawn(s)
+ 34314 Out of the Chains            obj272744 idx1 ITEM      110664 x1                             -> (not judged)
+ 34315 Gearing Up                   obj272747 idx0 ITEM      110606 x1                             -> (not judged)
+ 34315 Gearing Up                   obj272748 idx1 ITEM      110607 x1                             -> (not judged)
+ 34315 Gearing Up                   obj272749 idx2 ITEM      110608 x1                             -> (not judged)
+ 34317 <UNUSED>                     obj272537 idx0 NPC        77968 x12   Shadow Creeper           -> OK: KillCredit of ['77958', '77959', '77965', '77966']
+ 34321 Ashes Of The Past            obj272544 idx0 ITEM      110438 x6                             -> (not judged)
+ 34325 Flames Of The Earth          obj272549 idx0 NPC        78742 x6    Elemental Freedom        -> OK: spell 158653
+ 34327 Bonus Objective: Kill Ogron  obj272552 idx0 NPC        78173 x6    Bladespire Ogron         -> OK: kill 18 spawn(s)
+ 34343 Bonus Objective: Kill Frosti obj272555 idx2 NPC        71959 x1    Gom                      -> OK: kill 1 spawn(s)
+ 34344 Lurkers                      obj272556 idx0 ITEM      110226 x8                             -> (not judged)
+ 34345 Poulticide                   obj272557 idx0 ITEM      110227 x10                            -> (not judged)
+ 34346 Frosted Fury                 obj272558 idx0 ITEM      110228 x3                             -> (not judged)
+ 34348 The Real Prey                obj272568 idx0 NPC        78230 x1    Grosh the Mighty         -> OK: kill 1 spawn(s); KillCredit of ['81741']
+ 34364 For the Horde!               obj272600 idx0 NPC        84768 x1    "For the Horde!" Quest K -> OK: SmartAI ['0:77280']; spell 169422; C++ literal
+ 34375 Back to Work                 obj272601 idx0 GO        230527 x6    Tree Marking             -> OK: GO type 10 20 spawn(s)
+ 34376 Ore Not to Be                obj272602 idx0 NPC        78303 x1    Munch                    -> NO CREDIT SOURCE FOUND
+ 34377 The Portal Home              obj272603 idx0 TALKTO     78288 x1    Archmage Khadgar         -> OK: gossip on 3 spawn(s)
+ 34378 Establish Your Garrison      obj272928 idx0 GO        233664 x1    Master Surveyor          -> OK: GO type 22 1 spawn(s); script go_frostridge_master_surveyor; C++ literal
+ 34379 Den of Wolves                obj272610 idx2 NPC        78320 x1    Frostwolf Rylak          -> OK: SmartAI ['0:78320']; spell 158062 via ['spellclick 78320']
+ 34380 Rally the Frostwolves        obj272793 idx0 NPC        78971 x1    Draka                    -> OK: SmartAI ['0:78971']
+ 34402 Of Wolves and Warriors       obj272647 idx1 NPC        78407 x1    Frost Wolf Howler        -> OK: SmartAI ['0:77017']; spell 158228
+ 34457 Bonus Objective: Ogron-Be-Go obj272691 idx1 NPC        77995 x6    Bloodmaul Bonecrusher    -> OK: kill 9 spawn(s)
+ 34464 Mysterious Boots             obj272697 idx0 ITEM      110469 x1                             -> (not judged)
+ 34499 Bonus Objective: Kill Malevo obj272767 idx0 NPC        78791 x10   Malevolent Breath        -> OK: kill 30 spawn(s)
+ 34500 Bonus Objective: Kill Ogron  obj272769 idx0 NPC        78173 x6    Bladespire Ogron         -> OK: kill 18 spawn(s)
+ 34501 Bonus Objective: Frostbite H obj272771 idx0 NPC        78893 x1    Feagel the Biter         -> OK: kill 1 spawn(s)
+ 34501 Bonus Objective: Frostbite H obj272772 idx1 NPC        78764 x1    Frostscreamer Raeger     -> OK: kill 1 spawn(s)
+ 34501 Bonus Objective: Frostbite H obj272770 idx2 NPC        78896 x1    Maggle                   -> OK: kill 1 spawn(s); C++ literal
+ 34501 Bonus Objective: Frostbite H obj273769 idx3 NPC        78758 x10   Shiverblood Slasher      -> OK: kill 28 spawn(s); KillCredit of ['78869']
+ 34502 Bonus Objective: Kill Pale   obj272773 idx2 NPC        78758 x10   Shiverblood Slasher      -> OK: kill 28 spawn(s); KillCredit of ['78869']
+ 34505 Bonus Objective: Forbidden G obj272779 idx0 NPC        78870 x12   Frostwolf Grunt          -> OK: kill 9 spawn(s); C++ literal
+ 34505 Bonus Objective: Forbidden G obj274611 idx1 NPC        78791 x10   Malevolent Breath        -> OK: kill 30 spawn(s)
+ 34506 Bonus Objective: Kill Grimfr obj272780 idx0 NPC        72953 x8    Grimfrost Wolfslayer     -> OK: kill 10 spawn(s); KillCredit of ['72955', '72987', '73032', '75235']
+ 34589 TEST - Quest Objective Compl obj272858 idx0 ITEM      111043 x3                             -> (not judged)
+ 34592 A Gronnling Problem          obj272861 idx0 NPC        79529 x8    Frostfire Gronnling      -> OK: kill 47 spawn(s); KillCredit of ['79529', '80419', '84091']
+ 34681 It's a Matter of Strategy    obj273528 idx0 NPC        81426 x1    Talador Flight Credit    -> OK: spell 164201 via ['smart 0:79407']
+ 34758 Looking For Help             obj273009 idx0 TALKTO     79896 x1    Mokugg Lagerpounder      -> OK: gossip on 1 spawn(s)
+ 34765 The Den of Skog              obj273016 idx0 NPC        79903 x1    Skog                     -> OK: kill 2 spawn(s)
+ 34960 The Land Provides            obj273265 idx0 ITEM      112266 x30                            -> (not judged)
+ 35057 Vignette XP reward - Frostfi obj273412 idx0 ITEM      109012 x1                             -> (not judged)
+ 35104 The Apprentice               obj276296 idx0 GO        236763 x1    Rubble                   -> OK: GO type 10 1 spawn(s)
+ 35106 Avenge and Reclaim           obj273523 idx0 NPC        81243 x1    Or'Nak                   -> OK: kill 1 spawn(s); C++ literal
+ 35106 Avenge and Reclaim           obj273638 idx1 ITEM      112655 x1                             -> (not judged)
+ 35251 The Bounty of Bladespire     obj273663 idx0 NPC        81799 x1    Bounty of Bladespire Cre -> OK: spell 164668
+ 36131 Proving Your Worth           obj274338 idx1 ITEM      114625 x5                             -> (not judged)
+ 36132 Anglin' In Our Garrison      obj274340 idx0 ITEM      114627 x1                             -> (not judged)
+ 36137 Easing into Lumberjacking    obj274345 idx0 ITEM      114827 x1                             -> (not judged)
+ 36138 Turning Timber into Profit   obj274346 idx0 ITEM      114781 x10                            -> (not judged)
+ 36138 Turning Timber into Profit   obj274414 idx1 CRITERIA   37487 x1                             -> (not judged)
+ 36141 Icespine Stingers            obj274347 idx1 ITEM      114679 x4                             -> (not judged)
+ 36142 Sharper Blades, Bigger Timbe obj274350 idx0 ITEM      114898 x1                             -> (not judged)
+ 36182 Tree-i-cide                  obj274400 idx0 ITEM      114899 x1                             -> (not judged)
+ 36205 The Fractured Hammer         obj274519 idx0 ITEM      114965 x1                             -> (not judged)
+ 36207 Waruk the Frostforger        obj274459 idx0 NPC        84682 x1    Waruk's Gravesite Credit -> NO CREDIT SOURCE FOUND
+ 36207 Waruk the Frostforger        obj274520 idx1 ITEM      114981 x1                             -> (not judged)
+ 36230 The Restless Spirit          obj274475 idx0 NPC        84506 x1    Kurgthuk the Merciless   -> OK: kill 1 spawn(s)
+ 36230 The Restless Spirit          obj274476 idx1 ITEM      114964 x1                             -> (not judged)
+ 36230 The Restless Spirit          obj274477 idx2 ITEM      114977 x50                            -> (not judged)
+ 36230 The Restless Spirit          obj274518 idx3 ITEM      114969 x1                             -> (not judged)
+ 36238 Mending A Broken Heart       obj274521 idx0 ITEM      114988 x1                             -> (not judged)
+ 36256 The Arakkoan Enchanter       obj274602 idx0 ITEM      115350 x1                             -> (not judged)
+ 36257 Failed Apprentice            obj274512 idx0 NPC        84834 x1    Torag Stonefury          -> OK: spell 169503
+ 36260 Oru'kai's Scepter            obj274513 idx0 ITEM      114990 x1                             -> (not judged)
+ 36263 A Strengthened Bond          obj274517 idx0 ITEM      114988 x1                             -> (not judged)
+ 36301 Trega's Tailoring Kit        obj274745 idx0 ITEM      114973 x1                             -> (not judged)
+ 36345 Breaking into the Trap Game  obj274627 idx0 NPC        84882 x1    Trap L1 Quest Kill Credi -> OK: spell 167933; spell 169443; C++ literal
+ 36345 Breaking into the Trap Game  obj276190 idx1 NPC        40670 x1    Combustion (1)           -> OK: C++ literal
+ 36352 Locating the Lapidarist      obj274727 idx0 NPC        85106 x1    Gem Grinder Orolak       -> OK: kill 1 spawn(s); SmartAI ['0:85106']
+ 36378 No Pressure, No Diamonds     obj274664 idx0 ITEM      115445 x3                             -> (not judged)
+ 36378 No Pressure, No Diamonds     obj274667 idx1 NPC        85185 x1    Massive Lava Slime       -> OK: kill 1 spawn(s)
+ 36378 No Pressure, No Diamonds     obj274668 idx2 ITEM      115461 x1                             -> (not judged)
+ 36380 Diamonds Are Forever         obj274744 idx0 NPC        85322 x1    Diamonds Are Forever Cre -> OK: spell 170399
+ 36417 From Their Cold Dead Hands   obj274764 idx0 ITEM      115590 x10                            -> (not judged)
+ 36419 Dyed in the Fur              obj274765 idx0 GO        236445 x1    Flytrap Ichor            -> OK: GO type 10 1 spawn(s)
+ 36457 Bypassing Security           obj274790 idx0 NPC        85486 x1    Bypassing Security Credi -> NO CREDIT SOURCE FOUND
+ 36475 Stealing the Declaration     obj274807 idx0 ITEM      116069 x1                             -> (not judged)
+ 36475 Stealing the Declaration     obj274810 idx1 ITEM      116072 x1                             -> (not judged)
+ 36516 Cut 'Em Out!                 obj274899 idx0 ITEM      116195 x4                             -> (not judged)
+ 36516 Cut 'Em Out!                 obj274905 idx1 ITEM      116351 x15                            -> (not judged)
+ 36542 Garrison Max-level Choice Re obj288820 idx0 4            823 x1000                          -> (not judged)
+ 36543 Garrison Max-level Choice Re obj288821 idx0 4            823 x1000                          -> (not judged)
+ 36544 Garrison Max-level Choice Re obj288822 idx0 4            823 x800                           -> (not judged)
+ 36874 Warlord of Draenor           obj275346 idx0 ITEM      118043 x10                            -> (not judged)
+ 36874 Warlord of Draenor           obj275348 idx1 CRITERIA   38916 x1                             -> (not judged)
+ 36889 Nemesis: Hunter - Hunted     obj275370 idx0 CRITERIA   38962 x1                             -> (not judged)
+ 36897 Nemesis: Becoming Death      obj275405 idx1 ITEM      118116 x1                             -> (not judged)
+ 36912 Capturing a Clefthoof        obj275393 idx0 NPC        87011 x1    Clefthoof Kill Credit    -> OK: KillCredit of ['86847']; spell 174100; C++ literal
+ 36916 Capturing a Clefthoof        obj275400 idx0 NPC        87011 x1    Clefthoof Kill Credit    -> OK: KillCredit of ['86847']; spell 174100; C++ literal
+ 36921 Nemesis: Manslayer           obj275408 idx0 NPC        86721 x500  Human Nemesis            -> OK: spell 174190
+ 36922 zzzzTITLE TEST               obj275407 idx0 NPC        86721 x500  Human Nemesis            -> OK: spell 174190
+ 36923 Nemesis: Becoming Death      obj275409 idx1 ITEM      118119 x1                             -> (not judged)
+ 36924 Nemesis: Dwarfstalker        obj275410 idx0 NPC        86735 x500  Dwarf Nemesis            -> OK: spell 174191
+ 36925 Nemesis: Becoming Death      obj275411 idx1 ITEM      118117 x1                             -> (not judged)
+ 36926 Nemesis: Gnomebane           obj275412 idx0 NPC        86736 x500  Gnome Nemesis            -> OK: spell 174193
+ 36927 Nemesis: Becoming Death      obj275413 idx1 ITEM      118121 x1                             -> (not judged)
+ 36928 Nemesis: Worgen Hunter       obj275414 idx0 NPC        86737 x500  Worgen Nemesis           -> OK: spell 174195
+ 36929 Nemesis: Becoming Death      obj275415 idx1 ITEM      118122 x1                             -> (not judged)
+ 36930 Nemesis: Draenei Destroyer   obj275416 idx0 NPC        86739 x500  Draenei Nemesis          -> OK: spell 174194
+ 36931 Nemesis: Becoming Death      obj275417 idx1 ITEM      118118 x1                             -> (not judged)
+ 36932 Nemesis: Scourge of the Kald obj275418 idx0 NPC        86738 x500  Night Elf Nemesis        -> OK: spell 174192
+ 36933 Nemesis: Becoming Death      obj275419 idx1 ITEM      118120 x1                             -> (not judged)
+ 36934 Nemesis: Terror of the Tushu obj275420 idx0 NPC        86740 x500  Pandaren Nemesis         -> OK: spell 174196
+ 36953 It's a Matter of Strategy    obj275448 idx0 NPC        81426 x1    Talador Flight Credit    -> OK: spell 164201 via ['smart 0:79407']
+ 36972 Talbuk Training: Rakkiri     obj275465 idx0 NPC        87183 x1    Rakkiri                  -> OK: spell 174337
+ 36984 Clefthoof Training: Rakkiri  obj275479 idx0 NPC        87186 x1    Rakkiri                  -> OK: spell 174338
+ 37014 Auctioning for Parts         obj275514 idx0 ITEM      118375 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275515 idx1 ITEM      118376 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275516 idx2 ITEM      118377 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275517 idx3 ITEM      118378 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275518 idx4 ITEM      118379 x1                             -> (not judged)
+ 37043 Scraps of Iron               obj275554 idx0 ITEM      113681 x5                             -> (not judged)
+ 37044 Unconventional Inventions    obj275558 idx1 CRITERIA   39307 x1                             -> (not judged)
+ 37045 Salvaging the Situation      obj275556 idx0 ITEM      118471 x1                             -> (not judged)
+ 37046 The Headhunter's Harvest     obj275557 idx0 CRITERIA   39418 x1                             -> (not judged)
+ 37049 Clefthoof Training: Rakkiri  obj275560 idx0 NPC        87186 x1    Rakkiri                  -> OK: spell 174338
+ 37060 Lost in Transition           obj275571 idx0 ITEM      118417 x5                             -> (not judged)
+ 37062 Tricks of the Trade          obj275572 idx0 NPC        87254 x1    Kill Credit - Trading Po -> OK: SmartAI ['0:86776']; C++ literal
+ 37088 Tricks of the Trade          obj275591 idx0 NPC        87254 x1    Kill Credit - Trading Po -> OK: SmartAI ['0:86776']; C++ literal
+ 37092 Scraps of Iron               obj275593 idx0 ITEM      113681 x5                             -> (not judged)
+ 37094 Talbuk Training: Rakkiri     obj275595 idx0 NPC        87183 x1    Rakkiri                  -> OK: spell 174337
+ 37119 The Headhunter's Harvest     obj275615 idx0 CRITERIA   39383 x1                             -> (not judged)
+ 37121 The Black Claw               obj275624 idx0 TALKTO     86974 x1    Fanny Firebeard          -> OK: C++ literal (script spawn/credit?)
+ 37204 Rekindling an Old Flame      obj275983 idx0 NPC        87973 x1    Kill Credit (Magnarok -  -> OK: spell 175541
+ 37205 Gargra                       obj275982 idx0 11         87122 x1                             -> (not judged)
+ 37563 The Frostwolves Stand Ready  obj276442 idx0 NPC        89096 x1    Follower Chosen [INTERNA -> NO CREDIT SOURCE FOUND
+
+20 objective(s) without any credit source

@@ -1,0 +1,3 @@
+REPLACE INTO `quest_poi` (`QuestID`, `BlobIndex`, `ObjectiveIndex`, `MapID`, `WorldMapAreaId`, `Floor`, `Priority`, `Flags`, `WorldEffectID`, `PlayerConditionID`, `Unk`) VALUES (34039,0,-1,1116,941,0,0,0,0,0,0);
+REPLACE INTO `quest_poi` (`QuestID`, `BlobIndex`, `ObjectiveIndex`, `MapID`, `WorldMapAreaId`, `Floor`, `Priority`, `Flags`, `WorldEffectID`, `PlayerConditionID`, `Unk`) VALUES (34039,1,0,1116,941,0,0,0,0,0,0);
+REPLACE INTO `quest_poi` (`QuestID`, `BlobIndex`, `ObjectiveIndex`, `MapID`, `WorldMapAreaId`, `Floor`, `Priority`, `Flags`, `WorldEffectID`, `PlayerConditionID`, `Unk`) VALUES (34039,2,32,1116,941,0,0,0,0,0,0);

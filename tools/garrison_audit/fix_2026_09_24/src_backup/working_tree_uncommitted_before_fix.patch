@@ -1,0 +1,953 @@
+diff --git a/src/server/game/CMakeLists.txt b/src/server/game/CMakeLists.txt
+index 70249f6..7d61e01 100644
+--- a/src/server/game/CMakeLists.txt
++++ b/src/server/game/CMakeLists.txt
+@@ -13,6 +13,7 @@ file(GLOB_RECURSE sources_Anticheat Anticheat/*.cpp Anticheat/*.h)
+ file(GLOB_RECURSE sources_Achievements Achievements/*.cpp Achievements/*.h)
+ file(GLOB_RECURSE sources_Addons Addons/*.cpp Addons/*.h)
+ file(GLOB_RECURSE sources_AI AI/*.cpp AI/*.h AI/*.hpp)
++file(GLOB_RECURSE sources_AiQuestAssistant AiQuestAssistant/*.cpp AiQuestAssistant/*.h)
+ 
+ file(GLOB_RECURSE sources_AuctionHouse AuctionHouse/*.cpp AuctionHouse/*.h)
+ file(GLOB_RECURSE sources_Battlefield Battlefield/*.cpp Battlefield/*.h)
+@@ -127,11 +128,13 @@ set(game_STAT_SRCS
+   ${sources_Garrison}
+   ${sources_shared_ptrs}
+   ${sources_Vignette}
++  ${sources_AiQuestAssistant}
+ )
+ 
+ include_directories(
+   ${CMAKE_BINARY_DIR}
+   ${CMAKE_SOURCE_DIR}/dep/g3dlite/include
++  ${CMAKE_SOURCE_DIR}/dep/json
+   ${CMAKE_SOURCE_DIR}/dep/SFMT
+   ${CMAKE_SOURCE_DIR}/dep/zlib
+   ${CMAKE_SOURCE_DIR}/dep/boost
+@@ -167,6 +170,7 @@ include_directories(
+   ${CMAKE_CURRENT_SOURCE_DIR}/AI/CoreAI
+   ${CMAKE_CURRENT_SOURCE_DIR}/AI/ScriptedAI
+   ${CMAKE_CURRENT_SOURCE_DIR}/AI/SmartScripts
++  ${CMAKE_CURRENT_SOURCE_DIR}/AiQuestAssistant
+   ${CMAKE_CURRENT_SOURCE_DIR}/AuctionHouse
+   ${CMAKE_CURRENT_SOURCE_DIR}/Battlefield
+   ${CMAKE_CURRENT_SOURCE_DIR}/Battlefield/Zones
+diff --git a/src/server/game/Entities/Object/Object.cpp b/src/server/game/Entities/Object/Object.cpp
+index 867ea2f..7569347 100644
+--- a/src/server/game/Entities/Object/Object.cpp
++++ b/src/server/game/Entities/Object/Object.cpp
+@@ -2448,23 +2448,38 @@ bool WorldObject::canSeeOrDetect(WorldObject const* obj, bool ignoreStealth, boo
+         // its original behavior (personal creature/GO summons stay
+         // completely undetectable to non-owning players and to everyone
+         // else, unchanged).
+-        if (obj->GetTypeId() == TYPEID_PLAYER)
++        //
++        // A GM with `.gm on` active (m_serverSideVisibilityDetect's GM value,
++        // set in Player::SetGameMaster - same flag the GM-hidden-NPC check
++        // below this one already uses) is exempt from this allowlist: without
++        // this, a GM could not see/target/support a player who is currently
++        // isolated by this mechanism, since this check would return false
++        // before the GM-visibility logic further down is ever reached. The
++        // rest of this function (phase gate, distance, stealth, ghost state)
++        // still applies normally to a GM looker - this only lifts the
++        // allowlist restriction itself.
++        bool isGmLooker = m_serverSideVisibilityDetect.GetValue(SERVERSIDE_VISIBILITY_GM) != 0;
++
++        if (!isGmLooker)
+         {
+-            if (Player const* thisPlayer = ToPlayer())
++            if (obj->GetTypeId() == TYPEID_PLAYER)
+             {
+-                if (!obj->IsPlayerInPersonnalVisibilityList(thisPlayer->GetGUID()))
+-                    return false;
++                if (Player const* thisPlayer = ToPlayer())
++                {
++                    if (!obj->IsPlayerInPersonnalVisibilityList(thisPlayer->GetGUID()))
++                        return false;
++                }
+             }
+-        }
+-        else
+-        {
+-            Player const* thisPlayer = ToPlayer();
++            else
++            {
++                Player const* thisPlayer = ToPlayer();
+ 
+-            if (!thisPlayer)
+-                return false;
++                if (!thisPlayer)
++                    return false;
+ 
+-            if (!obj->IsPlayerInPersonnalVisibilityList(thisPlayer->GetGUID()))
+-                return false;
++                if (!obj->IsPlayerInPersonnalVisibilityList(thisPlayer->GetGUID()))
++                    return false;
++            }
+         }
+     }
+ 
+diff --git a/src/server/game/Entities/Player/Player.cpp b/src/server/game/Entities/Player/Player.cpp
+index 08fc544..0ab9fcf 100644
+--- a/src/server/game/Entities/Player/Player.cpp
++++ b/src/server/game/Entities/Player/Player.cpp
+@@ -4720,7 +4720,10 @@ void Player::GiveLevel(uint8 level)
+     {
+         if (Quest const* l_Quest = sObjectMgr->GetQuestTemplate(36881)) // Add quest for starting WoD missions and go to Draenor
+         {
+-            if (GetQuestStatus(36881) == QUEST_STATUS_NONE || GetQuestStatus(36881) == QUEST_STATUS_FAILED)
++            /// In the reference data 36881 is the WoD intro quest "The Dark Portal" (QuestSort -402), but this world DB
++            /// reuses the ID for an unrelated level 58 "Blackwing Lair Attunement" quest. Only auto-add it when the
++            /// template really is the Draenor intro quest; 34398 is granted by the Tanaan scripts either way.
++            if (l_Quest->GetZoneOrSort() == -402 && (GetQuestStatus(36881) == QUEST_STATUS_NONE || GetQuestStatus(36881) == QUEST_STATUS_FAILED))
+                 AddQuest(l_Quest, NULL);
+         }
+     }
+diff --git a/src/server/game/Scripting/ScriptLoader.cpp b/src/server/game/Scripting/ScriptLoader.cpp
+index 77257fc..e299a82 100644
+--- a/src/server/game/Scripting/ScriptLoader.cpp
++++ b/src/server/game/Scripting/ScriptLoader.cpp
+@@ -23,6 +23,7 @@ void AddSC_DuelReset();
+ void AddSC_PVPTitles();
+ void AddSC_FunScripts();
+ void AddSC_npc_custom();
++void AddSC_npc_ai_quest_assistant();
+ void AddSC_Webshop_Delivery();
+ void AddSC_Character_Renderer();
+ void AddSC_StressTest();
+@@ -2347,6 +2348,7 @@ void AddCustomScripts()
+     AddSC_midsummer_fire_festival();
+     AddSC_ptr_test_mode();
+     AddSC_ptr_welcome_event();
++    AddSC_npc_ai_quest_assistant();
+ #ifndef CROSS
+     AddSC_Loyalty_Points();
+ #endif
+diff --git a/src/server/game/World/World.cpp b/src/server/game/World/World.cpp
+index 6ac6404..ad052a0 100644
+--- a/src/server/game/World/World.cpp
++++ b/src/server/game/World/World.cpp
+@@ -31,6 +31,7 @@
+ #endif
+ 
+ #include "AnticheatMgr.h"
++#include "AiQuestAssistantMgr.h"
+ #include "Common.h"
+ #include "Memory.h"
+ #include "DatabaseEnv.h"
+@@ -2764,6 +2765,10 @@ void World::Update(uint32 diff)
+     // And last, but not least handle the issued cli commands
+     ProcessCliCommands();
+ 
++    // Deliver AI Quest Assistant results (computed on its own worker thread)
++    // back to players; see docs/AI_QUEST_ASSISTANT_ARCHITECTURE.md.
++    sAiQuestAssistantMgr->ProcessResults();
++
+     sTimeDiffMgr->Update(diff);
+ 
+     sScriptMgr->OnWorldUpdate(diff);
+diff --git a/src/server/scripts/CMakeLists.txt b/src/server/scripts/CMakeLists.txt
+index 71b1298..8836fbe 100644
+--- a/src/server/scripts/CMakeLists.txt
++++ b/src/server/scripts/CMakeLists.txt
+@@ -46,6 +46,7 @@ message("")
+ include_directories(
+   ${CMAKE_BINARY_DIR}
+   ${CMAKE_SOURCE_DIR}/dep/g3dlite/include
++  ${CMAKE_SOURCE_DIR}/dep/json
+   ${CMAKE_SOURCE_DIR}/dep/SFMT
+   ${CMAKE_SOURCE_DIR}/dep/zlib
+   ${CMAKE_SOURCE_DIR}/dep/recastnavigation/Detour/Include
+@@ -80,6 +81,7 @@ include_directories(
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/CoreAI
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/ScriptedAI
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/SmartScripts
++  ${CMAKE_SOURCE_DIR}/src/server/game/AiQuestAssistant
+   ${CMAKE_SOURCE_DIR}/src/server/game/AuctionHouse
+   ${CMAKE_SOURCE_DIR}/src/server/game/Battlefield
+   ${CMAKE_SOURCE_DIR}/src/server/game/Battlefield/Zones
+diff --git a/src/server/scripts/Custom/CMakeLists.txt b/src/server/scripts/Custom/CMakeLists.txt
+index 9846b41..9fcfc18 100644
+--- a/src/server/scripts/Custom/CMakeLists.txt
++++ b/src/server/scripts/Custom/CMakeLists.txt
+@@ -20,6 +20,7 @@ set(scripts_STAT_SRCS
+ 	Custom/SpellRegulator.h
+ 	Custom/PTRTestMode.cpp
+ 	Custom/PTRWelcomeEvent.cpp
++	Custom/npc_ai_quest_assistant.cpp
+ )
+ 
+ message("  -> Prepared: Custom")
+diff --git a/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp b/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp
+index 31dda90..7bd0069 100644
+--- a/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp
++++ b/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp
+@@ -724,7 +724,7 @@ class playerScript_the_home_stretch : public PlayerScript
+ 
+         void OnQuestReward(Player* p_Player, const Quest* p_Quest) override
+         {
+-            if ((p_Player && p_Quest && p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchAlly) || p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchHorde)
++            if (p_Player && p_Quest && (p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchAlly || p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchHorde))
+             {
+                 if (m_PlayerSceneFirstInstanceId.find(p_Player->GetGUID()) != m_PlayerSceneFirstInstanceId.end())
+                     p_Player->CancelStandaloneScene(m_PlayerSceneFirstInstanceId[p_Player->GetGUID()]);
+@@ -733,7 +733,7 @@ class playerScript_the_home_stretch : public PlayerScript
+ 
+         void OnQuestAbandon(Player* p_Player, const Quest* p_Quest) override
+         {
+-            if ((p_Player && p_Quest && p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchAlly) || p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchHorde)
++            if (p_Player && p_Quest && (p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchAlly || p_Quest->GetQuestId() == TanaanQuests::QuestTheHomeStretchHorde))
+             {
+                 if (m_PlayerSceneFirstInstanceId.find(p_Player->GetGUID()) != m_PlayerSceneFirstInstanceId.end())
+                     p_Player->CancelStandaloneScene(m_PlayerSceneFirstInstanceId[p_Player->GetGUID()]);
+@@ -1512,38 +1512,113 @@ class map_dark_portal_entrance : public WorldMapScript
+ 		}
+ };
+ 
+-/// Restores the static Khadgar hidden by Cost of War's OnQuestAccept below if
+-/// the player abandons the quest - otherwise it stays hidden forever and the
+-/// quest can never be re-accepted. CreatureScript has no per-creature
+-/// OnQuestAbandon hook, so this uses the GUID captured at accept time (same
+-/// pattern as the other scene-hide trackers in this file, e.g.
+-/// playerScript_a_potential_ally) instead of a fresh proximity search.
+-class playerScript_cost_of_war_abandon : public PlayerScript
++/// Restores every static NPC this file permanently hides via
++/// _invisibilityPlayerList, if the player abandons the quest that hid it -
++/// otherwise it stays hidden forever and the quest can never be
++/// re-accepted. CreatureScript has no per-creature OnQuestAbandon hook, so
++/// this uses the GUID captured at hide time (same pattern as the other
++/// scene-hide trackers in this file, e.g. playerScript_a_potential_ally)
++/// instead of a fresh proximity search, which could grab the wrong instance.
++class playerScript_tanaan_hide_restore : public PlayerScript
+ {
+     public:
+-        playerScript_cost_of_war_abandon() : PlayerScript("playerScript_cost_of_war_abandon") { }
++        playerScript_tanaan_hide_restore() : PlayerScript("playerScript_tanaan_hide_restore") { }
+ 
++        // Cost of War (34420)
+         std::map<uint64, uint64> m_KhadgarGuid;
++        std::map<uint64, uint64> m_ThrallGuid;
++        std::map<uint64, uint64> m_CordanaGuid;
++        std::map<uint64, uint64> m_MaraadGuid;
++        // Blaze of Glory (34422) - the near 78559 instance hidden on grant
++        std::map<uint64, uint64> m_BlazeOfGloryKhadgarGuid;
++        // Bled Dry (34421 Horde / 35240 Ally) - whichever faction giver was hidden
++        std::map<uint64, uint64> m_BledDryGiverGuid;
++        // Vengeance for the Fallen (35241/35242) - whichever faction giver was hidden
++        std::map<uint64, uint64> m_VengeanceGiverGuid;
++        // A Potential Ally (34427/34478) - the Khadgar-bridge (78560) instance
++        // hidden on accept. NOT permanent: this same NPC (78560) is also the
++        // starter for Kill Your Hundred (34429), the very next quest in the
++        // chain, so this must come back on either abandon OR reward, not stay
++        // hidden forever like the other cases above.
++        std::map<uint64, uint64> m_APotentialAllyKhadgarGuid;
++        // Yrel (34434/34740) - the static 79794 instance hidden on accept
++        std::map<uint64, uint64> m_YrelGuid;
++        // Battle of the Forge (34439) - static Cordana (78430) hidden on
++        // accept. Permanent/safe: the ender is a different NPC (78996).
++        std::map<uint64, uint64> m_BattleOfTheForgeGuid;
++
++        static void Restore(Player* p_Player, std::map<uint64, uint64>& p_Map)
++        {
++            auto l_Itr = p_Map.find(p_Player->GetGUID());
++            if (l_Itr == p_Map.end())
++                return;
++
++            if (Creature* l_Creature = Unit::GetCreature(*p_Player, l_Itr->second))
++            {
++                l_Creature->RemovePlayerFromPersonnalInvisibilityList(p_Player->GetGUID());
++                l_Creature->UpdateObjectVisibility(true);
++            }
++
++            p_Map.erase(l_Itr);
++        }
+ 
+         void OnQuestAbandon(Player* p_Player, Quest const* p_Quest) override
+         {
+-            if (!p_Player || !p_Quest || p_Quest->GetQuestId() != TanaanQuests::QuestCostOfWar)
++            if (!p_Player || !p_Quest)
+                 return;
+ 
+-            auto l_Itr = m_KhadgarGuid.find(p_Player->GetGUID());
+-            if (l_Itr == m_KhadgarGuid.end())
++            switch (p_Quest->GetQuestId())
++            {
++                case TanaanQuests::QuestCostOfWar:
++                    Restore(p_Player, m_KhadgarGuid);
++                    Restore(p_Player, m_ThrallGuid);
++                    Restore(p_Player, m_CordanaGuid);
++                    Restore(p_Player, m_MaraadGuid);
++                    break;
++                case TanaanQuests::QuestBlazeOfGlory:
++                    Restore(p_Player, m_BlazeOfGloryKhadgarGuid);
++                    break;
++                case TanaanQuests::QuestBledDryHorde:
++                case TanaanQuests::QuestBledDryAlly:
++                    Restore(p_Player, m_BledDryGiverGuid);
++                    break;
++                case TanaanQuests::QuestVengeanceForTheFallenAlly:
++                case TanaanQuests::QuestVengeanceForTheFallenHorde:
++                    Restore(p_Player, m_VengeanceGiverGuid);
++                    break;
++                case TanaanQuests::QuestAPotentialAlly:
++                case TanaanQuests::QuestAPotentialAllyHorde:
++                    Restore(p_Player, m_APotentialAllyKhadgarGuid);
++                    break;
++                case TanaanQuests::QuestYrelTanaan:
++                case TanaanQuests::QuestYrelHorde:
++                    Restore(p_Player, m_YrelGuid);
++                    break;
++                case TanaanQuests::QuestTheBattleOfTheForge:
++                    Restore(p_Player, m_BattleOfTheForgeGuid);
++                    break;
++                default:
++                    break;
++            }
++        }
++
++        void OnQuestReward(Player* p_Player, Quest const* p_Quest) override
++        {
++            if (!p_Player || !p_Quest)
+                 return;
+ 
+-            if (Creature* l_Khadgar = Unit::GetCreature(*p_Player, l_Itr->second))
++            switch (p_Quest->GetQuestId())
+             {
+-                l_Khadgar->RemovePlayerFromPersonnalInvisibilityList(p_Player->GetGUID());
+-                l_Khadgar->UpdateObjectVisibility(true);
++                case TanaanQuests::QuestAPotentialAlly:
++                case TanaanQuests::QuestAPotentialAllyHorde:
++                    Restore(p_Player, m_APotentialAllyKhadgarGuid);
++                    break;
++                default:
++                    break;
+             }
+-
+-            m_KhadgarGuid.erase(l_Itr);
+         }
+ };
+-playerScript_cost_of_war_abandon* g_CostOfWarAbandonPlayerScript = nullptr;
++playerScript_tanaan_hide_restore* g_TanaanHideRestorePlayerScript = nullptr;
+ 
+ /// Archmage Khadgar - 78558/78559 (Main quest giver/taker)
+ class npc_archmage_khadgar : public CreatureScript
+@@ -1569,6 +1644,23 @@ class npc_archmage_khadgar : public CreatureScript
+                         p_Player->SetPhaseMask(l_RevertPhaseMask, true);
+                     }
+ 
++                    // Entry 78559 has two separate static spawns in Tanaan.
++                    // Blaze of Glory is force-granted above using whichever
++                    // one the player just turned Cost of War in to (this
++                    // p_Creature) - but the quest's real, tracked turn-in
++                    // point is the OTHER 78559 spawn, further away. Hiding
++                    // this one stops the player from completing it on the
++                    // spot and forces them to travel to the tracked location,
++                    // matching the intended flow. Safe/permanent since this
++                    // exact spawn is never referenced again afterwards.
++                    p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                    p_Creature->DestroyForPlayer(p_Player);
++
++                    // So it comes back if Blaze of Glory is abandoned - see
++                    // playerScript_tanaan_hide_restore above.
++                    if (g_TanaanHideRestorePlayerScript)
++                        g_TanaanHideRestorePlayerScript->m_BlazeOfGloryKhadgarGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++
+                     // Next quest was already force-added above (AddQuest), so returning
+                     // true here is correct - it stops the client from ALSO trying to
+                     // auto-offer it a second time.
+@@ -1657,10 +1749,11 @@ class npc_archmage_khadgar : public CreatureScript
+                         p_Static->DestroyForPlayer(p_Player);
+                     };
+ 
+-                    // All four are hidden permanently for this player - none of
+-                    // them are needed at this exact spot again afterwards, they
+-                    // are all turned in/re-encountered at different static
+-                    // locations further along the chain.
++                    // Khadgar and Cordana are hidden permanently - neither is
++                    // needed at this exact spot again. Thrall and Maraad are
++                    // only hidden for the scene's ~32s duration (see the
++                    // matching UpdateAI restore below) since both are also
++                    // the start/end NPC for "Prepare for Battle" later on.
+                     l_HideForScene(p_Creature);
+                     Creature* l_Thrall = GetClosestCreatureWithEntry(p_Player, TanaanCreatures::NpcThrallTanaanBoats, 20.0f);
+                     Creature* l_Cordana = GetClosestCreatureWithEntry(p_Player, TanaanCreatures::NpcCordanaFelsong, 20.0f);
+@@ -1669,10 +1762,18 @@ class npc_archmage_khadgar : public CreatureScript
+                     l_HideForScene(l_Cordana);
+                     l_HideForScene(l_Maraad);
+ 
+-                    // So the quest can be re-accepted if abandoned - see
+-                    // playerScript_cost_of_war_abandon above.
+-                    if (g_CostOfWarAbandonPlayerScript)
+-                        g_CostOfWarAbandonPlayerScript->m_KhadgarGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++                    // So all four come back if the quest is abandoned - see
++                    // playerScript_tanaan_hide_restore above.
++                    if (g_TanaanHideRestorePlayerScript)
++                    {
++                        g_TanaanHideRestorePlayerScript->m_KhadgarGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++                        if (l_Thrall)
++                            g_TanaanHideRestorePlayerScript->m_ThrallGuid[p_Player->GetGUID()] = l_Thrall->GetGUID();
++                        if (l_Cordana)
++                            g_TanaanHideRestorePlayerScript->m_CordanaGuid[p_Player->GetGUID()] = l_Cordana->GetGUID();
++                        if (l_Maraad)
++                            g_TanaanHideRestorePlayerScript->m_MaraadGuid[p_Player->GetGUID()] = l_Maraad->GetGUID();
++                    }
+ 
+                     p_Player->PlayerTalkClass->SendCloseGossip();
+                     break;
+@@ -1698,6 +1799,25 @@ class npc_archmage_khadgar : public CreatureScript
+                     p_Player->AddQuest(l_Quest, nullptr);
+             }
+ 
++            // Blaze of Glory is normally only force-added once, from Cost of
++            // War's OnQuestReward - if the player abandoned it since, there
++            // was no path back to it at all. Re-grant it here and re-hide
++            // this same 78559 instance (see the identical block in
++            // OnQuestReward above) so the fix still applies after an
++            // abandon+reaccept cycle.
++            if (p_Player->GetQuestStatus(TanaanQuests::QuestBlazeOfGlory) == QUEST_STATUS_NONE &&
++                p_Player->GetQuestStatus(TanaanQuests::QuestCostOfWar) == QUEST_STATUS_REWARDED)
++            {
++                if (Quest const* l_Quest = sObjectMgr->GetQuestTemplate(TanaanQuests::QuestBlazeOfGlory))
++                    p_Player->AddQuest(l_Quest, p_Creature);
++
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_BlazeOfGloryKhadgarGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++            }
++
+             p_Player->PrepareQuestMenu(p_Creature->GetGUID());
+             p_Player->SEND_GOSSIP_MENU(1, p_Creature->GetGUID());
+ 
+@@ -1770,12 +1890,19 @@ class npc_archmage_khadgar : public CreatureScript
+                                     l_Player->SetPhaseMask(l_RevertPhaseMask, true);
+                                 }
+ 
+-                                // Khadgar, Thrall, Cordana and Maraad all stay
+-                                // hidden for this player permanently - none of
+-                                // them are needed at this spot again, they are
+-                                // turned in/re-encountered at different static
+-                                // locations further along the chain. Only the
+-                                // phase mask restore above is still needed here.
++                                // Khadgar and Cordana stay hidden for this
++                                // player permanently - neither is needed at
++                                // this spot again. Thrall and Maraad are
++                                // different: both are the start AND end NPC
++                                // for "Prepare for Battle" (35005/35019)
++                                // later in this same chain, so they must
++                                // come back once this scene's 32s window
++                                // ends, same as the original design.
++                                if (g_TanaanHideRestorePlayerScript)
++                                {
++                                    playerScript_tanaan_hide_restore::Restore(l_Player, g_TanaanHideRestorePlayerScript->m_ThrallGuid);
++                                    playerScript_tanaan_hide_restore::Restore(l_Player, g_TanaanHideRestorePlayerScript->m_MaraadGuid);
++                                }
+                             }
+                             else
+                                 l_Itr->second -= p_Diff;
+@@ -2033,7 +2160,12 @@ public:
+ 			// Number of enemies
+ 			switch (me->GetEntry())
+ 			{
+-				case TanaanCreatures::NpcBonesaw || TanaanCreatures::NpcHaomi || TanaanCreatures::NpcDarragh || TanaanCreatures::NpcAstrylian || TanaanCreatures::NpcArnold || TanaanCreatures::NpcAgios:
++				case TanaanCreatures::NpcBonesaw:
++				case TanaanCreatures::NpcHaomi:
++				case TanaanCreatures::NpcDarragh:
++				case TanaanCreatures::NpcAstrylian:
++				case TanaanCreatures::NpcArnold:
++				case TanaanCreatures::NpcAgios:
+ 					enemyNumber = 3;
+ 					break;
+ 				case TanaanCreatures::NpcThrend:
+@@ -2579,8 +2711,10 @@ public:
+ 				return;
+ 
+ 			if (l_Player->GetQuestStatus(TanaanQuests::QuestOnslaughtEnd) == QUEST_STATUS_INCOMPLETE && l_Player->GetQuestObjectiveCounter(TanaanQuestObjectives::ObjNorthernSpireDisabled) < 1)
++			{
+ 				me->AI()->Talk(0);
+-			p_Unit->ToPlayer()->SetCastOnTeron(true);
++				l_Player->SetCastOnTeron(true);
++			}
+ 		}
+ 	};
+ 
+@@ -2947,6 +3081,18 @@ class npc_archmage_khadgar_bridge : public CreatureScript
+ 
+                         g_APotentialAllyPlayerScript->m_PlayerSceneInstanceId[p_Player->GetGUID()] = p_Player->PlayStandaloneScene(TanaanSceneObjects::SceneRingOfFire, 16, l_Pos);
+                     }
++
++                    // Hide this same Khadgar (78560) for this player while the
++                    // scene plays - restored on either abandon or reward of
++                    // this quest (see playerScript_tanaan_hide_restore),
++                    // since 78560 is also the starter for Kill Your Hundred,
++                    // the next quest in this chain.
++                    p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                    p_Creature->DestroyForPlayer(p_Player);
++
++                    if (g_TanaanHideRestorePlayerScript)
++                        g_TanaanHideRestorePlayerScript->m_APotentialAllyKhadgarGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++
+                     break;
+                 }
+                 default:
+@@ -3611,6 +3757,17 @@ class npc_tanaan_yrel : public CreatureScript
+                 p_Creature->GetPosition(&l_Pos);
+ 
+                 p_Player->SummonCreature(TanaanCreatures::NpcYrel, l_Pos);
++
++                // The PhaseYrelQuestGiver removal above was already the
++                // intended hide mechanism, but this spawn's static phaseMask
++                // is 65535 (visible in all phases), so removing one bit from
++                // the player never actually hid it. Permanent since the
++                // ender is the summoned 78994, not this static instance.
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_YrelGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
+             }
+ 
+             return false;
+@@ -3647,10 +3804,16 @@ class npc_tanaan_yrel_summon : public CreatureScript
+             bool m_IsSummoned;
+             EventMap m_Events;
+             uint64 m_PlayerGuid;
++            // Set once the escort has reached Maladaar and switched to the
++            // fixed waypoint walk (MovePoint chain in MovementInform) - the
++            // resume-follow check in UpdateAI must stop once this is true,
++            // otherwise it would fight the waypoint movement.
++            bool m_ReachedMaladaar;
+ 
+             void Reset() override
+             {
+                 me->SetFlag(UNIT_FIELD_NPC_FLAGS, UNIT_NPC_FLAG_QUESTGIVER);
++                m_ReachedMaladaar = false;
+             }
+ 
+ 			void IsSummonedBy(Unit* p_Summoner) override
+@@ -3660,6 +3823,15 @@ class npc_tanaan_yrel_summon : public CreatureScript
+ 				me->RemoveFlag(UNIT_FIELD_NPC_FLAGS, UNIT_NPC_FLAG_QUESTGIVER);
+ 				m_PlayerGuid = p_Summoner->GetGUID();
+ 
++				// Yrel is meant to just run alongside the player for the whole
++				// escort - nearby hostile mobs pulling her into combat
++				// interrupted the FOLLOW motion generator and nothing reliably
++				// recovered from that. Immune + passive from the start prevents
++				// her from ever being engaged in the first place.
++				me->SetReactState(REACT_PASSIVE);
++				me->SetFlag(UNIT_FIELD_FLAGS, UNIT_FLAG_IMMUNE_TO_NPC);
++				me->SetFlag(UNIT_FIELD_FLAGS, UNIT_FLAG_IMMUNE_TO_PC);
++
+ 				me->GetMotionMaster()->MoveFollow(p_Summoner, 1.0f, 1.0f);
+ 
+ 				m_Events.ScheduleEvent(eEvents::EventCheckStopFollow, 6000);
+@@ -3724,6 +3896,7 @@ class npc_tanaan_yrel_summon : public CreatureScript
+                                 if (me->HasUnitState(UNIT_STATE_FOLLOW))
+                                     me->ClearUnitState(UNIT_STATE_FOLLOW);
+ 
++                                m_ReachedMaladaar = true;
+                                 m_Events.CancelEvent(eEvents::EventCheckStopFollow);
+                                 m_Events.ScheduleEvent(eEvents::EventContinueRun, 1000);
+                             }
+@@ -3740,6 +3913,22 @@ class npc_tanaan_yrel_summon : public CreatureScript
+                         default:
+                             break;
+                     }
++
++                    // A hostile mob attacking Yrel or the escorted player
++                    // interrupts the FOLLOW motion generator (combat
++                    // movement takes over) and nothing resumed it afterward,
++                    // leaving Yrel stuck wherever the fight ended - same bug
++                    // already fixed for the Cordana/Liadrin escorts. Only
++                    // applies before the waypoint-walk phase starts.
++                    if (!m_ReachedMaladaar && !me->isInCombat() &&
++                        me->GetMotionMaster()->GetCurrentMovementGeneratorType() != FOLLOW_MOTION_TYPE)
++                    {
++                        if (Player* l_Player = me->GetPlayer(*me, m_PlayerGuid))
++                        {
++                            me->GetMotionMaster()->Clear();
++                            me->GetMotionMaster()->MoveFollow(l_Player, 1.0f, 1.0f);
++                        }
++                    }
+                 }
+             }
+         };
+@@ -3856,7 +4045,20 @@ class npc_cordana_felsong_blackrock : public CreatureScript
+         {
+         }
+ 
+-        bool OnQuestAccept(Player* p_Player, Creature* /*p_Creature*/, const Quest* p_Quest) override
++        // Without an explicit OnGossipHello, a ScriptName'd creature in this
++        // core never shows its quest menu at all - the automatic
++        // default-quest-giver fallback only applies to unscripted NPCs.
++        // Static Cordana at Blackrock Quarry (guid 1384388) had a
++        // ScriptName but no gossip handler, so clicking her did nothing.
++        bool OnGossipHello(Player* p_Player, Creature* p_Creature) override
++        {
++            p_Player->PrepareQuestMenu(p_Creature->GetGUID());
++            p_Player->SEND_GOSSIP_MENU(1, p_Creature->GetGUID());
++
++            return true;
++        }
++
++        bool OnQuestAccept(Player* p_Player, Creature* p_Creature, const Quest* p_Quest) override
+         {
+             if (p_Quest->GetQuestId() == TanaanQuests::QuestTheBattleOfTheForge)
+             {
+@@ -3867,8 +4069,29 @@ class npc_cordana_felsong_blackrock : public CreatureScript
+                 }
+ 
+                 p_Player->PlayScene(TanaanSceneObjects::SceneBlackHandReveal, p_Player);
+-                p_Player->SummonCreature(TanaanCreatures::NpcLadyLiadrin, 4609.370f, -2243.42f, 14.849f);
+-                p_Player->SummonCreature(TanaanCreatures::NpcCordanaFelsong, 4613.3f, -2246.3f, 15.19f);
++
++                // Summon at the player's own live position (not a fixed
++                // coordinate) so the escort companion starts right next to
++                // them and immediately follows - a fixed spawn point far
++                // from the player left the static Cordana/Liadrin visible
++                // together with the (distant, not-yet-following) summoned
++                // ones, looking like duplicates.
++                Position l_SummonPos;
++                p_Player->GetPosition(&l_SummonPos);
++                p_Player->SummonCreature(TanaanCreatures::NpcLadyLiadrin, l_SummonPos);
++                p_Player->SummonCreature(TanaanCreatures::NpcCordanaFelsong, l_SummonPos);
++
++                // Hide this static Cordana permanently for this player -
++                // safe since the quest ends at a different NPC (78996).
++                // Restored on abandon - see playerScript_tanaan_hide_restore.
++                if (p_Creature)
++                {
++                    p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                    p_Creature->DestroyForPlayer(p_Player);
++
++                    if (g_TanaanHideRestorePlayerScript)
++                        g_TanaanHideRestorePlayerScript->m_BattleOfTheForgeGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++                }
+             }
+ 
+             return false;
+@@ -5483,6 +5706,100 @@ class spell_tanaan_inferno : public SpellScriptLoader
+         }
+ };
+ 
++/// 78573 - Bled Dry (Horde) quest giver. Starter only (verified via
++/// creature_queststarter/creature_questender - never an ender for any other
++/// quest), turned in at a different NPC (78559), so safe to hide
++/// permanently for this player once accepted.
++class npc_tanaan_bled_dry_horde_giver : public CreatureScript
++{
++    public:
++        npc_tanaan_bled_dry_horde_giver() : CreatureScript("npc_tanaan_bled_dry_horde_giver") { }
++
++        bool OnQuestAccept(Player* p_Player, Creature* p_Creature, Quest const* p_Quest) override
++        {
++            if (p_Quest->GetQuestId() == TanaanQuests::QuestBledDryHorde)
++            {
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_BledDryGiverGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++            }
++
++            return false;
++        }
++};
++
++/// 81762 - Taag, Bled Dry (Ally) quest giver. DB ScriptName was already set
++/// to npc_tanaan_taag but matched no class anywhere in the source tree - the
++/// spawn had no scripted behavior at all. Starter only (verified), turned in
++/// at a different NPC (78559), safe to hide permanently once accepted.
++class npc_tanaan_taag : public CreatureScript
++{
++    public:
++        npc_tanaan_taag() : CreatureScript("npc_tanaan_taag") { }
++
++        bool OnQuestAccept(Player* p_Player, Creature* p_Creature, Quest const* p_Quest) override
++        {
++            if (p_Quest->GetQuestId() == TanaanQuests::QuestBledDryAlly)
++            {
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_BledDryGiverGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++            }
++
++            return false;
++        }
++};
++
++/// 81761 - Ashka, Vengeance for the Fallen (Horde, 35241) quest giver. Starter only
++/// (verified), turned in at a different NPC (78553 Thrall), safe to hide
++/// permanently once accepted.
++class npc_tanaan_ashka : public CreatureScript
++{
++    public:
++        npc_tanaan_ashka() : CreatureScript("npc_tanaan_ashka") { }
++
++        bool OnQuestAccept(Player* p_Player, Creature* p_Creature, Quest const* p_Quest) override
++        {
++            if (p_Quest->GetQuestId() == TanaanQuests::QuestVengeanceForTheFallenHorde)
++            {
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_VengeanceGiverGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++            }
++
++            return false;
++        }
++};
++
++/// 81763 - Rephuura, Vengeance for the Fallen (Alliance, 35242) quest giver. Starter
++/// only (verified), turned in at a different NPC (78554 Vindicator Maraad), safe to hide
++/// permanently once accepted.
++class npc_tanaan_rephuura : public CreatureScript
++{
++    public:
++        npc_tanaan_rephuura() : CreatureScript("npc_tanaan_rephuura") { }
++
++        bool OnQuestAccept(Player* p_Player, Creature* p_Creature, Quest const* p_Quest) override
++        {
++            if (p_Quest->GetQuestId() == TanaanQuests::QuestVengeanceForTheFallenAlly)
++            {
++                p_Creature->AddPlayerInPersonnalInvisibilityList(p_Player->GetGUID());
++                p_Creature->DestroyForPlayer(p_Player);
++
++                if (g_TanaanHideRestorePlayerScript)
++                    g_TanaanHideRestorePlayerScript->m_VengeanceGiverGuid[p_Player->GetGUID()] = p_Creature->GetGUID();
++            }
++
++            return false;
++        }
++};
++
+ #ifndef __clang_analyzer__
+ void AddSC_tanaan_jungle()
+ {
+@@ -5523,6 +5840,10 @@ void AddSC_tanaan_jungle()
+     new npc_black_rock_trigger();
+     new npc_final_tanaan_trigger();
+     new npc_tanaan_khadgar_final();
++    new npc_tanaan_bled_dry_horde_giver();
++    new npc_tanaan_taag();
++    new npc_tanaan_ashka();
++    new npc_tanaan_rephuura();
+     new npc_tanaan_napestone_riverbeast();
+     new npc_tanaan_mandragora();
+     new npc_tanaan_overseer_gotrigg();
+@@ -5531,7 +5852,8 @@ void AddSC_tanaan_jungle()
+ 	new npc_teron_gor_trigger();
+     new gob_static_rune();
+     new go_platform_tanaan();
+-	new go_platform_tanaan_destroyed();
++    // go_platform_tanaan_destroyed registers itself under the same name as go_platform_tanaan
++    // ("go_platform_tanaan"), so ScriptMgr silently drops it; the class is identical and not registered.
+     new go_bleeding_hollow_cage();
+     new go_iron_horde_gibbet();
+     new gob_mark_of_tanaan();
+@@ -5548,7 +5870,7 @@ void AddSC_tanaan_jungle()
+ 	/// Bosses
+ 	//new boss_supreme_lord_kazzak();
+ 
+-    g_CostOfWarAbandonPlayerScript  = new playerScript_cost_of_war_abandon();
++    g_TanaanHideRestorePlayerScript = new playerScript_tanaan_hide_restore();
+     g_BlazeOfGloryPlayerScript      = new playerScript_blaze_of_glory();
+     g_APotentialAllyPlayerScript    = new playerScript_a_potential_ally();
+     g_KillYourHundredPlayerScript   = new playerScript_kill_your_hundred();
+diff --git a/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h b/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h
+index 7cb709b..4d849bd 100644
+--- a/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h
++++ b/src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h
+@@ -38,7 +38,9 @@ namespace TanaanQuests
+         QuestTheBattleOfTheForge             = 34439,
+         QuestTakingATripToTheTopOfTheTank    = 35747,
+         QuestGaNarOfTheFrostwolf             = 34442,
+-        QuestShadowOfTheWorldbreaker         = 34958
++        QuestShadowOfTheWorldbreaker         = 34958,
++        QuestVengeanceForTheFallenHorde      = 35241, ///< Ashka -> Thrall ("the grieving orc")
++        QuestVengeanceForTheFallenAlly       = 35242  ///< Rephuura -> Vindicator Maraad ("the grieving draenei")
+     };
+ }
+ 
+diff --git a/src/server/scripts/EasternKingdoms/blasted_lands.cpp b/src/server/scripts/EasternKingdoms/blasted_lands.cpp
+index c54f78a..dcde05d 100644
+--- a/src/server/scripts/EasternKingdoms/blasted_lands.cpp
++++ b/src/server/scripts/EasternKingdoms/blasted_lands.cpp
+@@ -978,7 +978,8 @@ public:
+ 	{
+ 		p_Player->PrepareQuestMenu(p_Creature->GetGUID());
+ 
+-		if (p_Player->GetQuestStatus(34398) == QUEST_STATUS_INCOMPLETE || p_Player->GetQuestStatus(36881) == QUEST_STATUS_INCOMPLETE)
++		/// 36881 is not a Dark Portal quest in this world DB (the ID holds an unrelated level 58 BWL quest), so only 34398 counts
++		if (p_Player->GetQuestStatus(34398) == QUEST_STATUS_INCOMPLETE)
+ 		{
+ 			p_Player->ADD_GOSSIP_ITEM(GOSSIP_ICON_CHAT, "FOR AZEROTH!", GOSSIP_SENDER_MAIN, eActions::SelectGossip);
+ 		}
+@@ -993,7 +994,7 @@ public:
+ 		{
+ 		case eActions::SelectGossip: // FOR AZEROTH!
+ 		{
+-			if (p_Player->GetQuestStatus(34398) != QUEST_STATUS_REWARDED || p_Player->GetQuestStatus(36881) != QUEST_STATUS_REWARDED)
++			if (p_Player->GetQuestStatus(34398) != QUEST_STATUS_REWARDED)
+ 			{
+ 				p_Player->AddMovieDelayedTeleport(199, 1265, 4066.7370f, -2381.9917f, 94.858f, 2.90f);
+ 				p_Player->SendMovieStart(TanaanMovies::MovieEnterPortal);
+diff --git a/src/server/worldserver/CMakeLists.txt b/src/server/worldserver/CMakeLists.txt
+index 7d32b4f..7a279d1 100644
+--- a/src/server/worldserver/CMakeLists.txt
++++ b/src/server/worldserver/CMakeLists.txt
+@@ -100,6 +100,7 @@ include_directories(
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/CoreAI
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/ScriptedAI
+   ${CMAKE_SOURCE_DIR}/src/server/game/AI/SmartScripts
++  ${CMAKE_SOURCE_DIR}/src/server/game/AiQuestAssistant
+ #ifndef CROSS
+   ${CMAKE_SOURCE_DIR}/src/server/game/AuctionHouse
+   ${CMAKE_SOURCE_DIR}/src/server/game/AuctionHouse/AuctionHouseBot
+diff --git a/src/server/worldserver/Master.cpp b/src/server/worldserver/Master.cpp
+index 439b3b4..fa2e354 100644
+--- a/src/server/worldserver/Master.cpp
++++ b/src/server/worldserver/Master.cpp
+@@ -44,6 +44,8 @@
+ #include "TCSoap.h"
+ #include "Timer.h"
+ #include "Util.h"
++#include "AiQuestAssistantMgr.h"
++#include "AiQuestAssistantRunnable.h"
+ 
+ #include "BigNumber.h"
+ 
+@@ -572,6 +574,18 @@ int Master::Run()
+         soapThread = new ACE_Based::Thread(runnable, "SoapRunnable");
+     }
+ 
++    // Start the AI Quest Assistant worker thread (never runs on the main
++    // world update thread - see docs/AI_QUEST_ASSISTANT_ARCHITECTURE.md).
++    sAiQuestAssistantMgr->LoadConfig();
++    AiQuestAssistantRunnable* aiQuestAssistantRunnable = NULL;
++    ACE_Based::Thread* aiQuestAssistantThread = NULL;
++
++    if (sAiQuestAssistantMgr->IsEnabled())
++    {
++        aiQuestAssistantRunnable = new AiQuestAssistantRunnable();
++        aiQuestAssistantThread = new ACE_Based::Thread(aiQuestAssistantRunnable, "AiQuestAssistantRunnable");
++    }
++
+     ///- Start up freeze catcher thread
+     if (uint32 freezeDelay = sConfigMgr->GetIntDefault("MaxCoreStuckTime", 0))
+     {
+@@ -629,6 +643,13 @@ int Master::Run()
+         delete soapThread;
+     }
+ 
++    if (aiQuestAssistantThread)
++    {
++        aiQuestAssistantThread->wait();
++        aiQuestAssistantThread->destroy();
++        delete aiQuestAssistantThread;
++    }
++
+     // set server offline
+     LoginDatabase.DirectPExecute("UPDATE realmlist SET flag = flag | %u WHERE id = '%d'", REALM_FLAG_OFFLINE, g_RealmID);
+ 
+diff --git a/src/server/worldserver/worldserver.conf.dist b/src/server/worldserver/worldserver.conf.dist
+index 5870d75..560691f 100644
+--- a/src/server/worldserver/worldserver.conf.dist
++++ b/src/server/worldserver/worldserver.conf.dist
+@@ -3334,3 +3334,92 @@ PTR.TestMode.Enable          = 0
+ PTR.TestMode.BoostExisting   = 0
+ PTR.WelcomeEvent.Enable      = 0
+ ###################################################################################################
++
++###################################################################################################
++# AI QUEST ASSISTANT
++# See docs/AI_QUEST_ASSISTANT_CONFIGURATION.md for full details.
++#
++#    AIQuestAssistant.Enabled
++#        Description: Master switch for the AI-backed features (Analyze Quest,
++#                      Generate Quest Fix). When disabled, the "AI Quest
++#                      Assistant" NPC still works for its deterministic,
++#                      non-AI options (Test Quest, Find Quest Problems,
++#                      Analyze NPC/GameObject, Find Missing Records, Review
++#                      Proposed SQL Changes, View Previous Test Results).
++#        Default:     0 - Disabled
++#
++#    AIQuestAssistant.ApiKey
++#        Description: Your Anthropic API key. Required if Enabled = 1.
++#                      NEVER commit a real key here - keep this file out of
++#                      version control once a real key is set, or use a
++#                      deployment-specific config override.
++#        Default:     "" (empty)
++#
++#    AIQuestAssistant.Model
++#        Description: Anthropic model id to use for analysis/fix-generation.
++#        Default:     "claude-sonnet-5"
++#
++#    AIQuestAssistant.MaxTokens
++#        Description: max_tokens sent with every request to the AI provider.
++#        Default:     1024
++#
++#    AIQuestAssistant.TimeoutSeconds
++#        Description: Per-request network timeout (seconds) for the AI Quest
++#                      Assistant's own worker thread - never blocks the main
++#                      world thread regardless of this value.
++#        Default:     20
++#
++#    AIQuestAssistant.MaxRetries
++#        Description: Additional attempts after a failed/5xx AI provider
++#                      request, before giving up and reporting an error.
++#        Default:     1
++#
++#    AIQuestAssistant.MaxToolIterations
++#        Description: Hard cap on AI <-> tool round-trips per request, so a
++#                      misbehaving analysis cannot loop indefinitely.
++#        Default:     6
++#
++#    AIQuestAssistant.MinSecurityLevelUse
++#        Description: Minimum AccountTypes security level required to use the
++#                      AI Quest Assistant NPC at all (0=Player, 1=Moderator,
++#                      2=GameMaster, 3=Confirmed GM, 4=Realm Leader, 5=GM
++#                      Leader, 6=Administrator - see src/server/shared/Common.h).
++#        Default:     2 (SEC_GAMEMASTER)
++#
++#    AIQuestAssistant.MinSecurityLevelApply
++#        Description: Minimum security level required to approve/apply a
++#                      pending proposed database change. Should be >= MinSecurityLevelUse.
++#        Default:     6 (SEC_ADMINISTRATOR)
++#
++#    AIQuestAssistant.RateLimitSeconds
++#        Description: Minimum delay between two AI-backed requests from the
++#                      same account.
++#        Default:     30
++#
++#    AIQuestAssistant.MaxQueueDepth
++#        Description: Maximum number of AI-backed requests allowed to be
++#                      waiting at once (across all players) before new ones
++#                      are rejected with a "busy" message.
++#        Default:     20
++#
++#    AIQuestAssistant.WorkspaceId
++#        Description: Required only if your Anthropic API key is not scoped
++#                      to a single workspace - the API will reject requests
++#                      with invalid_request_error until this is set to the
++#                      workspace ID from the Anthropic Console. Leave empty
++#                      if your key is already workspace-scoped (most keys).
++#        Default:     "" (empty - header omitted)
++
++AIQuestAssistant.Enabled               = 0
++AIQuestAssistant.ApiKey                = ""
++AIQuestAssistant.WorkspaceId           = ""
++AIQuestAssistant.Model                 = "claude-sonnet-5"
++AIQuestAssistant.MaxTokens             = 1024
++AIQuestAssistant.TimeoutSeconds        = 20
++AIQuestAssistant.MaxRetries            = 1
++AIQuestAssistant.MaxToolIterations     = 6
++AIQuestAssistant.MinSecurityLevelUse   = 2
++AIQuestAssistant.MinSecurityLevelApply = 6
++AIQuestAssistant.RateLimitSeconds      = 30
++AIQuestAssistant.MaxQueueDepth         = 20
++###################################################################################################

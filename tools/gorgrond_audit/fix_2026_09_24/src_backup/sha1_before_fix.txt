@@ -1,0 +1,3 @@
+dcc95c1fa1ba4adf169b5a202d9331a927f74dbc *src/server/game/Handlers/MiscHandler.cpp
+c4a0bbd2e7b03b86ca468e686a354bdb7cb81387 *src/server/scripts/Draenor/gorgrond.cpp
+b8be2b29159d4b52a1dc263efb709f9858da821b *src/server/scripts/Draenor/gorgrond.cpp

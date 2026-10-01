@@ -1,0 +1,4 @@
+25615f7ff5611b67dc8ed37aee09dab78522f4d0 *src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.cpp
+807c52309c7f3508408288bdbb001b315cf77b2c *src/server/scripts/Draenor/TanaanIntro/tanaan_jungle.h
+66759d2eb75ff5eac21c9278b9d836fbec3f13fe *src/server/scripts/EasternKingdoms/blasted_lands.cpp
+7e7b113765b581df69720ebd73c0e6d912b28157 *src/server/game/Entities/Player/Player.cpp

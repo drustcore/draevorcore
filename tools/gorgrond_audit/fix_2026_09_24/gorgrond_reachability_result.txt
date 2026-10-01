@@ -1,0 +1,99 @@
+PRE-FIX (backup values): 367 quests, offerable 139, turn-in possible 176, both 125
+LIVE (after fix): 367 quests, offerable 150, turn-in possible 201, both 145
+
+Changed by the fix:
+  33694 Reagents from Rakthoth                   offerable False -> True, turn-in True -> True
+  34697 A Rediscovered Legend                    offerable False -> True, turn-in True -> True
+  35040 Heart of the Fen                         offerable True -> True, turn-in False -> True
+  35055 Lost Mole Machines                       offerable False -> True, turn-in False -> True
+  35063 We Need An Outpost                       offerable False -> True, turn-in False -> True
+  35152 The Sparring Arena                       offerable True -> True, turn-in False -> True
+  35208 Dark Iron Down                           offerable False -> True, turn-in True -> True
+  35212 Deeproot                                 offerable False -> True, turn-in False -> True
+  35213 The Razorbloom                           offerable False -> True, turn-in False -> True
+  35215 The Voice of Iyu                         offerable True -> True, turn-in False -> True
+  35216 Super Seeds                              offerable True -> True, turn-in False -> True
+  35225 A Heavy Helping Hand                     offerable False -> True, turn-in True -> True
+  35557 The Secrets of Gorgrond                  offerable False -> True, turn-in True -> True
+  35650 Chapter III: Ritual of the Charred       offerable True -> True, turn-in False -> True
+  35651 Chapter II: The Harvest                  offerable True -> True, turn-in False -> True
+  35652 Growing Wood                             offerable True -> True, turn-in False -> True
+  35654 Chapter I: Plant Food                    offerable True -> True, turn-in False -> True
+  35667 Skulltakers in Crimson Fen               offerable False -> True, turn-in True -> True
+  35948 Proof of Strength: Goren Tooth           offerable False -> False, turn-in False -> True
+  36076 Proof of Strength: Ogron Horn            offerable False -> False, turn-in False -> True
+  36080 Proof of Strength: Gronnling Scale       offerable False -> False, turn-in False -> True
+  36083 Proof of Strength: Gronn Eye             offerable False -> False, turn-in False -> True
+  36086 Proof of Strength: Botani Bloom          offerable False -> False, turn-in False -> True
+  36091 Proof of Strength: Orc Thorn             offerable False -> False, turn-in False -> True
+  36094 Proof of Strength: Ancient Branch        offerable False -> False, turn-in False -> True
+  36097 Proof of Strength: Ravager Claw          offerable False -> False, turn-in False -> True
+  36101 Proof of Strength: Wasp Stinger          offerable False -> False, turn-in False -> True
+  36104 Proof of Strength: Basilisk Scale        offerable False -> False, turn-in False -> True
+  36106 Proof of Strength: Elemental Crystal     offerable False -> False, turn-in False -> True
+  36108 Trophy Hunter of Gorgrond                offerable False -> True, turn-in False -> True
+  36595 He Drew Aggro...culture                  offerable True -> True, turn-in False -> True
+
+Not offered or not ended by a visible NPC/GO after the fix, by reason:
+  [4] NO ENDER
+      33660 The Sacking of the Saberon
+      33685 Ambassador to the Ancient
+      35247 Zero Xuks Given
+      36482 A Green Ogron?
+  [9] NO START
+      33534 Find D'kaan
+      33592 Beastly Beastmaster
+      33695 Taking the Death Bloom
+      33766 The Thing in the Cave
+      33767 The Thing in the Cave
+      34008 We Are Leaving!
+      35431 The Best Poison
+      36508 Is This One of Yours?
+      36572 Tangleheart Return
+  [14] NO START; NO ENDER
+      33557 Muddy Waters
+      33663 Shredder vs. Saberon
+      33693 Tracking Quest: First Time at Capping Operation
+      33705 Sacking the Saberon Stronghold
+      33713 TASK: Kill Ogre Slavers
+      33753 Y'kish the Wingless
+      34006 Build Us A Backdoor
+      34150 [Deprecated] Treasure: Gorgrond Treasure
+      34175 [Deprecate] Treasure: Gorgrond Treasure 09
+      34178 [Deprecate]Treasure: Gorgrond Treasure 08
+      34180 [Deprecated] Treasure: Gorgrond Treasure 02
+      34212 Treasure: Gorgrond Treasure
+      34413 Lumberstruck
+      35487 We Burn the Dead
+  [4] NO START; no ender needed (auto-complete)
+      33746 [DEPRECATED]Y'kish Joins the Party
+      36832 Get the Xuk Outta Here!
+      36833 May I Be of Service?
+      37941 Treasure Contract: The Infected Orc
+  [1] start via item; NO ENDER
+      33516 Un-Safety First
+  [1] end: quest ID in scripts only
+      33689 Plant Pruning
+  [128] hidden (auto-rewarded tracking flag)
+  [1] start via chain
+  [3] start via chain; no ender needed (auto-complete)
+  [40] start via item
+  [2] start via spell
+  [3] start: quest ID in scripts only
+      33709 Let's Go!
+      35036 Is This One of Yours?
+      36497 The Lumber Mill
+  [11] start: quest ID in scripts only; end: quest ID in scripts only
+      33661 Steamscar "Reagents"
+      33844 The Pale Hunter
+      34004 Hansel, Report
+      36913 Besting a Boar
+      36944 Besting a Boar
+      36973 Talbuk Training: Riplash
+      36985 Clefthoof Training: Riplash
+      36995 Boar Training: Riplash
+      37032 Boar Training: Riplash
+      37050 Clefthoof Training: Riplash
+      37095 Talbuk Training: Riplash
+  [1] start: quest ID in scripts only; no ender needed (auto-complete)
+      36344 Feeding An Army

@@ -1,0 +1,31 @@
+[PASS] GR1   6 quest-giver spawns inherit the template npcflag (0)
+[PASS] GR1   their templates have UNIT_NPC_FLAG_QUESTGIVER
+[PASS] GR2   Glirin 85130 spawned once (guid 610112861, map 1116, phase 1)
+[PASS] GR2   35650/35651/35652/35654 reachable (starter, ender, credit)
+[PASS] GR3   Tunneling 81493/81607/81608 are vehicles known to Vehicle.dbc, SmartAI
+[PASS] GR3   12 SmartAI rows + 7 action-list rows, no unsupported action 207
+[PASS] GR3   credits 81646/81647/81648 given to the rider (action 33, target 23)
+[PASS] GR3   19 waypoints; every WAYPOINT_ENDED point exists
+[PASS] GR3   first tunnel 231880 cast by the player (go_gorgrond_goren_tunnel)
+[PASS] GR3   35041 / 36209 tunnel objectives now have a credit source
+[PASS] GR4   Drafting Table 81119: gossip menu 100005, spawn npcflag GOSSIP without spellclick
+[PASS] GR4   menu 100005 still has its two options (npc_option_npcflag 1)
+[PASS] GR4   MiscHandler: 81119 -> quest 35063 / credit 81119; Durotan 74594 -> 35151 kept
+[PASS] GR4   35063 reachable (starter, ender, credit)
+[PASS] GR5   no inert phase_definitions left in 6721
+[PASS] GR5   the 3 real 6721 definitions (36, 37, 57) kept
+[PASS] GR6   82476 ends 35647, 85431 ends 36441
+[PASS] GR7   Horde 35557 offered by Command Boards 232416/233291/237022 (spawned on 1152/1153/1330)
+[PASS] GR8   Birchus 82302: SmartAI, on accepting 33706 / 36443 says ritual line 3 and gives credit 82384
+[PASS] GR8   33706 / 36443 reachable (starter, ender, credit)
+[PASS] GR9   Champion's Honor: 164012 + 10 summon spells keep their script names, all 5 C++ scripts exist and are registered
+[PASS] GR9   all 10 Arena Champions use npc_outpost_champions_honor_helper
+[PASS] GR9   boulders 232258/236256/236717 and Beatface 82296/86303 have the new scripts
+[PASS] GR9   Large Boulder spawned within 20 yd of the 36438 quest POI
+[PASS] GR9   Beatface vs. Boulder givers 85432 (36438) / 85089 (33662) + Champion's Honor condition + Beatface line
+[PASS] GR9   36438 reachable (starter, ender, credit)
+[PASS] kept  Horde 35151 reachable (Durotan path unchanged)
+[PASS] kept  36368 Lost Lumberjack still Alliance-only (2026_09_13_74, deliberate)
+[PASS] kept  35050 Rescue Rangari objectives stay type 3 (script credits NPC_INTERACT)
+
+29/29 pass

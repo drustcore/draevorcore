@@ -1,0 +1,495 @@
+{
+  "meta": {
+    "generated_at": "2026-09-23T20:37:53.308310+00:00",
+    "db_host": "127.0.0.1",
+    "db_port": "3307",
+    "db_database": "draenorcore_world",
+    "query_count": 280,
+    "quest_count": 30,
+    "creature_count": 66,
+    "gameobject_count": 14,
+    "phase_bit_count": 38,
+    "finding_count": 37
+  },
+  "findings": [
+    {
+      "category": "quest_objectives",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "quest",
+      "subject_id": "34420",
+      "faction": "both",
+      "title": "QuestCostOfWar (quest 34420, 'The Cost of War') has no quest_template_objective rows",
+      "evidence": "A quest with zero objective rows may be intentional (e.g. a pure reward/flag quest granted and immediately turned in by code, as seen for QuestOnslaughtEnd at tanaan_jungle.cpp ~line 1427-1434) - flagged as likely rather than verified since this was not cross-checked per-quest against its grant path.",
+      "source_refs": [
+        "quest_template_objective"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34421",
+      "faction": "horde",
+      "title": "QuestBledDryHorde (quest 34421, 'Bled Dry') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34421)",
+        "tanaan_jungle.h:QuestBledDryHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34427",
+      "faction": "horde",
+      "title": "QuestAPotentialAllyHorde (quest 34427, 'A Potential Ally') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34427)",
+        "tanaan_jungle.h:QuestAPotentialAllyHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34431",
+      "faction": "alliance",
+      "title": "QuestMastersOfShadowAlly (quest 34431, 'Masters of Shadow') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34431)",
+        "tanaan_jungle.h:QuestMastersOfShadowAlly"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34436",
+      "faction": "alliance",
+      "title": "QuestKeliDanTheBreakerAlly (quest 34436, 'Keli'dan the Breaker') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34436)",
+        "tanaan_jungle.h:QuestKeliDanTheBreakerAlly"
+      ]
+    },
+    {
+      "category": "quest_objectives",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "quest",
+      "subject_id": "34442",
+      "faction": "both",
+      "title": "QuestGaNarOfTheFrostwolf (quest 34442, 'Ga'nar of the Frostwolf') has no quest_template_objective rows",
+      "evidence": "A quest with zero objective rows may be intentional (e.g. a pure reward/flag quest granted and immediately turned in by code, as seen for QuestOnslaughtEnd at tanaan_jungle.cpp ~line 1427-1434) - flagged as likely rather than verified since this was not cross-checked per-quest against its grant path.",
+      "source_refs": [
+        "quest_template_objective"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34446",
+      "faction": "horde",
+      "title": "QuestTheHomeStretchHorde (quest 34446, 'The Home Stretch') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34446)",
+        "tanaan_jungle.h:QuestTheHomeStretchHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34478",
+      "faction": "alliance",
+      "title": "QuestAPotentialAlly (quest 34478, 'A Potential Ally') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34478)",
+        "tanaan_jungle.h:QuestAPotentialAlly"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34737",
+      "faction": "horde",
+      "title": "QuestMastersOfShadowHorde (quest 34737, 'Masters of Shadow') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34737)",
+        "tanaan_jungle.h:QuestMastersOfShadowHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34740",
+      "faction": "horde",
+      "title": "QuestYrelHorde (quest 34740, 'Yrel') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34740)",
+        "tanaan_jungle.h:QuestYrelHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "34741",
+      "faction": "horde",
+      "title": "QuestKeliDanTheBreakerHorde (quest 34741, 'Keli'dan the Breaker') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=34741)",
+        "tanaan_jungle.h:QuestKeliDanTheBreakerHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "35240",
+      "faction": "alliance",
+      "title": "QuestBledDryAlly (quest 35240, 'Bled Dry') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=35240)",
+        "tanaan_jungle.h:QuestBledDryAlly"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "35241",
+      "faction": "horde",
+      "title": "QuestVengeanceForTheFallenHorde (quest 35241, 'Vengeance for the Fallen') is named as horde-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=35241)",
+        "tanaan_jungle.h:QuestVengeanceForTheFallenHorde"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "35242",
+      "faction": "alliance",
+      "title": "QuestVengeanceForTheFallenAlly (quest 35242, 'Vengeance for the Fallen') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=35242)",
+        "tanaan_jungle.h:QuestVengeanceForTheFallenAlly"
+      ]
+    },
+    {
+      "category": "quest_faction_requirement",
+      "severity": "UNRESOLVED",
+      "subject_type": "quest",
+      "subject_id": "35884",
+      "faction": "alliance",
+      "title": "QuestTheHomeStretchAlly (quest 35884, 'The Home Stretch') is named as alliance-only but quest_template.RequiredTeam = -1 (no restriction)",
+      "evidence": "This does not by itself mean the quest is reachable by the wrong faction - availability may instead be correctly enforced by phase-gating the NPC that offers it (verified elsewhere in this fork to gate interaction, see docs/TANAAN_ISOLATION_RESEARCH.md section 2), or by a code-side GetTeamId() check before an AddQuest() call. Distinguishing those requires tracing this specific quest's grant path in tanaan_jungle.cpp, which this automated pass does not do per-quest - flagged for manual review, not asserted as broken.",
+      "source_refs": [
+        "quest_template.RequiredTeam (Id=35884)",
+        "tanaan_jungle.h:QuestTheHomeStretchAlly"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "42874",
+      "faction": "n/a",
+      "title": "NpcFelguard (entry 42874) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "78883",
+      "faction": "n/a",
+      "title": "NpcIronGrunt (entry 78883) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "80244",
+      "faction": "n/a",
+      "title": "NpcArchmageKhadgarSum (entry 80244) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "81711",
+      "faction": "n/a",
+      "title": "NpcShadowRitualist (entry 81711) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "86690",
+      "faction": "n/a",
+      "title": "NpcCannonTurret (entry 86690) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "86691",
+      "faction": "n/a",
+      "title": "NpcGunTurret (entry 86691) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "300005",
+      "faction": "n/a",
+      "title": "NpcBlackRockTrigger (entry 300005) has no creature rows and is never passed to SummonCreature() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in creature, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "creature",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_exists",
+      "severity": "VERIFIED_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "785560",
+      "faction": "n/a",
+      "title": "NpcAriokVanguard (entry 785560) has no creature_template row",
+      "evidence": "creature_template lookup returned 0 rows for this entry, but it is referenced in tanaan_jungle.h.",
+      "source_refs": [
+        "tanaan_jungle.h:NpcAriokVanguard=785560",
+        "creature_template"
+      ]
+    },
+    {
+      "category": "creature_exists",
+      "severity": "VERIFIED_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "827810",
+      "faction": "n/a",
+      "title": "NpcHaomi (entry 827810) has no creature_template row",
+      "evidence": "creature_template lookup returned 0 rows for this entry, but it is referenced in tanaan_jungle.h.",
+      "source_refs": [
+        "tanaan_jungle.h:NpcHaomi=827810",
+        "creature_template"
+      ]
+    },
+    {
+      "category": "gameobject_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "gameobject",
+      "subject_id": "236691",
+      "faction": "n/a",
+      "title": "GobSouthSpire (entry 236691) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in gameobject, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "gameobject",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "gameobject_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "gameobject",
+      "subject_id": "236692",
+      "faction": "n/a",
+      "title": "GobCenterSpire (entry 236692) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in gameobject, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "gameobject",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "gameobject_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "gameobject",
+      "subject_id": "500003",
+      "faction": "n/a",
+      "title": "GobRingOfFire (entry 500003) has no gameobject rows and is never passed to SummonGameObject() in tanaan_jungle.cpp",
+      "evidence": "No static spawn found in gameobject, and this entry does not appear as a Summon...() argument anywhere in tanaan_jungle.cpp either - a designed content entity that can never actually appear in the world would look exactly like this. Could also be summoned from a different file (Custom scripts, SmartAI) not scanned by this tool - likely, not verified.",
+      "source_refs": [
+        "gameobject",
+        "tanaan_jungle.cpp (Summon* scan)"
+      ]
+    },
+    {
+      "category": "creature_duplicate_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "81990",
+      "faction": "n/a",
+      "title": "entry 81990 on map 1265: 8 spawn rows (guids 1384954, 1455698, 10123211, 10123381, 10123551, 10123721, 10123891, 10124061) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+      "evidence": "8 creature rows for entry 81990 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (1384954) and removes the rest (1455698, 10123211, 10123381, 10123551, 10123721, 10123891, 10124061).",
+      "source_refs": [
+        "creature.guid=1384954",
+        "creature.guid=1455698",
+        "creature.guid=10123211",
+        "creature.guid=10123381",
+        "creature.guid=10123551",
+        "creature.guid=10123721",
+        "creature.guid=10123891",
+        "creature.guid=10124061"
+      ]
+    },
+    {
+      "category": "creature_duplicate_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "81999",
+      "faction": "n/a",
+      "title": "entry 81999 on map 1265: 2 spawn rows (guids 1383671, 1385452) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+      "evidence": "2 creature rows for entry 81999 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (1383671) and removes the rest (1385452).",
+      "source_refs": [
+        "creature.guid=1383671",
+        "creature.guid=1385452"
+      ]
+    },
+    {
+      "category": "creature_duplicate_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "82057",
+      "faction": "n/a",
+      "title": "entry 82057 on map 1265: 2 spawn rows (guids 610112004, 610112006) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+      "evidence": "2 creature rows for entry 82057 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (610112004) and removes the rest (610112006).",
+      "source_refs": [
+        "creature.guid=610112004",
+        "creature.guid=610112006"
+      ]
+    },
+    {
+      "category": "creature_duplicate_spawn",
+      "severity": "LIKELY_DEFECT",
+      "subject_type": "creature",
+      "subject_id": "82057",
+      "faction": "n/a",
+      "title": "entry 82057 on map 1265: 2 spawn rows (guids 610111997, 610112001) within 1.0 units of each other (max spread 0.00) - likely duplicate spawns",
+      "evidence": "2 creature rows for entry 82057 on map 1265 are mutually within 1.0 units - the same class of issue as the Cost of War Khadgar/Thrall/Cordana/Maraad duplication already fixed in this repo's commit history. Likely rather than verified: closely-clustered spawns of the same entry can be intentional (e.g. a tight formation), so this needs a human to confirm before any row is removed. If confirmed, the proposed fix keeps the lowest guid (610111997) and removes the rest (610112001).",
+      "source_refs": [
+        "creature.guid=610111997",
+        "creature.guid=610112001"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x4",
+      "faction": "n/a",
+      "title": "Phase bit 0x4 is shared by: PhaseChoGall, PhaseCaveLastRock",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseChoGall, PhaseCaveLastRock = 0x4)"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x8",
+      "faction": "n/a",
+      "title": "Phase bit 0x8 is shared by: PhaseTeronGor, PhaseFinalePhase",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseTeronGor, PhaseFinalePhase = 0x8)"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x80",
+      "faction": "n/a",
+      "title": "Phase bit 0x80 is shared by: PhaseEasternCageAlly, PhaseQuestGiversAlly",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseEasternCageAlly, PhaseQuestGiversAlly = 0x80)"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x200",
+      "faction": "n/a",
+      "title": "Phase bit 0x200 is shared by: PhaseEasternCageHorde, PhaseQuestGiversHorde",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseEasternCageHorde, PhaseQuestGiversHorde = 0x200)"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x200000",
+      "faction": "n/a",
+      "title": "Phase bit 0x200000 is shared by: PhaseRocks, PhaseCaveGroup",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseRocks, PhaseCaveGroup = 0x200000)"
+      ]
+    },
+    {
+      "category": "phase_bit_overlap",
+      "severity": "NO_ISSUE_FOUND",
+      "subject_type": "phase_bit",
+      "subject_id": "0x2000000",
+      "faction": "n/a",
+      "title": "Phase bit 0x2000000 is shared by: PhaseGroupPool, PhasePoolMobs",
+      "evidence": "This reuse is explicitly documented with an 'Also PhaseX' comment in tanaan_jungle.h - two names for the same bit, intentional aliasing.",
+      "source_refs": [
+        "tanaan_jungle.h (PhaseGroupPool, PhasePoolMobs = 0x2000000)"
+      ]
+    }
+  ]
+}

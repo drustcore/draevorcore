@@ -1,0 +1,164 @@
+ 33075 A Hero's Welcome             obj273306 idx0 NPC        80663 x1    Kill Credit: Garrison    -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273307 idx1 NPC        80664 x1    Kill Credit: Valley      -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273308 idx2 NPC        80665 x1    Kill Credit: Shadowmoon  -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273309 idx3 NPC        80666 x1    Kill Credit: Yrel 1      -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273310 idx4 NPC        80667 x1    Kill Credit: Yrel 2      -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273311 idx5 NPC        80668 x1    Kill Credit: Yrel 3      -> OK: SmartAI ['0:80568', '0:75005']; C++ literal
+ 33075 A Hero's Welcome             obj273312 idx6 NPC        80669 x1    Kill Credit: Embaari     -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273313 idx7 NPC        80670 x1    Kill Credit: Sister      -> OK: SmartAI ['0:80568', '0:75005']
+ 33075 A Hero's Welcome             obj273318 idx8 NPC        80718 x1    Kill Credit: Quest       -> OK: SmartAI ['0:80568']; C++ literal
+ 33344 Armed and Dangerous          obj271265 idx3 NPC        76238 x10   Frostwolf Slave          -> OK: kill 7 spawn(s); KillCredit of ['76547']; SmartAI ['0:76547', '0:76238']
+ 33408 Great Balls of Fire!         obj271232 idx0 TALKTO     73994 x1    Ligra the Unyielding     -> OK: gossip on 1 spawn(s)
+ 33408 Great Balls of Fire!         obj271233 idx1 NPC        74285 x1    Bladespire Barricade     -> OK: spell 151148
+ 33410 The Butcher of Bladespire    obj271226 idx0 NPC        74254 x1    Dorogg the Ruthless      -> OK: kill 1 spawn(s)
+ 33526 These Colors Don't Run       obj271484 idx0 NPC        75098 x8    Frostwolf Banner Credit  -> OK: spell 151088; spell 152318
+ 33527 Last Steps                   obj271482 idx0 NPC        75101 x1    Chain Bunny              -> NO CREDIT SOURCE FOUND
+ 33527 Last Steps                   obj271483 idx1 NPC        75757 x1    Gorr'thog Kill Credit    -> NO CREDIT SOURCE FOUND
+ 33546 Deeds Left Undone            obj271638 idx0 NPC        75167 x1    Gol'kosh the Axe         -> OK: kill 1 spawn(s); SmartAI ['0:75167']
+ 33546 Deeds Left Undone            obj271513 idx1 ITEM      107361 x5                             -> (not judged)
+ 33622 To the Slaughter             obj271640 idx0 NPC        73469 x10   Bladespire Brute         -> OK: kill 20 spawn(s); KillCredit of ['72752', '72833', '73490', '73555']
+ 33657 Moving In                    obj271686 idx0 NPC        75560 x1    Frost Wolf Howler        -> OK: kill 1 spawn(s)
+ 33784 Gormaul Tower                obj271975 idx0 TALKTO     76240 x1    Durotan                  -> OK: gossip on 1 spawn(s)
+ 33784 Gormaul Tower                obj271976 idx1 NPC        78969 x1    Kill Credit: Gormaul Tow -> OK: SmartAI ['0:770190', '0:231001']
+ 33784 Gormaul Tower                obj272791 idx2 NPC        78970 x1    Kill Credit: Gormaul Tow -> OK: SmartAI ['0:770190']
+ 33784 Gormaul Tower                obj272792 idx3 NPC        76208 x1    Razortusk the Untamed    -> OK: spell 156014
+ 33784 Gormaul Tower                obj273120 idx4 NPC        35755 x1    Tharkul Ironskull        -> OK: SmartAI ['0:708600']
+ 33815 A Song of Frost and Fire     obj272643 idx0 NPC        78272 x1    Durotan                  -> OK: kill 3 spawn(s); SmartAI ['0:76411']
+ 33816 Honor Has Its Rewards        obj272094 idx1 NPC        76411 x1    Farseer Drek'Thar        -> OK: kill 4 spawn(s); spell 154253 via ['smart 1:230544']; spell 155347 via ['smart 1:230544']; C++ literal
+ 34192 Things Are Not Goren Our Way obj274197 idx0 NPC        81396 x1    Stonetooth               -> OK: C++ literal
+ 34192 Things Are Not Goren Our Way obj275437 idx1 NPC        83628 x8    Lunarfall Goren          -> OK: KillCredit of ['83629']; C++ literal
+ 34193 Clearing the Garden          obj273705 idx0 NPC        81967 x8    Frostwall Nibbler        -> OK: C++ literal
+ 34364 For the Horde!               obj272600 idx0 NPC        84768 x1    "For the Horde!" Quest K -> OK: SmartAI ['0:77280']; spell 169422; C++ literal
+ 34375 Back to Work                 obj272601 idx0 GO        230527 x6    Tree Marking             -> OK: GO type 10 20 spawn(s)
+ 34376 Ore Not to Be                obj272602 idx0 NPC        78303 x1    Munch                    -> NO CREDIT SOURCE FOUND
+ 34377 The Portal Home              obj272603 idx0 TALKTO     78288 x1    Archmage Khadgar         -> OK: gossip on 3 spawn(s)
+ 34378 Establish Your Garrison      obj272928 idx0 GO        233664 x1    Master Surveyor          -> OK: GO type 22 1 spawn(s); script go_frostridge_master_surveyor; C++ literal
+ 34379 Den of Wolves                obj272610 idx2 NPC        78320 x1    Frostwolf Rylak          -> OK: SmartAI ['0:78320']; spell 158062 via ['spellclick 78320']
+ 34380 Rally the Frostwolves        obj272793 idx0 NPC        78971 x1    Draka                    -> OK: SmartAI ['0:78971']
+ 34402 Of Wolves and Warriors       obj272647 idx1 NPC        78407 x1    Frost Wolf Howler        -> OK: SmartAI ['0:77017']; spell 158228
+ 34461 Build Your Barracks          obj272934 idx0 CRITERIA   36167 x1                             -> (not judged)
+ 34461 Build Your Barracks          obj273110 idx1 NPC        78466 x1    Gazlowe                  -> OK: kill 4 spawn(s); spell 160775; spell 161400; spell 161401; spell 161402; spell 161403; spell 161404; spell 161405; spell 161407; spell 161408; spell 166700; C++ literal
+ 34461 Build Your Barracks          obj273111 idx2 CRITERIA   35753 x1                             -> (not judged)
+ 34461 Build Your Barracks          obj275371 idx3 CRITERIA   39015 x1                             -> (not judged)
+ 34461 Build Your Barracks          obj275372 idx4 CRITERIA   39012 x1                             -> (not judged)
+ 34462 Winds of Change              obj273251 idx0 TALKTO     80577 x1    Olin Umberhide           -> OK: gossip on 1 spawn(s)
+ 34582 Finding a Foothold           obj272948 idx0 NPC        79697 x1    Kill Credit Bunny        -> OK: SmartAI ['9:7920600']; C++ literal
+ 34583 For the Alliance!            obj272853 idx0 NPC        84778 x1    "For the Alliance!" Ques -> OK: spell 169455
+ 34583 For the Alliance!            obj273766 idx1 NPC        79433 x1    Kill Credit Bunny        -> OK: SmartAI ['9:7947000']; spell 165289; spell 178588; C++ literal
+ 34584 Looking for Lumber           obj272854 idx0 GO        230335 x8    Tree Marking             -> OK: GO type 10 17 spawn(s); C++ literal
+ 34585 Quakefist                    obj272855 idx0 NPC        81360 x1    Quakefist                -> OK: kill 1 spawn(s)
+ 34586 Establish Your Garrison      obj272856 idx0 NPC        79757 x1    Kill Credit Bunny        -> OK: SmartAI ['1:233664', '0:233664']; spell 161033; C++ literal
+ 34587 Build Your Barracks          obj272622 idx0 CRITERIA   39422 x1                             -> (not judged)
+ 34587 Build Your Barracks          obj272623 idx1 CRITERIA   36163 x1                             -> (not judged)
+ 34587 Build Your Barracks          obj272624 idx2 CRITERIA   36175 x1                             -> (not judged)
+ 34587 Build Your Barracks          obj272625 idx3 CRITERIA   36173 x1                             -> (not judged)
+ 34592 A Gronnling Problem          obj272861 idx0 NPC        79529 x8    Frostfire Gronnling      -> OK: kill 47 spawn(s); KillCredit of ['79529', '80419', '84091']
+ 34616 Ravenous Ravens              obj273588 idx0 NPC        82037 x6    Lunarfall Raven          -> OK: kill 60 spawn(s); KillCredit of ['79285']
+ 34646 Qiana Moonshadow             obj273553 idx0 TALKTO     79446 x1    Qiana Moonshadow         -> OK: gossip on 1 spawn(s); C++ literal (script spawn/credit?)
+ 34692 Delegating on Draenor        obj273554 idx0 CRITERIA   36180 x1                             -> (not judged)
+ 34765 The Den of Skog              obj273016 idx0 NPC        79903 x1    Skog                     -> OK: kill 2 spawn(s)
+ 34775 Mission Probable             obj273035 idx0 CRITERIA   35706 x1                             -> (not judged)
+ 34822 What We Need                 obj273077 idx0 ITEM      111907 x10                            -> (not judged)
+ 34824 What We Got                  obj275373 idx0 NPC        86775 x1    Senior Peon II           -> OK: kill 1 spawn(s); spell 173673 via ['smart 0:86775']; C++ literal
+ 34824 What We Got                  obj273085 idx1 NPC        80225 x1    Skaggit                  -> OK: kill 2 spawn(s); C++ literal
+ 34824 What We Got                  obj273086 idx2 CRITERIA   41325 x1                             -> (not judged)
+ 34844 We Require More Resources    obj273093 idx0 OBTAIN_CURRENCY     824 x50                            -> (not judged)
+ 34846 Fish Fight                   obj273095 idx0 NPC        79898 x1    Mokugg Lagerpounder - Ki -> NO CREDIT SOURCE FOUND
+ 35154 Things Are Not Goren Our Way obj273608 idx0 NPC        81396 x1    Stonetooth               -> OK: C++ literal
+ 35154 Things Are Not Goren Our Way obj275438 idx1 NPC        81362 x8    Frostwall Goren          -> OK: KillCredit of ['81398']; C++ literal
+ 35166 Ship Salvage                 obj273525 idx0 ITEM      112696 x15                            -> (not judged)
+ 35168 Your First Blacksmithing Wor obj273590 idx0 NPC        81669 x1    Blacksmithing Work Order -> OK: spell 171885; spell 173056
+ 35168 Your First Blacksmithing Wor obj275007 idx1 ITEM      112971 x1                             -> (not judged)
+ 35174 Pale Moonlight               obj273530 idx0 NPC        81670 x1    Gnaw Bloodseeker         -> OK: kill 2 spawn(s)
+ 35174 Pale Moonlight               obj273665 idx1 NPC        79205 x8    Pale Devourer            -> OK: kill 39 spawn(s)
+ 35176 Keeping it Together          obj273535 idx0 TALKTO     84455 x1    Assistant Brightstone    -> OK: gossip on 4 spawn(s); C++ literal (script spawn/credit?)
+ 35176 Keeping it Together          obj273536 idx1 ITEM      112730 x1                             -> (not judged)
+ 35176 Keeping it Together          obj275616 idx3 CRITERIA   41327 x1                             -> (not judged)
+ 36100 Building for Professions     obj274308 idx0 CRITERIA   37435 x1                             -> (not judged)
+ 36132 Anglin' In Our Garrison      obj274340 idx0 ITEM      114627 x1                             -> (not judged)
+ 36137 Easing into Lumberjacking    obj274345 idx0 ITEM      114827 x1                             -> (not judged)
+ 36138 Turning Timber into Profit   obj274346 idx0 ITEM      114781 x10                            -> (not judged)
+ 36138 Turning Timber into Profit   obj274414 idx1 CRITERIA   37487 x1                             -> (not judged)
+ 36189 Easing into Lumberjacking    obj274410 idx0 ITEM      114827 x1                             -> (not judged)
+ 36192 Turning Timber into Profit   obj274413 idx0 ITEM      114781 x10                            -> (not judged)
+ 36192 Turning Timber into Profit   obj274415 idx1 CRITERIA   37548 x1                             -> (not judged)
+ 36202 Anglin' In Our Garrison      obj274427 idx1 ITEM      114875 x1                             -> (not judged)
+ 36271 Breaking into the Trap Game  obj274539 idx0 NPC        84882 x1    Trap L1 Quest Kill Credi -> OK: spell 167933; spell 169443; C++ literal
+ 36271 Breaking into the Trap Game  obj276189 idx1 NPC        40662 x1    Steamwheedle Victim      -> OK: C++ literal
+ 36272 Feeding An Army              obj274540 idx0 NPC        84883 x1    Trap L2 Quest Kill Credi -> OK: spell 169164; C++ literal
+ 36272 Feeding An Army              obj276192 idx1 CRITERIA   40672 x1                             -> (not judged)
+ 36274 Bigger Trap, Better Rewards  obj274541 idx0 NPC        84884 x1    Trap L3 Quest Kill Credi -> OK: spell 169163; spell 169440; spell 169441; spell 169442; spell 169444; spell 169446; C++ literal
+ 36274 Bigger Trap, Better Rewards  obj276194 idx1 CRITERIA   40695 x1                             -> (not judged)
+ 36344 Feeding An Army              obj274626 idx0 NPC        84883 x1    Trap L2 Quest Kill Credi -> OK: spell 169164; C++ literal
+ 36344 Feeding An Army              obj276193 idx1 CRITERIA   40674 x1                             -> (not judged)
+ 36345 Breaking into the Trap Game  obj274627 idx0 NPC        84882 x1    Trap L1 Quest Kill Credi -> OK: spell 167933; spell 169443; C++ literal
+ 36345 Breaking into the Trap Game  obj276190 idx1 NPC        40670 x1    Combustion (1)           -> OK: C++ literal
+ 36346 Bigger Trap, Better Rewards  obj274628 idx0 NPC        84884 x1    Trap L3 Quest Kill Credi -> OK: spell 169163; spell 169440; spell 169441; spell 169442; spell 169444; spell 169446; C++ literal
+ 36346 Bigger Trap, Better Rewards  obj276195 idx1 CRITERIA   40693 x1                             -> (not judged)
+ 36404 Clearing the Garden          obj274746 idx0 NPC        85341 x8    Lunarfall Raccoon        -> OK: C++ literal
+ 36567 Bigger is Better             obj274928 idx0 CRITERIA   38354 x1                             -> (not judged)
+ 36592 Bigger is Better             obj274944 idx0 CRITERIA   38378 x1                             -> (not judged)
+ 36614 My Very Own Fortress         obj274979 idx0 CRITERIA   38531 x1                             -> (not judged)
+ 36614 My Very Own Fortress         obj275472 idx1 HAVE_CURRENCY     824 x2000                          -> (not judged)
+ 36615 My Very Own Castle           obj274980 idx0 CRITERIA   38529 x1                             -> (not judged)
+ 36615 My Very Own Castle           obj275474 idx1 HAVE_CURRENCY     824 x2000                          -> (not judged)
+ 36624 Ashran Appearance            obj276390 idx0 TALKTO     81103 x1    Dungar Longdrink         -> OK: gossip on 3 spawn(s)
+ 36641 Your First Alchemy Work Orde obj275011 idx0 NPC        86114 x1    Alchemy Work Order       -> OK: spell 172833; spell 173063
+ 36641 Your First Alchemy Work Orde obj275012 idx1 ITEM      116842 x1                             -> (not judged)
+ 36642 Your First Leatherworking Wo obj275013 idx0 NPC        86112 x1    Leatherworking Work Orde -> OK: spell 172838; spell 173058
+ 36642 Your First Leatherworking Wo obj275014 idx1 ITEM      116840 x1                             -> (not judged)
+ 36643 Your First Tailoring Work Or obj275015 idx0 NPC        86113 x1    Tailoring Work Order     -> OK: spell 172839; spell 173057
+ 36643 Your First Tailoring Work Or obj275016 idx1 ITEM      116841 x1                             -> (not judged)
+ 36644 Your First Jewelcrafting Wor obj275017 idx0 NPC        86115 x1    Jewelcrafting Work Order -> OK: spell 172837; spell 173059
+ 36644 Your First Jewelcrafting Wor obj275018 idx1 ITEM      116843 x1                             -> (not judged)
+ 36645 Your First Enchanting Work O obj275019 idx0 NPC        86116 x1    Enchanting Work Order    -> OK: spell 172834; spell 173064
+ 36645 Your First Enchanting Work O obj275020 idx1 ITEM      116844 x1                             -> (not judged)
+ 36646 Your First Engineering Work  obj275021 idx0 NPC        86117 x1    Engineering Work Order   -> OK: spell 172835; spell 173062
+ 36646 Your First Engineering Work  obj275022 idx1 ITEM      116845 x1                             -> (not judged)
+ 36647 Your First Inscription Work  obj275023 idx0 NPC        86118 x1    Inscription Work Order   -> OK: spell 172836; spell 173060
+ 36647 Your First Inscription Work  obj275024 idx1 ITEM      116846 x1                             -> (not judged)
+ 36706 Ashran Appearance            obj289998 idx0 TALKTO     79407 x1    Bron Skyhorn             -> OK: gossip on 3 spawn(s)
+ 36874 Warlord of Draenor           obj275346 idx0 ITEM      118043 x10                            -> (not judged)
+ 36874 Warlord of Draenor           obj275348 idx1 CRITERIA   38916 x1                             -> (not judged)
+ 36876 Warlord of Draenor           obj275350 idx0 ITEM      118043 x10                            -> (not judged)
+ 36876 Warlord of Draenor           obj275351 idx1 CRITERIA   38942 x1                             -> (not judged)
+ 36948 Auctioning for Parts         obj275500 idx0 ITEM      118375 x1                             -> (not judged)
+ 36948 Auctioning for Parts         obj275501 idx1 ITEM      118376 x1                             -> (not judged)
+ 36948 Auctioning for Parts         obj275502 idx2 ITEM      118377 x1                             -> (not judged)
+ 36948 Auctioning for Parts         obj275503 idx3 ITEM      118378 x1                             -> (not judged)
+ 36948 Auctioning for Parts         obj275504 idx4 ITEM      118379 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275514 idx0 ITEM      118375 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275515 idx1 ITEM      118376 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275516 idx2 ITEM      118377 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275517 idx3 ITEM      118378 x1                             -> (not judged)
+ 37014 Auctioning for Parts         obj275518 idx4 ITEM      118379 x1                             -> (not judged)
+ 37044 Unconventional Inventions    obj275558 idx1 CRITERIA   39307 x1                             -> (not judged)
+ 37046 The Headhunter's Harvest     obj275557 idx0 CRITERIA   39418 x1                             -> (not judged)
+ 37060 Lost in Transition           obj275571 idx0 ITEM      118417 x5                             -> (not judged)
+ 37062 Tricks of the Trade          obj275572 idx0 NPC        87254 x1    Kill Credit - Trading Po -> OK: SmartAI ['0:86776']; C++ literal
+ 37087 Lost in Transition           obj275590 idx0 ITEM      118417 x5                             -> (not judged)
+ 37088 Tricks of the Trade          obj275591 idx0 NPC        87254 x1    Kill Credit - Trading Po -> OK: SmartAI ['0:86776']; C++ literal
+ 37091 Unconventional Inventions    obj275592 idx0 CRITERIA   39320 x1                             -> (not judged)
+ 37119 The Headhunter's Harvest     obj275615 idx0 CRITERIA   39383 x1                             -> (not judged)
+ 37568 Your First Alchemy Work Orde obj276472 idx0 NPC        86114 x1    Alchemy Work Order       -> OK: spell 172833; spell 173063
+ 37568 Your First Alchemy Work Orde obj276473 idx1 ITEM      116842 x1                             -> (not judged)
+ 37569 Your First Blacksmithing Wor obj276474 idx0 NPC        81669 x1    Blacksmithing Work Order -> OK: spell 171885; spell 173056
+ 37569 Your First Blacksmithing Wor obj276475 idx1 ITEM      112971 x1                             -> (not judged)
+ 37570 Your First Enchanting Work O obj276476 idx0 NPC        86116 x1    Enchanting Work Order    -> OK: spell 172834; spell 173064
+ 37570 Your First Enchanting Work O obj276477 idx1 ITEM      116844 x1                             -> (not judged)
+ 37571 Your First Engineering Work  obj276478 idx0 NPC        86117 x1    Engineering Work Order   -> OK: spell 172835; spell 173062
+ 37571 Your First Engineering Work  obj276479 idx1 ITEM      116845 x1                             -> (not judged)
+ 37572 Your First Inscription Work  obj276480 idx0 NPC        86118 x1    Inscription Work Order   -> OK: spell 172836; spell 173060
+ 37572 Your First Inscription Work  obj276481 idx1 ITEM      116846 x1                             -> (not judged)
+ 37573 Your First Jewelcrafting Wor obj276482 idx0 NPC        86115 x1    Jewelcrafting Work Order -> OK: spell 172837; spell 173059
+ 37573 Your First Jewelcrafting Wor obj276483 idx1 ITEM      116843 x1                             -> (not judged)
+ 37574 Your First Leatherworking Wo obj276484 idx0 NPC        86112 x1    Leatherworking Work Orde -> OK: spell 172838; spell 173058
+ 37574 Your First Leatherworking Wo obj276485 idx1 ITEM      116840 x1                             -> (not judged)
+ 37575 Your First Tailoring Work Or obj276486 idx0 NPC        86113 x1    Tailoring Work Order     -> OK: spell 172839; spell 173057
+ 37575 Your First Tailoring Work Or obj276487 idx1 ITEM      116841 x1                             -> (not judged)
+ 37669 Building for Professions     obj276738 idx0 CRITERIA   42282 x1                             -> (not judged)
+ 38351 Portable Portals             obj2787041 idx0 TALKTO     91574 x1    Mage Tower Work Order    -> OK: C++ literal (script spawn/credit?)
+ 38354 Portable Portals             obj2787042 idx0 TALKTO     91574 x1    Mage Tower Work Order    -> OK: C++ literal (script spawn/credit?)
+ 38427 New Goods                    obj278234 idx0 TALKTO     79774 x1    Sergeant Grimjaw         -> OK: gossip on 2 spawn(s); C++ literal (script spawn/credit?)
+
+4 objective(s) without any credit source
