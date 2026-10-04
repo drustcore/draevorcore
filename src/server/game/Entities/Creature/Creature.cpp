@@ -2897,7 +2897,7 @@ void Creature::AllLootRemovedFromCorpse()
         else
             m_corpseRemoveTime = now + m_corpseDelay * decayRate;
 
-        m_respawnTime = m_corpseRemoveTime + m_respawnTime;
+        m_respawnTime = std::max<time_t>(m_corpseRemoveTime + m_respawnDelay, m_respawnTime);
 }
 
 uint8 Creature::getLevelForTarget(WorldObject const* target) const
