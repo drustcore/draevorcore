@@ -12,9 +12,18 @@
 ////////////////////////////////////////////////////////////////////////////////
 /// Kormrok - 90776  (Hellfire Citadel - Hellbreach)
 ///
-/// NOT: Asagidaki eSpells ID'leri DOLDURULACAK. Hicbiri uydurma degildir;
-/// her biri su an 0'dir ve WoWhead'deki gercek WoD (6.2) spell ID'si ile
-/// degistirilmelidir. ID'ler girilmeden boss yetenek kullanamaz (0 = spell yok).
+/// Mekanik (WoWhead WoD 6.2 tooltip verisine gore):
+///  - Kormrok bir havuza Leap atar ve o havuzun "Energy" gucunu kazanir.
+///    Her Energy, ilgili yetenegi 3 kez kullanmasina izin verir:
+///      Foul Energy      -> Grasping Hands x3   (fel / yesil havuz)
+///      Shadow Energy     -> Fel Outpouring x3  (golge / mor havuz)
+///      Explosive Energy  -> Explosive Runes x3 (ates / turuncu havuz)
+///    3 kullanimdan sonra baska bir havuza Leap atar (son havuza gitmez).
+///  - Pound: havuzdan bagimsiz, tum oyunculara periyodik yer sok dalgasi.
+///  - Tank yetenekleri (hepsi Fel Touch +%50 buyulu hasar uygular), havuz
+///    temasina gore: Foul Crush (fel) / Swat (golge) / Explosive Burst (ates).
+///  - Grasping Hands ve Foul Crush el add'lerini SPELL'in kendisi spawnlar.
+///
 /// Timer'lar "// AYARLA" ile isaretli; oyun ici teste gore ince ayar gerekir.
 ////////////////////////////////////////////////////////////////////////////////
 
@@ -36,46 +45,65 @@ public:
 
 	enum eSpells
 	{
-		/// --- WoWhead WoD (6.2) spell ID'leri ---
-		/// Tank mekanikleri
-		SpellPound				= 180244,	/// Pound
-		SpellSwat				= 181305,	/// Swat (geri savurma)
-		SpellFoulCrush			= 181307,	/// Foul Crush (fel havuzu tank vurusu)
-		SpellExplosiveBurst		= 181306,	/// Explosive Burst (ates havuzu tank vurusu)
+		/// WoWhead WoD (6.2) spell ID'leri (dogrulandi)
+		/// Baseline
+		SpellPound				= 180244,	/// Pound  (yer sok dalgasi)
+		SpellLeap				= 180068,	/// Leap   (havuza siçrama)
+		SpellFelTouch			= 181321,	/// Fel Touch (+%50 buyulu hasar - tank spell'leri uygular)
 
-		/// Raid mekanikleri
-		SpellGraspingHands		= 181299,	/// Grasping Hands
-		SpellExplosiveRunes		= 181296,	/// Explosive Runes
-		SpellFelOutpouring		= 181292,	/// Fel Outpouring
-		SpellFelTouch			= 181321,	/// Fel Touch
+		/// Havuz güç buff'lari
+		SpellFoulEnergy			= 189199,	/// Foul Energy      -> Grasping Hands x3
+		SpellShadowEnergy		= 189197,	/// Shadow Energy     -> Fel Outpouring x3
+		SpellExplosiveEnergy	= 189198,	/// Explosive Energy  -> Explosive Runes x3
 
-		/// Hareket
-		SpellLeap				= 180068,	/// Leap
+		/// Havuz raid yetenekleri
+		SpellGraspingHands		= 181299,	/// Grasping Hands (fel havuz)
+		SpellFelOutpouring		= 181292,	/// Fel Outpouring (golge havuz)
+		SpellExplosiveRunes		= 181296,	/// Explosive Runes (ates havuz)
 
-		/// Havuz güçlenmeleri (LFR: Energy buff'lari)
-		SpellFoulEnergy			= 189199,	/// Foul Energy  (fel / yesil havuz)
-		SpellShadowEnergy		= 189197,	/// Shadow Energy (golge / mor havuz)
-		SpellExplosiveEnergy	= 189198	/// Explosive Energy (ates / turuncu havuz)
+		/// Havuz tank yetenekleri (Fel Touch uygular)
+		SpellFoulCrush			= 181307,	/// Foul Crush (fel havuz)
+		SpellSwat				= 181305,	/// Swat (golge havuz)
+		SpellExplosiveBurst		= 181306	/// Explosive Burst (ates havuz)
 	};
 
-	/// Kormrok her Leap'te bir havuza siçrar ve o havuzun gücünü kazanir.
 	enum ePools
 	{
-		PoolFel			= 0,	///< Foul Energy
-		PoolShadow		= 1,	///< Shadow Energy
-		PoolFire		= 2,	///< Explosive Energy
-		PoolMax			= 3
+		PoolFel			= 0,	///< Foul Energy    / Grasping Hands / Foul Crush
+		PoolShadow		= 1,	///< Shadow Energy   / Fel Outpouring / Swat
+		PoolExplosive	= 2,	///< Explosive Energy/ Explosive Runes / Explosive Burst
+		PoolMax			= 3,
+		PoolNone		= 255
 	};
 
 	enum eEvents
 	{
 		EventPound			= 1,
-		EventGraspingHands	= 2,
-		EventExplosiveRunes	= 3,
-		EventLeap			= 4,
-		EventEmpoweredTank	= 5,
-		EventBerserk		= 6
+		EventLeap			= 2,
+		EventPoolAbility	= 3,
+		EventTankAbility	= 4,
+		EventBerserk		= 5
 	};
+
+	/// Her havuza bagli spell seti
+	struct PoolInfo
+	{
+		uint32 Energy;
+		uint32 RaidAbility;
+		uint32 TankAbility;
+	};
+
+	static PoolInfo const& GetPoolInfo(uint8 p_Pool)
+	{
+		static PoolInfo const s_Pools[ePools::PoolMax] =
+		{
+			{ eSpells::SpellFoulEnergy,		eSpells::SpellGraspingHands,	eSpells::SpellFoulCrush		}, // PoolFel
+			{ eSpells::SpellShadowEnergy,	eSpells::SpellFelOutpouring,	eSpells::SpellSwat			}, // PoolShadow
+			{ eSpells::SpellExplosiveEnergy,eSpells::SpellExplosiveRunes,	eSpells::SpellExplosiveBurst}  // PoolExplosive
+		};
+
+		return s_Pools[p_Pool % ePools::PoolMax];
+	}
 
 	struct boss_kormrok_hfcAI : public BossAI
 	{
@@ -86,44 +114,16 @@ public:
 
 		InstanceScript* m_Instance;
 		EventMap m_Events;
+
 		uint8 m_CurrentPool;
+		uint8 m_LastPool;
+		uint8 m_PoolCastsLeft;
 
-		/// Mevcut havuza karsilik gelen "Energy" güçlenme spell'i
-		uint32 GetPoolEnergySpell(uint8 p_Pool) const
+		void RemoveAllEnergies()
 		{
-			switch (p_Pool)
-			{
-				case ePools::PoolFel:	return eSpells::SpellFoulEnergy;
-				case ePools::PoolShadow:return eSpells::SpellShadowEnergy;
-				case ePools::PoolFire:	return eSpells::SpellExplosiveEnergy;
-				default:				return 0;
-			}
-		}
-
-		/// Havuza bagli güçlenmis tank vurusu
-		/// NOT: havuz -> yetenek eslemesi oyun ici dogrulanmali.
-		uint32 GetPoolTankSpell(uint8 p_Pool) const
-		{
-			switch (p_Pool)
-			{
-				case ePools::PoolFel:	return eSpells::SpellFoulCrush;
-				case ePools::PoolFire:	return eSpells::SpellExplosiveBurst;
-				case ePools::PoolShadow:return eSpells::SpellSwat;
-				default:				return 0;
-			}
-		}
-
-		void ApplyPool(uint8 p_Pool)
-		{
-			/// Eski güçlenmeyi kaldir
-			for (uint8 l_I = 0; l_I < ePools::PoolMax; ++l_I)
-				if (uint32 l_Old = GetPoolEnergySpell(l_I))
-					me->RemoveAura(l_Old);
-
-			m_CurrentPool = p_Pool;
-
-			if (uint32 l_Energy = GetPoolEnergySpell(p_Pool))
-				me->AddAura(l_Energy, me);
+			me->RemoveAura(eSpells::SpellFoulEnergy);
+			me->RemoveAura(eSpells::SpellShadowEnergy);
+			me->RemoveAura(eSpells::SpellExplosiveEnergy);
 		}
 
 		void Reset() override
@@ -134,8 +134,11 @@ public:
 
 			me->SetReactState(ReactStates::REACT_AGGRESSIVE);
 			me->RemoveAura(eCitadelSpells::Berserker);
+			RemoveAllEnergies();
 
-			m_CurrentPool = ePools::PoolFel;
+			m_CurrentPool		= ePools::PoolNone;
+			m_LastPool			= ePools::PoolNone;
+			m_PoolCastsLeft		= 0;
 
 			_Reset();
 
@@ -168,14 +171,11 @@ public:
 
 			Talk(eTalks::TalkAggro);
 
-			/// Baslangic havuzu
-			ApplyPool(ePools::PoolFel);
-
-			/// --- Rotasyon zamanlayicilari (AYARLA) ---
-			m_Events.ScheduleEvent(eEvents::EventPound,			 8 * TimeConstants::IN_MILLISECONDS);	// AYARLA
-			m_Events.ScheduleEvent(eEvents::EventGraspingHands,	15 * TimeConstants::IN_MILLISECONDS);	// AYARLA
-			m_Events.ScheduleEvent(eEvents::EventExplosiveRunes,22 * TimeConstants::IN_MILLISECONDS);	// AYARLA
-			m_Events.ScheduleEvent(eEvents::EventLeap,			30 * TimeConstants::IN_MILLISECONDS);	// AYARLA
+			/// Pound ve tank yetenegi havuzdan bagimsiz periyodik calisir.
+			m_Events.ScheduleEvent(eEvents::EventPound,			10 * TimeConstants::IN_MILLISECONDS);	// AYARLA
+			m_Events.ScheduleEvent(eEvents::EventTankAbility,	18 * TimeConstants::IN_MILLISECONDS);	// AYARLA
+			/// Ilk Leap: dove ilk havuza siçrar.
+			m_Events.ScheduleEvent(eEvents::EventLeap,			 5 * TimeConstants::IN_MILLISECONDS);	// AYARLA
 			m_Events.ScheduleEvent(eEvents::EventBerserk,		10 * TimeConstants::MINUTE * TimeConstants::IN_MILLISECONDS); // AYARLA
 
 			if (m_Instance != nullptr)
@@ -190,7 +190,6 @@ public:
 			_JustDied();
 
 			Talk(eTalks::TalkDeath);
-
 			summons.DespawnAll();
 
 			if (m_Instance != nullptr)
@@ -205,13 +204,28 @@ public:
 			summons.Summon(p_Summon);
 		}
 
-		/// 0 ID'li spell'i yok sayan guvenli cast (ID doldurulana kadar crash/spam olmaz)
-		void SafeCast(Unit* p_Target, uint32 p_SpellID, bool p_Triggered = false)
+		/// Yeni bir havuza siçra: son havuza gitme, enerjiyi uygula, 3 kullanim ver.
+		void DoLeapToNewPool()
 		{
-			if (p_SpellID == 0 || p_Target == nullptr)
-				return;
+			RemoveAllEnergies();
 
-			me->CastSpell(p_Target, p_SpellID, p_Triggered);
+			uint8 l_Next = m_CurrentPool;
+			/// Son girilen havuzdan farkli bir havuz seç.
+			while (l_Next == m_CurrentPool || l_Next == m_LastPool)
+				l_Next = urand(0, ePools::PoolMax - 1);
+
+			m_LastPool		= m_CurrentPool;
+			m_CurrentPool	= l_Next;
+			m_PoolCastsLeft	= 3;
+
+			Talk(eTalks::TalkLeap);
+			me->CastSpell(me, eSpells::SpellLeap, false);
+
+			PoolInfo const& l_Info = GetPoolInfo(m_CurrentPool);
+			me->AddAura(l_Info.Energy, me);
+
+			/// Siçramadan sonra havuz yetenegini kullanmaya basla.
+			m_Events.ScheduleEvent(eEvents::EventPoolAbility, 3 * TimeConstants::IN_MILLISECONDS); // AYARLA
 		}
 
 		void UpdateAI(uint32 const p_Diff) override
@@ -228,48 +242,40 @@ public:
 			{
 				case eEvents::EventPound:
 				{
-					if (Unit* l_Tank = SelectTarget(SELECT_TARGET_TOPAGGRO))
-						SafeCast(l_Tank, eSpells::SpellPound);
+					me->CastSpell(me, eSpells::SpellPound, false);
+					m_Events.ScheduleEvent(eEvents::EventPound, 20 * TimeConstants::IN_MILLISECONDS); // AYARLA
+					break;
+				}
+				case eEvents::EventTankAbility:
+				{
+					/// Mevcut havuzun tank yetenegi (Fel Touch uygular).
+					if (m_CurrentPool < ePools::PoolMax)
+					{
+						if (Unit* l_Tank = SelectTarget(SELECT_TARGET_TOPAGGRO))
+							me->CastSpell(l_Tank, GetPoolInfo(m_CurrentPool).TankAbility, false);
+					}
 
-					m_Events.ScheduleEvent(eEvents::EventPound, 15 * TimeConstants::IN_MILLISECONDS); // AYARLA
-					break;
-				}
-				case eEvents::EventEmpoweredTank:
-				{
-					if (Unit* l_Tank = SelectTarget(SELECT_TARGET_TOPAGGRO))
-						SafeCast(l_Tank, GetPoolTankSpell(m_CurrentPool));
-					break;
-				}
-				case eEvents::EventGraspingHands:
-				{
-					/// Grasping Hands: raid uzerinde alan kök/hasar.
-					SafeCast(me, eSpells::SpellGraspingHands);
-					m_Events.ScheduleEvent(eEvents::EventGraspingHands, 25 * TimeConstants::IN_MILLISECONDS); // AYARLA
-					break;
-				}
-				case eEvents::EventExplosiveRunes:
-				{
-					SafeCast(me, eSpells::SpellExplosiveRunes);
-					m_Events.ScheduleEvent(eEvents::EventExplosiveRunes, 28 * TimeConstants::IN_MILLISECONDS); // AYARLA
+					m_Events.ScheduleEvent(eEvents::EventTankAbility, 25 * TimeConstants::IN_MILLISECONDS); // AYARLA
 					break;
 				}
 				case eEvents::EventLeap:
 				{
-					/// Siradaki havuza geç ve güçlenmeyi uygula.
-					Talk(eTalks::TalkLeap);
+					DoLeapToNewPool();
+					break;
+				}
+				case eEvents::EventPoolAbility:
+				{
+					if (m_CurrentPool < ePools::PoolMax && m_PoolCastsLeft > 0)
+					{
+						me->CastSpell(me, GetPoolInfo(m_CurrentPool).RaidAbility, false);
+						--m_PoolCastsLeft;
 
-					uint8 l_Next = (m_CurrentPool + 1) % ePools::PoolMax;
-					ApplyPool(l_Next);
-
-					SafeCast(me, eSpells::SpellLeap);
-
-					/// Fel havuzunda Fel Outpouring / Fel Touch tetiklenir.
-					if (m_CurrentPool == ePools::PoolFel)
-						SafeCast(me, eSpells::SpellFelOutpouring);
-
-					/// Her siçramadan sonra guclenmis tank vurusu
-					m_Events.ScheduleEvent(eEvents::EventEmpoweredTank, 3 * TimeConstants::IN_MILLISECONDS); // AYARLA
-					m_Events.ScheduleEvent(eEvents::EventLeap, 30 * TimeConstants::IN_MILLISECONDS);         // AYARLA
+						if (m_PoolCastsLeft > 0)
+							m_Events.ScheduleEvent(eEvents::EventPoolAbility, 8 * TimeConstants::IN_MILLISECONDS); // AYARLA
+						else
+							/// 3 kullanim bitti -> yeni havuza siçra.
+							m_Events.ScheduleEvent(eEvents::EventLeap, 6 * TimeConstants::IN_MILLISECONDS); // AYARLA
+					}
 					break;
 				}
 				case eEvents::EventBerserk:
