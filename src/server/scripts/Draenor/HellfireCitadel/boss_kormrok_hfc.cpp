@@ -36,26 +36,26 @@ public:
 
 	enum eSpells
 	{
-		/// --- DOLDUR: WoWhead WoD (6.2) spell ID'leri ---
+		/// --- WoWhead WoD (6.2) spell ID'leri ---
 		/// Tank mekanikleri
-		SpellPound				= 0,	/// DOLDUR: Pound
-		SpellSwat				= 0,	/// DOLDUR: Swat (geri savurma)
-		SpellFoulCrush			= 0,	/// DOLDUR: Foul Crush (fel havuzu tank vurusu)
-		SpellExplosiveBurst		= 0,	/// DOLDUR: Explosive Burst (ates havuzu tank vurusu)
+		SpellPound				= 180244,	/// Pound
+		SpellSwat				= 181305,	/// Swat (geri savurma)
+		SpellFoulCrush			= 181307,	/// Foul Crush (fel havuzu tank vurusu)
+		SpellExplosiveBurst		= 181306,	/// Explosive Burst (ates havuzu tank vurusu)
 
 		/// Raid mekanikleri
-		SpellGraspingHands		= 0,	/// DOLDUR: Grasping Hands
-		SpellExplosiveRunes		= 0,	/// DOLDUR: Explosive Runes
-		SpellFelOutpouring		= 0,	/// DOLDUR: Fel Outpouring
-		SpellFelTouch			= 0,	/// DOLDUR: Fel Touch
+		SpellGraspingHands		= 181299,	/// Grasping Hands
+		SpellExplosiveRunes		= 181296,	/// Explosive Runes
+		SpellFelOutpouring		= 181292,	/// Fel Outpouring
+		SpellFelTouch			= 181321,	/// Fel Touch
 
 		/// Hareket
-		SpellLeap				= 0,	/// DOLDUR: Leap
+		SpellLeap				= 180068,	/// Leap
 
 		/// Havuz güçlenmeleri (LFR: Energy buff'lari)
-		SpellFoulEnergy			= 0,	/// DOLDUR: Foul Energy  (fel / yesil havuz)
-		SpellShadowEnergy		= 0,	/// DOLDUR: Shadow Energy (golge / mor havuz)
-		SpellExplosiveEnergy	= 0		/// DOLDUR: Explosive Energy (ates / turuncu havuz)
+		SpellFoulEnergy			= 189199,	/// Foul Energy  (fel / yesil havuz)
+		SpellShadowEnergy		= 189197,	/// Shadow Energy (golge / mor havuz)
+		SpellExplosiveEnergy	= 189198	/// Explosive Energy (ates / turuncu havuz)
 	};
 
 	/// Kormrok her Leap'te bir havuza siçrar ve o havuzun gücünü kazanir.
