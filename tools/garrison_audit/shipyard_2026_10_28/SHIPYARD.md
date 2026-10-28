@@ -7,10 +7,12 @@ Branch `claude/garrison-buildings-shipyard`, based on `claude/compassionate-cann
 2026-10-05). If that branch is not deployed yet, merging this one brings it too; otherwise cherry-pick only the commits
 listed under "Commits".
 
-Done without the server: no MySQL, no client data and no build of the whole core were available in this session. Every
-changed translation unit was compiled with g++ 13 (`-fsyntax-only`, same include paths and PCH as the project, MariaDB
-connector headers; the garrison files also without `-fpermissive`, 0 errors); none was built with MSVC and nothing was
-tested in game. The world data checks were made against the
+Done without the server: no MySQL and no client data were available in this session, nothing was tested in game.
+**Build:** the whole core was built on Linux with the project's own CMake files (GCC 13, Ninja, `USE_COREPCH` /
+`USE_SCRIPTPCH` on, ACE 7.0 built from `dep/acelite`, MariaDB Connector/C): shared, game, collision, scripts and
+worldserver compile and **worldserver links with 0 errors** (only bnetserver was left out: its CMake needs the Boost
+libraries, not installed here). This is not MSVC: Windows-only code paths were not compiled and MSVC can still differ on
+details, but every changed file went through a real compile and link. The world data checks were made against the
 Hellscream world dump this database comes from (`drustcore/Draenor-Core` `sql/base/worldlive`, host `logon.hellscream.org`)
 and the older Firestorm dump (`drustcore/WodCore-Reforged` `sql/base`).
 
@@ -58,11 +60,14 @@ What the core does now:
 | Building ships | Script `npc_ShipyardForeman_Garr` on Merreck Vonder 93822, Rolosh Wavechaser 94789, Yanas Seastrike 95002, Solog Roark 94429: gossip "Build a ship: <name>" per ship → work order UI (`SMSG_OPEN_SHIPMENT_NPC_FROM_GOSSIP` with the ship's CharShipmentContainer). Orders go on the shipyard plot, one after the other, up to the ship soft cap (ships owned + queued). The shipment spell is not cast for ships; the finished order becomes a ship follower (`Manager::UpdateShipyardWorkOrders`, every 2 s). | `GarrisonNPC.cpp/.hpp`, `GarrisonHandler.cpp`, `GarrisonMgr.cpp` |
 | Naval missions | Own pool: 5–12 available (2 per ship), only missions the ship count can field, Alliance/Horde ship siege types filtered, oil rewards kept once the shipyard exists. Ships do not count in the follower mission pool, are not checked against follower level / item level, and fight at bias 0. | `GarrisonMgr.cpp` |
 | Fleet Command Table | 94399 / 94398 recognised by entry. The UI is opened by SMSG 0x159A (named `SMSG_GARRISON_SET_MISSION_NPC` in this core, `SMSG_GARRISON_OPEN_MISSION_NPC` in WowPacketParser 6.2.3: guid + follower type) with type 2. Sent on mission hello and on the gossip option (menu 18536, icon 27). Without a shipyard it says so. Naval missions are flagged CanStartMission in the garrison info / add mission packets. Decommission accepted from the table. | `GarrisonHandler.cpp`, `GarrisonNPC.cpp`, `GarrisonMgr.cpp` |
-| GM | `.shipyard info` (state, ships, queue, free docks, naval missions, oil, ship list), `.shipyard create`, `.shipyard finish` (deliver queued ships now), `.shipyard missions` (refill naval missions). On the selected player or yourself. | `cs_garrison.cpp` |
+| Shipyard NPCs | No dump has spawns on maps 1473 / 1474. At startup the core reads which creatures the world DB spawns there (log line `>> Garrison shipyard: N creature entries spawned in the shipyard maps …`). When the owner enters his shipyard, the Fleet Command Table (94399) and the faction foreman (Merreck Vonder 93822 / Rolosh Wavechaser 94789) that the DB does not spawn are summoned at **approximate** positions: the beach of the shipyard area where the zone intro NPCs stand (Alliance 2298, 455 / Horde 5538, 5009 — Khadgar's spot), Z from the map. Config `Garrison.Shipyard.AutoSpawnNPCs` (default 1). `.shipyard spawn` saves exact positions (section 4) and stops the summons. | `GarrisonSiteBase.cpp/.hpp`, `GarrisonAllianceShipyard.cpp`, `GarrisonHordeShipyard.cpp`, `GarrisonShipmentManager.cpp/.hpp` |
+| Shipyard level 2 | Data driven: if the client's GarrBuilding has a shipyard row (type 9) one level higher, the foreman offers "Upgrade the shipyard to level N" (its gold / resource cost, confirmation box). The upgrade replaces building 205 on plot 98, keeps ships and orders; the ship soft cap follows the building's BonusAmount. The startup log lists the shipyard rows (`>> Garrison shipyard: building … level …`): with only level 1 there, the option never shows. | `GarrisonMgr.cpp/.hpp`, `GarrisonNPC.cpp`, `GarrisonShipmentManager.cpp` |
+| Ship loss | Config `Garrison.Shipyard.ShipLossChance` (0–100, default **0** = off): chance per ship of a failed naval mission to be lost. Removed 15 s after the mission result (not during the mission complete dialog), client told with SMSG_GARRISON_REMOVE_FOLLOWER_RESULT Destroyed = 1, chat line "Your ship … was lost". | `GarrisonMgr.cpp`, `World.h/.cpp`, `worldserver.conf.dist` |
+| GM | `.shipyard info` (state, ships, queue, free docks, naval missions, oil, ship list), `.shipyard create`, `.shipyard finish` (deliver queued ships now), `.shipyard missions` (refill naval missions), `.shipyard upgrade` (next level free), `.shipyard spawn [all\|table\|foreman] [force]`. Help texts: `2026_10_28_01_world_garrison_shipyard_commands.sql`. | `cs_garrison.cpp` |
 
-Not done (no data, or needs the client to check): the unlock quest chain, shipyard level 2, ship loss on failed
-missions, naval equipment vendors' items (93812 / 94801 have none), the Horde terrain swaps (only Alliance has some in
-the core), shipyard NPC spawns (below).
+Not done, no data for it in any source available here: the unlock quest chain (`quest_template` rows missing —
+`Garrison.Shipyard.AutoUnlock` replaces it), the naval equipment vendors' items (93812 / 94801 have no `npc_vendor`
+rows, and the oil prices are not in the hotfix DB), the Horde shipyard terrain swaps (only Alliance has IDs in the core).
 
 ## 3. Deploy
 
@@ -73,9 +78,18 @@ the core), shipyard NPC spawns (below).
    SELECT * FROM gossip_menu WHERE entry = 18536;
    SELECT * FROM gossip_menu_option WHERE menu_id = 18536;
    ```
+   ```sql
+   SELECT * FROM command WHERE name LIKE 'shipyard%';
+   ```
 2. Build the worldserver (no new source files, CMake does not need to run again).
-3. World DB: `sql/update/world/2026_10_28_00_world_garrison_shipyard.sql` (rollback: `…_rollback.sql`).
-4. Optional: `Garrison.Shipyard.AutoUnlock = 1` in worldserver.conf (1 is also the default when missing).
+3. World DB, in this order (each has a `…_rollback.sql`):
+   - `sql/update/world/2026_10_28_00_world_garrison_shipyard.sql`
+   - `sql/update/world/2026_10_28_01_world_garrison_shipyard_commands.sql`
+4. Optional, worldserver.conf (the defaults apply when the lines are missing — new options are in
+   `worldserver.conf.dist`, GARRISON section):
+   - `Garrison.Shipyard.AutoUnlock = 1`
+   - `Garrison.Shipyard.AutoSpawnNPCs = 1`
+   - `Garrison.Shipyard.ShipLossChance = 0`
 5. Start, then check the log:
    - `Garrison shipyard: CharShipment N -> ship follower M "<name>" (from …)` lines and
      `>> Garrison shipyard: X ship shipments usable out of Y in shipyard containers`.
@@ -83,24 +97,26 @@ the core), shipyard NPC spawns (below).
      `… builds no ship follower I can find` errors.
    - `>> Garrison shipyard: N naval missions and M ship followers in the DB2 files` (both should be well above 0).
    - No `script not found` for `npc_FleetCommandTable` / `npc_ShipyardForeman_Garr`.
+   - `>> Garrison shipyard: building 205 level 1 …` (and a level 2 line if the client data has one).
+   - `>> Garrison shipyard: N creature entries spawned in the shipyard maps by the world DB - Fleet Command Table A no / H no …`
 
-## 4. Place the shipyard NPCs (once, in game)
+## 4. Shipyard NPCs: approximate, then exact (once, in game)
 
-Neither dump has creatures on maps 1473/1474. First check yours:
-`SELECT id, map, position_x, position_y, position_z FROM creature WHERE map IN (1473, 1474);`
+Neither dump has creatures on maps 1473/1474, so with `Garrison.Shipyard.AutoSpawnNPCs = 1` the table and the foreman
+are summoned on the shipyard beach when the owner arrives. The spot is a guess; to place them exactly, once per faction:
 
-If empty: with a level 100 GM that has a level 3 garrison, walk to the shipyard (Alliance: shore north of Lunarfall;
-Horde: Frostwall Shipyard). The shipyard is granted on the way (or `.shipyard create`), and `.gps` must then show map
-1473 / 1474. Stand where each NPC should be, face the way it should face, and:
+1. Level 100 GM with a level 3 garrison, walk to the shipyard (Alliance: shore north of Lunarfall; Horde: Frostwall
+   Shipyard, the beach about 500 yards from Frostwall where Thrall / Drek'Thar stand). The shipyard is granted on the way (or `.shipyard create`); `.gps` must show map 1473 / 1474.
+2. Stand where the Fleet Command Table should be, facing the way it should face: `.shipyard spawn`
+   — table at your feet, foreman 3 yards to your right (`.shipyard spawn table` / `.shipyard spawn foreman` place one;
+   for the foreman alone, stand where he should be).
+3. The summoned copies disappear, the new ones are saved in the world DB (spawnMask 2, what the shipyard instances
+   load) and every player's shipyard of that faction gets them; no more summons for that faction.
+4. Moving one later: `.npc delete` it and `.shipyard spawn …` again (an existing spawn blocks the command, `force` adds
+   a second one anyway).
 
-| | Alliance (1473) | Horde (1474) |
-|---|---|---|
-| Fleet Command Table | `.npc add 94399` | `.npc add 94399` |
-| Ship builder | `.npc add 95002` (Yanas Seastrike) or `.npc add 93822` (Merreck Vonder) | `.npc add 94789` (Rolosh Wavechaser) |
-| Naval vendor (no items yet) | `.npc add 93812` | `.npc add 94801` |
-
-`.npc add` on these maps saves spawnMask 2, which is what the shipyard instances load (see `DBCStores.cpp`). Every
-player's shipyard instance gets the same spawns.
+The log line `Garrison shipyard spawn: creature … position …` has the coordinates — send them and they go into an SQL
+file in the repo. Optional, by hand: the naval vendors (no items yet) `.npc add 93812` (Alliance) / `.npc add 94801` (Horde).
 
 ## 5. In-game test
 
@@ -115,6 +131,9 @@ player's shipyard instance gets the same spawns.
 | 7 | Ship builder: "Build a ship: …" | Work order UI; ordering takes the oil / reagents; `.shipyard finish` → new ship within 2 s |
 | 8 | Rare / epic ship (quality roll or XP) | No freeze; the ship gets an extra ability |
 | 9 | Normal follower missions | Unchanged (same number offered as before) |
+| 10 | Enter the shipyard without DB spawns | Table + foreman summoned on the beach; `.shipyard spawn` replaces them for good |
+| 11 | Foreman, if the log lists a level 2 shipyard row | "Upgrade the shipyard to level 2" with its cost; after it `.shipyard info` says level 2, more free docks |
+| 12 | `Garrison.Shipyard.ShipLossChance = 100`, fail a naval mission (`.garrison mission completeall` until one fails) | 15 s later the ships of that mission are gone, chat line; set back to 0 |
 
 ## Commits
 

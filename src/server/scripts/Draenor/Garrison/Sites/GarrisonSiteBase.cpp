@@ -9,6 +9,7 @@
 #ifndef CROSS
 #include "GarrisonSiteBase.hpp"
 #include "Group.h"
+#include "GarrisonShipmentManager.hpp"
 
 namespace MS { namespace Garrison { namespace Sites
 {
@@ -231,6 +232,47 @@ namespace MS { namespace Garrison { namespace Sites
     Player* GarrisonSiteBase::GetOwner()
     {
         return HashMapHolder<Player>::Find(m_OwnerGUID);
+    }
+
+    //////////////////////////////////////////////////////////////////////////
+    //////////////////////////////////////////////////////////////////////////
+
+    /// Draevor: summon the shipyard NPCs the world DB does not spawn
+    void GarrisonSiteBase::SummonMissingShipyardNPCs(Player* p_Owner, Position const& p_TablePos, uint32 p_ForemanEntry, Position const& p_ForemanPos)
+    {
+        if (!p_Owner || !p_Owner->GetGarrison() || !p_Owner->GetGarrison()->HasShipyard())
+            return;
+
+        if (!sWorld->getBoolConfig(CONFIG_GARRISON_SHIPYARD_AUTO_SPAWN_NPCS))
+            return;
+
+        std::vector<std::pair<uint32, Position>> l_Spawns;
+        l_Spawns.push_back(std::make_pair(uint32(ShipyardNPCs::FleetCommandTable), p_TablePos));
+        l_Spawns.push_back(std::make_pair(p_ForemanEntry, p_ForemanPos));
+
+        for (auto const& l_Spawn : l_Spawns)
+        {
+            /// Placed by the world DB (or .shipyard spawn): nothing to do
+            if (sGarrisonShipmentManager->HasShipyardDbSpawn(instance->GetId(), l_Spawn.first))
+                continue;
+
+            /// Already summoned in this instance
+            auto l_Itr = m_CreaturesPerEntry.find(l_Spawn.first);
+            if (l_Itr != m_CreaturesPerEntry.end() && !l_Itr->second.empty())
+                continue;
+
+            if (!sObjectMgr->GetCreatureTemplate(l_Spawn.first))
+                continue;
+
+            Position l_Pos = l_Spawn.second;
+            float l_Ground = instance->GetHeight(PHASEMASK_NORMAL, l_Pos.m_positionX, l_Pos.m_positionY, l_Pos.m_positionZ + 5.0f);
+
+            if (l_Ground > INVALID_HEIGHT && std::fabs(l_Ground - l_Pos.m_positionZ) < 10.0f)
+                l_Pos.m_positionZ = l_Ground;
+
+            if (!instance->SummonCreature(l_Spawn.first, l_Pos))
+                TC_LOG_ERROR("server.worldserver", "Garrison shipyard: creature %u could not be summoned in map %u", l_Spawn.first, instance->GetId());
+        }
     }
 
 }   ///< namespace Sites

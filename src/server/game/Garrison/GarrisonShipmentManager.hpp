@@ -11,6 +11,8 @@
 # define GARRISON_SHIPMENT_MANAGER_HPP_GARRISON
 
 #include "Common.h"
+#include <mutex>
+#include <set>
 
 namespace MS { namespace Garrison
 {
@@ -53,6 +55,19 @@ namespace MS { namespace Garrison
             uint32 GetShipFollowerForShipment(uint32 p_ShipmentID) const;
             /// Is it a ship shipment
             bool IsShipShipment(uint32 p_ShipmentID) const { return GetShipFollowerForShipment(p_ShipmentID) != 0; }
+
+            /// Draevor: creature entries the world DB spawns in a shipyard map (1473 / 1474). Loaded at startup,
+            /// .shipyard spawn adds to it. The shipyard sites summon the Fleet Command Table / foreman only when
+            /// the world DB has no spawn of them (Garrison.Shipyard.AutoSpawnNPCs).
+            bool HasShipyardDbSpawn(uint32 p_MapID, uint32 p_Entry) const;
+            void AddShipyardDbSpawn(uint32 p_MapID, uint32 p_Entry);
+
+        private:
+            /// Draevor: fill m_ShipyardDbSpawns from the world DB
+            void LoadShipyardDbSpawns();
+
+            std::set<std::pair<uint32, uint32>> m_ShipyardDbSpawns;     ///< Map ID, creature entry
+            mutable std::mutex m_ShipyardDbSpawnsLock;
 
         private:
             /// Ship follower (GarrFollower type 2) this spell grants with SPELL_EFFECT_ADD_GARRISON_FOLLOWER, 0 if none

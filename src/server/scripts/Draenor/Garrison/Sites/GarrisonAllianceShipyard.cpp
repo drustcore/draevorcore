@@ -77,6 +77,15 @@ namespace MS { namespace Garrison { namespace Sites
         /// Achievement "Even More Plots" alliance side
         if (p_Owner->GetTeamId() == TEAM_ALLIANCE && !p_Owner->GetAchievementMgr().HasAchieved(9101))
             p_Owner->GetAchievementMgr().CompletedAchievement(sAchievementStore.LookupEntry(9101), nullptr);
+
+        /// Draevor: Fleet Command Table + Merreck Vonder, if the world DB has no spawn of them. Approximate positions:
+        /// the beach of the shipyard area 7760 where the zone intro NPCs stand (Khadgar / Maraad spots)
+        Position l_TablePos;
+        l_TablePos.Relocate(2298.34f, 455.20f, 8.32f, 1.759f);
+        Position l_ForemanPos;
+        l_ForemanPos.Relocate(2305.88f, 461.45f, 7.35f, 3.199f);
+
+        SummonMissingShipyardNPCs(p_Owner, l_TablePos, ShipyardNPCs::ForemanAlliance, l_ForemanPos);
     }
 
     //////////////////////////////////////////////////////////////////////////

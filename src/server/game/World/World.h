@@ -229,6 +229,7 @@ enum WorldBoolConfigs
     CONFIG_ENABLE_ITEM_SPEC_LOAD,
     CONFIG_MUST_HAVE_AUTHENTICATOR_ACCESS,
     CONFIG_GARRISON_SHIPYARD_AUTO_UNLOCK,       ///< Draevor: grant the shipyard without the 6.2 quest chain
+    CONFIG_GARRISON_SHIPYARD_AUTO_SPAWN_NPCS,   ///< Draevor: summon the shipyard NPCs the world DB does not spawn
     BOOL_CONFIG_VALUE_COUNT
 };
 
@@ -434,6 +435,7 @@ enum WorldIntConfigs
     CONFIG_ONLY_MAP,
     CONFIG_CREATURE_PICKPOCKET_REFILL,
     CONFIG_PTR_HEARTHSTONE_COOLDOWN,
+    CONFIG_GARRISON_SHIPYARD_SHIP_LOSS_CHANCE,  ///< Draevor: % chance for each ship of a failed naval mission to be lost
     INT_CONFIG_VALUE_COUNT
 };
 

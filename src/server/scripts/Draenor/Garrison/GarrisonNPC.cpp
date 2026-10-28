@@ -1001,6 +1001,9 @@ namespace MS {
 		{
 		}
 
+		/// Gossip action of the shipyard upgrade option (the ship options use GOSSIP_ACTION_INFO_DEF + index)
+		static uint32 const s_ShipyardUpgradeAction = GOSSIP_ACTION_INFO_DEF + 1000;
+
 		bool npc_ShipyardForeman_Garr::OnGossipHello(Player* p_Player, Creature* p_Creature)
 		{
 			if (p_Creature->isQuestGiver())
@@ -1020,6 +1023,18 @@ namespace MS {
 			for (uint32 l_I = 0; l_I < l_Ships.size(); ++l_I)
 				p_Player->ADD_GOSSIP_ITEM(GOSSIP_ICON_INTERACT_1, "Build a ship: " + l_Ships[l_I].Name, GOSSIP_SENDER_MAIN, GOSSIP_ACTION_INFO_DEF + l_I);
 
+			/// Draevor: next shipyard level, only when the client data has one (see the startup log)
+			if (GarrBuildingEntry const* l_Next = l_Garrison->GetNextShipyardLevelEntry())
+			{
+				std::string l_Text = "Upgrade the shipyard to level " + std::to_string(l_Next->Level);
+
+				if (l_Next->CostCurrencyID && l_Next->CostCurrencyAmount)
+					l_Text += " (" + std::to_string(l_Next->CostCurrencyAmount) + (l_Next->CostCurrencyID == Globals::CurrencyID ? " garrison resources)" : " currency)");
+
+				p_Player->ADD_GOSSIP_ITEM_EXTENDED(GOSSIP_ICON_INTERACT_1, l_Text, GOSSIP_SENDER_MAIN, s_ShipyardUpgradeAction,
+					"Upgrade the shipyard?", l_Next->CostMoney * GOLD, false);
+			}
+
 			if (l_Ships.empty())
 				ChatHandler(p_Player).SendSysMessage("No ship can be built at the moment (no ship shipment found, see the server log).");
 			else
@@ -1037,6 +1052,18 @@ namespace MS {
 
 			if (!l_Garrison || !l_Garrison->HasShipyard() || p_Action < GOSSIP_ACTION_INFO_DEF)
 				return true;
+
+			if (p_Action == s_ShipyardUpgradeAction)
+			{
+				std::string l_Reason;
+
+				if (!l_Garrison->CanUpgradeShipyard(&l_Reason))
+					ChatHandler(p_Player).PSendSysMessage("The shipyard cannot be upgraded: %s.", l_Reason.c_str());
+				else if (l_Garrison->UpgradeShipyard())
+					ChatHandler(p_Player).PSendSysMessage("Shipyard upgraded to level %u.", l_Garrison->GetShipyardLevel());
+
+				return true;
+			}
 
 			std::vector<ShipmentManager::ShipShipment> l_Ships = sGarrisonShipmentManager->GetShipShipments(l_Garrison->GetGarrisonFactionIndex());
 			uint32 l_Index = p_Action - GOSSIP_ACTION_INFO_DEF;

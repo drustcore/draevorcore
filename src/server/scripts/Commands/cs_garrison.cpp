@@ -4,7 +4,13 @@
 #include "Chat.h"
 #include "GarrisonMgr.hpp"
 #include "ObjectMgr.h"
+#include "ObjectAccessor.h"
+#include "Creature.h"
+#include "Map.h"
+#include "TemporarySummon.h"
+#include "GarrisonShipmentManager.hpp"
 #include "../Draenor/Garrison/GarrisonScriptData.hpp"
+#include <sstream>
 
 /// Garrison commands
 class garrison_commandscript: public CommandScript
@@ -92,6 +98,8 @@ class garrison_commandscript: public CommandScript
                 { "finish",     SEC_ADMINISTRATOR, false, &HandleShipyardFinish,   "", NULL },
                 { "missions",   SEC_ADMINISTRATOR, false, &HandleShipyardMissions, "", NULL },
                 { "open",       SEC_ADMINISTRATOR, false, &HandleShipyardInfo,     "", NULL },
+                { "upgrade",    SEC_ADMINISTRATOR, false, &HandleShipyardUpgrade,  "", NULL },
+                { "spawn",      SEC_ADMINISTRATOR, false, &HandleShipyardSpawn,    "", NULL },
                 { NULL,         0,                 false, NULL,                    "", NULL }
             };
 
@@ -1157,6 +1165,189 @@ class garrison_commandscript: public CommandScript
 
             l_TargetPlayer->GetGarrison()->UpdateShipMissionDistribution(true);
             return HandleShipyardInfo(p_Handler, "");
+        }
+
+        /// .shipyard upgrade - next shipyard level for free (only if the client data has one, see the startup log)
+        static bool HandleShipyardUpgrade(ChatHandler* p_Handler, char const* /*p_Args*/)
+        {
+            Player* l_TargetPlayer = GetShipyardCommandTarget(p_Handler);
+
+            if (!l_TargetPlayer)
+                return false;
+
+            MS::Garrison::Manager* l_Garrison = l_TargetPlayer->GetGarrison();
+
+            if (!l_Garrison->GetNextShipyardLevelEntry() || !l_Garrison->UpgradeShipyard(true))
+            {
+                p_Handler->PSendSysMessage("Shipyard not upgraded: %s.", l_Garrison->HasShipyard() ? "no higher shipyard level in the client data (GarrBuilding type 9)" : "there is no shipyard");
+                p_Handler->SetSentErrorMessage(true);
+                return false;
+            }
+
+            p_Handler->PSendSysMessage("Shipyard upgraded to level %u.", l_Garrison->GetShipyardLevel());
+            return true;
+        }
+
+        /// .shipyard spawn [all|table|foreman] [force] - place the Fleet Command Table and/or the shipyard foreman of
+        /// the shipyard you stand in, at your position. Saved in the world DB, so every shipyard of that faction gets them.
+        static bool HandleShipyardSpawn(ChatHandler* p_Handler, char const* p_Args)
+        {
+            Player* l_Player = p_Handler->GetSession() ? p_Handler->GetSession()->GetPlayer() : nullptr;
+
+            if (!l_Player || !l_Player->IsInWorld())
+                return false;
+
+            uint32 l_MapID = l_Player->GetMapId();
+            uint32 l_ForemanEntry = 0;
+
+            if (l_MapID == MS::Garrison::ShipyardMapId::Alliance)
+                l_ForemanEntry = MS::Garrison::ShipyardNPCs::ForemanAlliance;
+            else if (l_MapID == MS::Garrison::ShipyardMapId::Horde)
+                l_ForemanEntry = MS::Garrison::ShipyardNPCs::ForemanHorde;
+            else
+            {
+                p_Handler->PSendSysMessage("Stand in a shipyard first (map %u Alliance / %u Horde, you are in map %u): build it with .shipyard create, then walk to its docks.",
+                    uint32(MS::Garrison::ShipyardMapId::Alliance), uint32(MS::Garrison::ShipyardMapId::Horde), l_MapID);
+                p_Handler->SetSentErrorMessage(true);
+                return false;
+            }
+
+            std::string l_What = "all";
+            bool l_Force = false;
+
+            if (p_Args && *p_Args)
+            {
+                std::istringstream l_Stream(p_Args);
+                std::string l_Word;
+
+                while (l_Stream >> l_Word)
+                {
+                    if (l_Word == "force")
+                        l_Force = true;
+                    else
+                        l_What = l_Word;
+                }
+            }
+
+            bool l_SpawnTable   = l_What == "all" || l_What == "table";
+            bool l_SpawnForeman = l_What == "all" || l_What == "foreman";
+
+            if (!l_SpawnTable && !l_SpawnForeman)
+            {
+                p_Handler->SendSysMessage("Syntax: .shipyard spawn [all|table|foreman] [force]");
+                p_Handler->SetSentErrorMessage(true);
+                return false;
+            }
+
+            std::vector<std::pair<uint32, Position>> l_Spawns;
+            Position l_Here;
+            l_Player->GetPosition(&l_Here);
+
+            if (l_SpawnTable)
+                l_Spawns.push_back(std::make_pair(uint32(MS::Garrison::ShipyardNPCs::FleetCommandTable), l_Here));
+
+            if (l_SpawnForeman)
+            {
+                Position l_Pos = l_Here;
+
+                /// Next to the table, 3 yards on the right
+                if (l_SpawnTable)
+                {
+                    float l_Angle = l_Here.GetOrientation() - float(M_PI) / 2.0f;
+                    l_Pos.m_positionX += 3.0f * std::cos(l_Angle);
+                    l_Pos.m_positionY += 3.0f * std::sin(l_Angle);
+
+                    float l_Ground = l_Player->GetMap()->GetHeight(l_Player->GetPhaseMask(), l_Pos.m_positionX, l_Pos.m_positionY, l_Pos.m_positionZ + 2.0f);
+
+                    if (l_Ground > INVALID_HEIGHT && std::fabs(l_Ground - l_Pos.m_positionZ) < 5.0f)
+                        l_Pos.m_positionZ = l_Ground;
+                }
+
+                l_Spawns.push_back(std::make_pair(l_ForemanEntry, l_Pos));
+            }
+
+            /// Already placed: ask for "force" so a second copy is not added by mistake
+            if (!l_Force)
+            {
+                for (auto const& l_Spawn : l_Spawns)
+                {
+                    Creature* l_Existing = l_Player->FindNearestCreature(l_Spawn.first, 500.0f);
+
+                    if (l_Existing && l_Existing->GetDBTableGUIDLow())
+                    {
+                        p_Handler->PSendSysMessage("Creature %u is already spawned in this shipyard (guid %u, %.1f yards away). Remove it with .npc delete or add \"force\".",
+                            l_Spawn.first, l_Existing->GetDBTableGUIDLow(), l_Player->GetDistance(l_Existing));
+                        p_Handler->SetSentErrorMessage(true);
+                        return false;
+                    }
+                }
+            }
+
+            uint64 l_PlayerGuid = l_Player->GetGUID();
+            PreparedStatement* l_Statement = WorldDatabase.GetPreparedStatement(WORLD_SEL_MAX_CREATURE_GUID);
+
+            AsyncQuery(WorldDatabase, l_Statement, [l_Spawns, l_PlayerGuid](PreparedQueryResult p_Result) -> void
+            {
+                if (!p_Result)
+                    return;
+
+                Player* l_Player = sObjectAccessor->FindPlayer(l_PlayerGuid);
+
+                if (!l_Player || !l_Player->IsInWorld())
+                    return;
+
+                uint32 l_NextGuid = p_Result->Fetch()[0].GetUInt32() + 1;
+                Map* l_Map = l_Player->GetMap();
+                uint32 l_PhaseMask = l_Player->GetPhaseMgr().GetPhaseMaskForSpawn();
+                ChatHandler l_Chat(l_Player->GetSession());
+
+                for (auto const& l_Spawn : l_Spawns)
+                {
+                    /// The approximate copy summoned by the shipyard site (Garrison.Shipyard.AutoSpawnNPCs) goes away
+                    std::list<Creature*> l_Summoned;
+                    l_Player->GetCreatureListWithEntryInGrid(l_Summoned, l_Spawn.first, 500.0f);
+
+                    for (Creature* l_Old : l_Summoned)
+                    {
+                        if (l_Old->isSummon() && !l_Old->GetDBTableGUIDLow())
+                            l_Old->ToTempSummon()->UnSummon();
+                    }
+
+                    Position const& l_Pos = l_Spawn.second;
+                    Creature* l_Creature = new Creature();
+
+                    if (!l_Creature->Create(l_NextGuid++, l_Map, l_PhaseMask, l_Spawn.first, 0, 0, l_Pos.GetPositionX(), l_Pos.GetPositionY(), l_Pos.GetPositionZ(), l_Pos.GetOrientation()))
+                    {
+                        delete l_Creature;
+                        l_Chat.PSendSysMessage("Creature %u could not be created (creature_template missing?).", l_Spawn.first);
+                        continue;
+                    }
+
+                    l_Creature->SaveToDB(l_Map->GetId(), (1 << l_Map->GetSpawnMode()), l_PhaseMask);
+
+                    uint32 l_DbGuid = l_Creature->GetDBTableGUIDLow();
+
+                    if (!l_Creature->LoadCreatureFromDB(l_DbGuid, l_Map))
+                    {
+                        delete l_Creature;
+                        continue;
+                    }
+
+                    sObjectMgr->AddCreatureToGrid(l_DbGuid, sObjectMgr->GetCreatureData(l_DbGuid));
+
+                    /// No more approximate summons for this faction's shipyards
+                    sGarrisonShipmentManager->AddShipyardDbSpawn(l_Map->GetId(), l_Spawn.first);
+
+                    l_Chat.PSendSysMessage("Spawned creature %u (guid %u) in map %u at %.2f %.2f %.2f %.3f.", l_Spawn.first, l_DbGuid, l_Map->GetId(),
+                        l_Pos.GetPositionX(), l_Pos.GetPositionY(), l_Pos.GetPositionZ(), l_Pos.GetOrientation());
+
+                    TC_LOG_INFO("server.worldserver", "Garrison shipyard spawn: creature %u guid %u map %u spawnMask %u phaseMask %u position %.4f %.4f %.4f %.4f",
+                        l_Spawn.first, l_DbGuid, l_Map->GetId(), uint32(1 << l_Map->GetSpawnMode()), l_PhaseMask,
+                        l_Pos.GetPositionX(), l_Pos.GetPositionY(), l_Pos.GetPositionZ(), l_Pos.GetOrientation());
+                }
+            });
+
+            return true;
         }
 };
 

@@ -345,7 +345,62 @@ namespace MS { namespace Garrison
                 ++l_ShipFollowers;
         }
 
+        LoadShipyardDbSpawns();
+
         TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u naval missions and %u ship followers in the DB2 files", l_NavalMissions, l_ShipFollowers);
+
+        /// Shipyard levels known by the client data (a level 2 row enables the upgrade at the shipyard foreman)
+        for (uint32 l_I = 0; l_I < sGarrBuildingStore.GetNumRows(); ++l_I)
+        {
+            GarrBuildingEntry const* l_Building = sGarrBuildingStore.LookupEntry(l_I);
+
+            if (!l_Building || l_Building->Type != Globals::ShipyardBuildingType)
+                continue;
+
+            TC_LOG_INFO("server.loading", ">> Garrison shipyard: building %u level %u, cost %u gold + %u of currency %u, bonus %u",
+                l_Building->ID, l_Building->Level, l_Building->CostMoney, l_Building->CostCurrencyAmount, l_Building->CostCurrencyID, l_Building->BonusAmount);
+        }
+    }
+
+    /// Creatures the world DB spawns in the shipyard maps
+    void ShipmentManager::LoadShipyardDbSpawns()
+    {
+        std::lock_guard<std::mutex> l_Guard(m_ShipyardDbSpawnsLock);
+        m_ShipyardDbSpawns.clear();
+
+        QueryResult l_Result = WorldDatabase.PQuery("SELECT DISTINCT `id`, `map` FROM `creature` WHERE `map` IN (%u, %u)",
+            uint32(ShipyardMapId::Alliance), uint32(ShipyardMapId::Horde));
+
+        if (l_Result)
+        {
+            do
+            {
+                Field* l_Fields = l_Result->Fetch();
+                m_ShipyardDbSpawns.insert(std::make_pair(l_Fields[1].GetUInt32(), l_Fields[0].GetUInt32()));
+            }
+            while (l_Result->NextRow());
+        }
+
+        bool l_TableA   = m_ShipyardDbSpawns.count(std::make_pair(uint32(ShipyardMapId::Alliance), uint32(ShipyardNPCs::FleetCommandTable))) != 0;
+        bool l_TableH   = m_ShipyardDbSpawns.count(std::make_pair(uint32(ShipyardMapId::Horde), uint32(ShipyardNPCs::FleetCommandTable))) != 0;
+        bool l_ForemanA = m_ShipyardDbSpawns.count(std::make_pair(uint32(ShipyardMapId::Alliance), uint32(ShipyardNPCs::ForemanAlliance))) != 0;
+        bool l_ForemanH = m_ShipyardDbSpawns.count(std::make_pair(uint32(ShipyardMapId::Horde), uint32(ShipyardNPCs::ForemanHorde))) != 0;
+
+        TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u creature entries spawned in the shipyard maps by the world DB - Fleet Command Table A %s / H %s, foreman A %s / H %s%s",
+            (uint32)m_ShipyardDbSpawns.size(), l_TableA ? "yes" : "no", l_TableH ? "yes" : "no", l_ForemanA ? "yes" : "no", l_ForemanH ? "yes" : "no",
+            (l_TableA && l_TableH && l_ForemanA && l_ForemanH) ? "" : " (missing ones are summoned at approximate positions, place them with .shipyard spawn)");
+    }
+
+    bool ShipmentManager::HasShipyardDbSpawn(uint32 p_MapID, uint32 p_Entry) const
+    {
+        std::lock_guard<std::mutex> l_Guard(m_ShipyardDbSpawnsLock);
+        return m_ShipyardDbSpawns.count(std::make_pair(p_MapID, p_Entry)) != 0;
+    }
+
+    void ShipmentManager::AddShipyardDbSpawn(uint32 p_MapID, uint32 p_Entry)
+    {
+        std::lock_guard<std::mutex> l_Guard(m_ShipyardDbSpawnsLock);
+        m_ShipyardDbSpawns.insert(std::make_pair(p_MapID, p_Entry));
     }
 
     /// Ship shipments the given faction can order

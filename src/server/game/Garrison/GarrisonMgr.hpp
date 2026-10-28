@@ -309,7 +309,8 @@ namespace MS { namespace Garrison
             bool RenameFollower(uint32 p_DatabaseID, std::string p_FollowerName);
 
             /// Removes the follower
-            bool RemoveFollower(uint32 p_DatabaseID, bool p_Force = false);
+            /// Draevor: p_Destroyed - a ship lost on a naval mission (sent to the client instead of "decommissioned")
+            bool RemoveFollower(uint32 p_DatabaseID, bool p_Force = false, bool p_Destroyed = false);
 
             /// Gets the follower count of specified type
             uint32 GetTotalFollowerCount(uint32 p_Type);
@@ -401,6 +402,13 @@ namespace MS { namespace Garrison
             void UpdateShipMissionDistribution(bool p_Force = false);
             /// Draevor: can this naval mission be offered
             bool EvaluateShipMissionConditions(GarrMissionEntry const* p_Entry, uint32 p_ShipCount);
+            /// Draevor: GarrBuilding row of the next shipyard level (same building type, level + 1), nullptr if the
+            /// client data has none or there is no shipyard yet
+            GarrBuildingEntry const* GetNextShipyardLevelEntry() const;
+            /// Draevor: can the owner pay the next shipyard level. p_Reason gets the missing part when it returns false
+            bool CanUpgradeShipyard(std::string* p_Reason = nullptr) const;
+            /// Draevor: upgrade the shipyard to the next level. p_Triggered: free (GM command)
+            bool UpgradeShipyard(bool p_Triggered = false);
 
             /// Update plot gameobject
             void UpdatePlot(uint32 p_PlotInstanceID);
@@ -438,6 +446,9 @@ namespace MS { namespace Garrison
             void UpdateWorkOrders();
             /// Draevor: deliver finished ships (work orders on the shipyard plot)
             void UpdateShipyardWorkOrders();
+            /// Draevor: remove the ships lost on failed naval missions (Garrison.Shipyard.ShipLossChance), a few
+            /// seconds after the mission result so the mission complete dialog is not disturbed
+            void UpdatePendingShipLosses();
 
         private:
             Player*     m_Owner;            ///< Garrison owner
@@ -454,6 +465,7 @@ namespace MS { namespace Garrison
             uint32      m_CacheLastTokenAmount;
             bool        m_CanRecruitFollower;
             uint32      m_SelectedShipShipmentID;   ///< Draevor: see GetSelectedShipShipment
+            std::vector<std::pair<uint32, uint32>> m_PendingShipLosses;   ///< Draevor: follower DB ID, removal time
 
             std::vector<GarrisonPlotInstanceInfoLocation>   m_Plots;
             std::vector<GarrisonMission>                    m_Missions;

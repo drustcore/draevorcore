@@ -77,6 +77,15 @@ namespace MS { namespace Garrison { namespace Sites
         /// Achievement "Even More Plots" alliance side
         if (p_Owner->GetTeamId() == TEAM_ALLIANCE && !p_Owner->GetAchievementMgr().HasAchieved(9101))
             p_Owner->GetAchievementMgr().CompletedAchievement(sAchievementStore.LookupEntry(9101), nullptr);
+
+        /// Draevor: Fleet Command Table + Rolosh Wavechaser, if the world DB has no spawn of them. Approximate positions:
+        /// the beach of the shipyard area 7765 where the zone intro NPCs stand (Khadgar / Drek'Thar spots)
+        Position l_TablePos;
+        l_TablePos.Relocate(5537.75f, 5008.98f, 12.93f, 5.149f);
+        Position l_ForemanPos;
+        l_ForemanPos.Relocate(5542.63f, 5010.85f, 13.14f, 5.149f);
+
+        SummonMissingShipyardNPCs(p_Owner, l_TablePos, ShipyardNPCs::ForemanHorde, l_ForemanPos);
     }
 
     //////////////////////////////////////////////////////////////////////////

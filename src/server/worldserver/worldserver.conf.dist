@@ -3373,6 +3373,27 @@ PTR.Helper.RewardCooldown    = 3600
 #                     0 - Disabled (only spells 185915 / 186007 create the shipyard)
 
 Garrison.Shipyard.AutoUnlock = 1
+
+#
+#    Garrison.Shipyard.AutoSpawnNPCs
+#        Description: The world database has no spawns for the shipyard maps (1473 Alliance, 1474 Horde).
+#                      When the owner enters his shipyard, summon the Fleet Command Table (94399) and the
+#                      shipyard foreman (93822 / 94789) at approximate positions, unless the world DB spawns
+#                      them. Place them exactly with ".shipyard spawn" (saved in the world DB), which also
+#                      stops these summons for that faction.
+#        Default:     1 - Enabled
+#                     0 - Disabled
+
+Garrison.Shipyard.AutoSpawnNPCs = 1
+
+#
+#    Garrison.Shipyard.ShipLossChance
+#        Description: Chance (0-100) for each ship of a FAILED naval mission to be lost (removed, the
+#                      client shows it as destroyed). On retail ships could be lost on failed missions.
+#        Default:     0 - Ships are never lost
+#                     15 - Example value, 15% per ship
+
+Garrison.Shipyard.ShipLossChance = 0
 ###################################################################################################
 
 ###################################################################################################

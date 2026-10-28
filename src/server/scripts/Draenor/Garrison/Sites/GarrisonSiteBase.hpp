@@ -60,6 +60,16 @@ namespace MS { namespace Garrison { namespace Sites
             virtual void OnOwnerLevelChange(uint32 p_Level) override;
 
         protected:
+            /// Draevor: summon the Fleet Command Table and the shipyard foreman of a shipyard site when the world DB
+            /// has no spawn of them (Garrison.Shipyard.AutoSpawnNPCs). The positions are approximate (no spawn data
+            /// exists for the shipyard maps), .shipyard spawn saves exact ones and stops the summons.
+            /// @p_Owner        : Garrison owner
+            /// @p_TablePos     : Fleet Command Table position
+            /// @p_ForemanEntry : Shipyard foreman of the faction
+            /// @p_ForemanPos   : Foreman position
+            void SummonMissingShipyardNPCs(Player* p_Owner, Position const& p_TablePos, uint32 p_ForemanEntry, Position const& p_ForemanPos);
+
+        protected:
             uint64                      m_OwnerGUID;    ///< Garrison owner GUID
             std::set<uint64>            m_Players;      ///< Players in garrison
             std::map<uint32, uint32>    m_Data32;       ///< Instance Data

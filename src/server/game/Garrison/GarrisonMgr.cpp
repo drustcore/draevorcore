@@ -15,6 +15,7 @@
 #include "ObjectAccessor.h"
 #include "CreatureAI.h"
 #include "DisableMgr.h"
+#include "Chat.h"
 
 namespace MS {
 	namespace Garrison
@@ -707,6 +708,8 @@ namespace MS {
 			UpdateWorkOrders();
 			/// Draevor: finished ships
 			UpdateShipyardWorkOrders();
+			/// Draevor: ships lost on failed naval missions
+			UpdatePendingShipLosses();
 		}
 
 		//////////////////////////////////////////////////////////////////////////
@@ -1667,6 +1670,10 @@ namespace MS {
 				///}
 			}
 
+			/// Draevor: ships of a failed naval mission may be lost (Garrison.Shipyard.ShipLossChance, 0 = never)
+			uint32 l_ShipLossChance = sWorld->getIntConfig(CONFIG_GARRISON_SHIPYARD_SHIP_LOSS_CHANCE);
+			bool l_NavalMission = l_MissionTemplate && l_MissionTemplate->FollowerType == FollowerType::Ship;
+
 			/// Unassign follower to the mission
 			for (uint32 l_I = 0; l_I < m_Followers.size(); ++l_I)
 			{
@@ -1674,6 +1681,9 @@ namespace MS {
 				{
 					m_Followers[l_I].CurrentMissionID = 0;
 					m_Followers[l_I].SendFollowerUpdate(m_Owner);
+
+					if (!l_Succeeded && l_NavalMission && l_ShipLossChance && m_Followers[l_I].IsShip() && roll_chance_i(l_ShipLossChance))
+						m_PendingShipLosses.push_back(std::make_pair(m_Followers[l_I].DatabaseID, uint32(time(nullptr)) + 15));
 				}
 			}
 		}
@@ -5011,7 +5021,7 @@ namespace MS {
 			return true;
 		}
 
-		bool Manager::RemoveFollower(uint32 p_DatabaseID, bool p_Force /* = false */)
+		bool Manager::RemoveFollower(uint32 p_DatabaseID, bool p_Force /* = false */, bool p_Destroyed /* = false */)
 		{
 			auto l_Itr = std::find_if(m_Followers.begin(), m_Followers.end(), [p_DatabaseID](GarrisonFollower l_Follower) -> bool
 			{
@@ -5029,10 +5039,11 @@ namespace MS {
 			if (!p_Force && l_Itr->IsNPC())
 				return false;
 
+			/// 6.2.3 SMSG_GARRISON_REMOVE_FOLLOWER_RESULT: FollowerDBID, Result, Destroyed
 			WorldPacket l_Data(SMSG_GARRISON_FOLLOWER_DELETE_NOTIFY, 8 + 4 + 4);
 			l_Data << uint64(p_DatabaseID);
 			l_Data << uint32(PurchaseBuildingResults::Ok);  ///< Guessed
-			l_Data << uint32(PurchaseBuildingResults::Ok);  ///< Guessed only checked if NPC is a ship -- GARRISON_SHIP_DECOMMISSION_SUCCEEDED
+			l_Data << uint32(p_Destroyed ? 1 : 0);          ///< Draevor: Destroyed (ship lost on a mission), 0 = decommissioned
 			SendPacketToOwner(&l_Data);
 
 			PreparedStatement* l_Stmt = CharacterDatabase.GetPreparedStatement(CHAR_DEL_GARRISON_FOLLOWER);
@@ -5789,6 +5800,146 @@ namespace MS {
 			uint32 l_Used = GetShipCount() + GetShipsUnderConstructionCount();
 
 			return l_Cap > l_Used ? l_Cap - l_Used : 0;
+		}
+
+		/// GarrBuilding row of the next shipyard level
+		GarrBuildingEntry const* Manager::GetNextShipyardLevelEntry() const
+		{
+			uint32 l_Level = GetShipyardLevel();
+
+			if (!l_Level)
+				return nullptr;
+
+			for (uint32 l_I = 0; l_I < sGarrBuildingStore.GetNumRows(); ++l_I)
+			{
+				GarrBuildingEntry const* l_Entry = sGarrBuildingStore.LookupEntry(l_I);
+
+				if (l_Entry && l_Entry->Type == Globals::ShipyardBuildingType && l_Entry->Level == l_Level + 1)
+					return l_Entry;
+			}
+
+			return nullptr;
+		}
+
+		/// Can the owner pay the next shipyard level
+		bool Manager::CanUpgradeShipyard(std::string* p_Reason) const
+		{
+			GarrBuildingEntry const* l_Next = GetNextShipyardLevelEntry();
+
+			if (!m_Owner || !l_Next)
+			{
+				if (p_Reason)
+					*p_Reason = HasShipyard() ? "the shipyard is at its highest level" : "there is no shipyard";
+				return false;
+			}
+
+			if (l_Next->CostCurrencyID && l_Next->CostCurrencyAmount && !m_Owner->HasCurrency(l_Next->CostCurrencyID, l_Next->CostCurrencyAmount))
+			{
+				if (p_Reason)
+					*p_Reason = "not enough " + std::string(l_Next->CostCurrencyID == Globals::CurrencyID ? "garrison resources" : "currency")
+						+ " (" + std::to_string(l_Next->CostCurrencyAmount) + " needed)";
+				return false;
+			}
+
+			if (l_Next->CostMoney && !m_Owner->HasEnoughMoney(uint64(l_Next->CostMoney) * GOLD))
+			{
+				if (p_Reason)
+					*p_Reason = "not enough gold (" + std::to_string(l_Next->CostMoney) + " needed)";
+				return false;
+			}
+
+			return true;
+		}
+
+		/// Upgrade the shipyard to the next level
+		bool Manager::UpgradeShipyard(bool p_Triggered)
+		{
+			GarrBuildingEntry const* l_Next = GetNextShipyardLevelEntry();
+
+			if (!l_Next || (!p_Triggered && !CanUpgradeShipyard()))
+				return false;
+
+			uint32 l_OldLevel = GetShipyardLevel();
+
+			/// Paid here, the building itself is placed triggered: a shipyard is always active at once and the plot
+			/// stays where it is (no SMSG_GARRISON_PLOT_REMOVED)
+			if (!p_Triggered)
+			{
+				if (l_Next->CostCurrencyID && l_Next->CostCurrencyAmount)
+					m_Owner->ModifyCurrency(l_Next->CostCurrencyID, -(int32)l_Next->CostCurrencyAmount);
+
+				if (l_Next->CostMoney)
+					m_Owner->ModifyMoney(-(int64)(uint64(l_Next->CostMoney) * GOLD));
+			}
+
+			MS::Garrison::GarrisonBuilding l_Building = PurchaseBuilding(l_Next->ID, Globals::ShipyardPlotID, true);
+
+			if (!l_Building.BuildingID)
+				return false;
+
+			WorldPacket l_Data(SMSG_GARRISON_PLACE_BUILDING_RESULT, 26);
+			l_Data << uint32(PurchaseBuildingResults::Ok);
+			l_Data << uint32(l_Building.PlotInstanceID);
+			l_Data << uint32(l_Building.BuildingID);
+			l_Data << uint32(l_Building.TimeBuiltStart);
+			l_Data << uint32(l_Building.SpecID);
+			l_Data << uint32(l_Building.TimeBuiltEnd);
+			l_Data.WriteBit(l_Building.Active);
+			l_Data.FlushBits();
+
+			l_Data.WriteBit(true);                      ///< Unk bit
+			l_Data.FlushBits();
+
+			SendPacketToOwner(&l_Data);
+
+			/// A bigger shipyard docks more ships (GarrBuilding BonusAmount) and offers more naval missions
+			UpdateShipMissionDistribution(true);
+
+			TC_LOG_INFO("server.worldserver", "Garrison: shipyard of %s (guid %u) upgraded from level %u to %u (building %u)",
+				m_Owner->GetName(), m_Owner->GetGUIDLow(), l_OldLevel, l_Next->Level, l_Next->ID);
+
+			return true;
+		}
+
+		/// Remove the ships lost on failed naval missions
+		void Manager::UpdatePendingShipLosses()
+		{
+			if (m_PendingShipLosses.empty())
+				return;
+
+			uint32 l_Now = time(nullptr);
+			std::vector<uint32> l_Lost;
+
+			for (auto l_It = m_PendingShipLosses.begin(); l_It != m_PendingShipLosses.end();)
+			{
+				if (l_It->second > l_Now)
+				{
+					++l_It;
+					continue;
+				}
+
+				l_Lost.push_back(l_It->first);
+				l_It = m_PendingShipLosses.erase(l_It);
+			}
+
+			for (uint32 l_DatabaseID : l_Lost)
+			{
+				GarrisonFollower* l_Follower = GetFollowerWithDatabaseID(l_DatabaseID);
+
+				/// Sent on another mission meanwhile (RemoveFollower refuses it): the ship got away
+				if (!l_Follower || !l_Follower->IsShip() || l_Follower->CurrentMissionID)
+					continue;
+
+				std::string l_Name = l_Follower->ShipName;
+
+				if (RemoveFollower(l_DatabaseID, true, true))
+				{
+					if (!l_Name.empty())
+						ChatHandler(m_Owner->GetSession()).PSendSysMessage("Your ship %s was lost on a failed naval mission.", l_Name.c_str());
+					else
+						ChatHandler(m_Owner->GetSession()).SendSysMessage("One of your ships was lost on a failed naval mission.");
+				}
+			}
 		}
 
 		/// Can this naval mission be offered

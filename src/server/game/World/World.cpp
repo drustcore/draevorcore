@@ -1482,6 +1482,8 @@ void World::LoadConfigSettings(bool reload)
 
     /// Draevor: garrison shipyard
     m_bool_configs[CONFIG_GARRISON_SHIPYARD_AUTO_UNLOCK] = sConfigMgr->GetBoolDefault("Garrison.Shipyard.AutoUnlock", true);
+    m_bool_configs[CONFIG_GARRISON_SHIPYARD_AUTO_SPAWN_NPCS] = sConfigMgr->GetBoolDefault("Garrison.Shipyard.AutoSpawnNPCs", true);
+    m_int_configs[CONFIG_GARRISON_SHIPYARD_SHIP_LOSS_CHANCE] = uint32(std::max<int32>(0, std::min<int32>(100, sConfigMgr->GetIntDefault("Garrison.Shipyard.ShipLossChance", 0))));
 
     std::string fn_analogsfile = sConfigMgr->GetStringDefault("LexicsCutterAnalogsFile", "letter_analogs.txt");
     std::string fn_wordsfile = sConfigMgr->GetStringDefault("LexicsCutterWordsFile", "innormative_words.txt");
