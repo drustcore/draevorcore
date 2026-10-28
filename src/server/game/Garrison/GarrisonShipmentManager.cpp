@@ -288,6 +288,26 @@ namespace MS { namespace Garrison
         }
 
         TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u ship shipments usable out of %u in shipyard containers", (uint32)m_ShipShipments.size(), l_ContainerCount);
+
+        uint32 l_NavalMissions = 0;
+        for (uint32 l_I = 0; l_I < sGarrMissionStore.GetNumRows(); ++l_I)
+        {
+            GarrMissionEntry const* l_Mission = sGarrMissionStore.LookupEntry(l_I);
+
+            if (l_Mission && l_Mission->FollowerType == FollowerType::Ship)
+                ++l_NavalMissions;
+        }
+
+        uint32 l_ShipFollowers = 0;
+        for (uint32 l_I = 0; l_I < sGarrFollowerStore.GetNumRows(); ++l_I)
+        {
+            GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_I);
+
+            if (l_Follower && l_Follower->Type == FollowerType::Ship)
+                ++l_ShipFollowers;
+        }
+
+        TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u naval missions and %u ship followers in the DB2 files", l_NavalMissions, l_ShipFollowers);
     }
 
     /// Ship shipments the given faction can order
@@ -299,7 +319,13 @@ namespace MS { namespace Garrison
         {
             GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_Ship.FollowerID);
 
-            if (!l_Follower || p_FactionIndex >= FactionIndex::Max || !l_Follower->CreatureID[p_FactionIndex])
+            if (!l_Follower || p_FactionIndex >= FactionIndex::Max)
+                continue;
+
+            /// A ship with a creature for one faction only belongs to that faction; one with none is for both
+            bool l_HasAnyCreature = l_Follower->CreatureID[FactionIndex::Horde] || l_Follower->CreatureID[FactionIndex::Alliance];
+
+            if (l_HasAnyCreature && !l_Follower->CreatureID[p_FactionIndex])
                 continue;
 
             /// Same ship listed twice (several shipments for one follower): keep the first one
