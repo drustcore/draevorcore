@@ -61,7 +61,9 @@ namespace MS { namespace Garrison
             FleetCommandTable       = 94399,    ///< Opens the shipyard (naval) mission UI
             FleetCommandTableAlt    = 94398,    ///< Same model, no flags in the DB; handled the same way
             ForemanAlliance         = 93822,    ///< Merreck Vonder <Shipyard Foreman> - builds ships
-            ForemanHorde            = 94789     ///< Rolosh Wavechaser <Shipyard Foreman> - builds ships
+            ForemanHorde            = 94789,    ///< Rolosh Wavechaser <Shipyard Foreman> - builds ships
+            ShipwrightAlliance      = 95002,    ///< Yanas Seastrike <Shipwright> ("Start construction on our first destroyer")
+            ShipwrightIronHorde     = 94429     ///< Solog Roark <The Iron Shipwright>, shipyard quest NPC
         };
 
         inline bool IsFleetCommandTable(uint32 p_Entry)
@@ -71,7 +73,7 @@ namespace MS { namespace Garrison
 
         inline bool IsShipyardForeman(uint32 p_Entry)
         {
-            return p_Entry == ForemanAlliance || p_Entry == ForemanHorde;
+            return p_Entry == ForemanAlliance || p_Entry == ForemanHorde || p_Entry == ShipwrightAlliance || p_Entry == ShipwrightIronHorde;
         }
     }
 

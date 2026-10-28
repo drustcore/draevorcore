@@ -4,9 +4,10 @@
 -- 1. Fleet Command Table (94399): script npc_FleetCommandTable (now handles gossip hello/select and opens the
 --    naval mission UI), gossip menu 18536 with its single option (icon 27), mission NPC flag (npcflag2 64) and
 --    unit_flags 768 (immune to PC/NPC; the old value was a copy of type_flags).
--- 2. Shipyard foremen - Merreck Vonder (93822, Alliance) and Rolosh Wavechaser (94789, Horde): gossip +
---    shipment crafter flags and script npc_ShipyardForeman_Garr, which lists the ships to build and opens the
---    work order UI. Level 100 (they were level 1).
+-- 2. Ship builders - Merreck Vonder <Shipyard Foreman> (93822, Alliance), Rolosh Wavechaser <Shipyard Foreman>
+--    (94789, Horde), Yanas Seastrike <Shipwright> (95002, Alliance) and Solog Roark <The Iron Shipwright> (94429):
+--    gossip + shipment crafter flags and script npc_ShipyardForeman_Garr, which lists the ships to build and opens
+--    the work order UI. Level 100 (they were level 1). Any of them can be spawned as the ship builder.
 --
 -- Spawns are NOT part of this file: no source available here has positions for the shipyard maps 1473
 -- (Alliance) / 1474 (Horde). Place them in game, see tools/garrison_audit/shipyard_2026_10_28/SHIPYARD.md.
@@ -30,4 +31,4 @@ INSERT INTO `gossip_menu_option`
 UPDATE `creature_template`
    SET `npcflag` = (`npcflag` | 1 | 2), `npcflag2` = 32,
        `minlevel` = 100, `maxlevel` = 100, `ScriptName` = 'npc_ShipyardForeman_Garr'
- WHERE `entry` IN (93822, 94789);
+ WHERE `entry` IN (93822, 94789, 95002, 94429);

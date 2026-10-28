@@ -15,4 +15,4 @@ UPDATE `creature_template`
 
 UPDATE `creature_template`
    SET `npcflag` = 2, `npcflag2` = 0, `minlevel` = 1, `maxlevel` = 1, `ScriptName` = ''
- WHERE `entry` IN (93822, 94789);
+ WHERE `entry` IN (93822, 94789, 95002, 94429);
