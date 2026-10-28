@@ -144,3 +144,4 @@ file in the repo. Optional, by hand: the naval vendors (no items yet) `.npc add 
 - `0654c41` Shipyard: ships without creature IDs count for both factions; log naval mission / ship counts at startup
 - `d0a7825` Garrison workshop: the daily invention pick now filters yesterday's invention and the other faction's vehicle
 - `5c9cc57` Shipyard: also accept the known ship shipment containers (103-121), ordinary shipments first
+- `c85858a` Garrison shipyard: NPC summons, .shipyard spawn/upgrade, shipyard level 2, optional ship loss
