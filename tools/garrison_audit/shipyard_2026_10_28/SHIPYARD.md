@@ -21,6 +21,10 @@ and the older Firestorm dump (`drustcore/WodCore-Reforged` `sql/base`).
 | Barracks 2/3, Sanctum 2/3, Gearworks 2/3, Menagerie 2/3 | `garrison_plot_content` has rows only for their level 1 (-26, -159, -162; none at all for the Menagerie), so after an upgrade the building had no NPC (Gearworks 2 already lost its workshop NPC). | `UpdatePlot`: an active building with no content rows uses the rows of the highest lower level of the same type. The NPC AI still gets the real building ID (level-specific code keeps working). Positions are the level 1 ones, so an NPC may stand a bit off on the bigger level 2/3 model; proper rows for the higher level can be added with `.garrison plot add` later (they take precedence). | `GarrisonMgr.cpp` |
 | Menagerie | Prebuilt level 1 (plot 81) could never become active (no Finalize object, see the 2026-09-25 report), and was hidden from the client unless Battle Pet Roundup / Scrappin' was rewarded — both need Mark of Pet Mastery (116378) that nothing gives; Battle Pet Roundup has no quest giver. | Condition is now level 98 only; on entering the garrison the level 1 building is activated (like Mine / Herb Garden / Fishing Shack). Levels 2/3 are built at the architect and finalized with the normal Finalize object. | `GarrisonBuildingManager.hpp/.cpp`, `GarrisonSiteBase.cpp` |
 
+Also fixed: the Gnomish Gearworks / Goblin Workshop daily invention pick never filtered anything (the loop skipped
+every element), so the previous day's invention and the other faction's vehicle prototype (Mechano-Hog / Mekgineer's
+Chopper) could come up; it now filters both (`Manager::ResetGarrisonWorkshopData`).
+
 Not done: Barracks bodyguards (not implemented in the core at all), Menagerie pet tamer content (no data), Barracks
 level 3 already gives +5 active followers.
 

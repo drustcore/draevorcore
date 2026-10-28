@@ -6162,23 +6162,22 @@ namespace MS {
 					l_Inventions.push_back(l_Value);
 			}
 
+			/// Draevor: the old loop skipped every element (each one is of course found in the list), so yesterday's
+			/// invention and the other faction's vehicle prototype were never removed; it could also step past end()
 			for (std::vector<uint32>::iterator l_Itr = l_Inventions.begin(); l_Itr != l_Inventions.end();)
 			{
-				if (std::find(l_Inventions.begin(), l_Inventions.end(), *l_Itr) != l_Inventions.end())
-				{
+				bool l_Remove = *l_Itr == l_Worldstate
+					|| (p_Player->GetTeamId() == TEAM_ALLIANCE && *l_Itr == GobPrototypeMechanoHog)
+					|| (p_Player->GetTeamId() == TEAM_HORDE && *l_Itr == GobPrototypeMekgineersChopper);
+
+				if (l_Remove)
+					l_Itr = l_Inventions.erase(l_Itr);
+				else
 					++l_Itr;
-					continue;
-				}
-
-				if (*l_Itr == l_Worldstate)
-					l_Itr = l_Inventions.erase(l_Itr);
-
-				if (p_Player->GetTeamId() == TEAM_ALLIANCE && *l_Itr == GobPrototypeMechanoHog)
-					l_Itr = l_Inventions.erase(l_Itr);
-
-				if (p_Player->GetTeamId() == TEAM_HORDE && *l_Itr == GobPrototypeMekgineersChopper)
-					l_Itr = l_Inventions.erase(l_Itr);
 			}
+
+			if (l_Inventions.empty())
+				return;
 
 			uint32 l_Entry = l_Inventions[urand(0, l_Inventions.size() - 1)];
 
