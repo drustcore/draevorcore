@@ -988,8 +988,7 @@ namespace MS {
 			if (!p_Player->GetGarrison() || !p_Player->GetGarrison()->HasShipyard())
 				return true;
 
-			/// Draevor: open the shipyard (follower type 2) mission UI, then bind the table for the mission opcodes
-			p_Player->GetSession()->SendGarrisonOpenMissionNpc(p_Creature->GetGUID());
+			/// Draevor: SMSG 0x159A (guid + follower type 2) opens the shipyard mission UI, see GarrisonHandler.cpp
 			p_Player->GetSession()->SendGarrisonSetMissionNpc(p_Creature->GetGUID());
 			return true;
 		}
@@ -1048,9 +1047,12 @@ namespace MS {
 			/// Remembered for CMSG_GET_SHIPMENT_INFO / CMSG_CREATE_SHIPMENT (GarrisonHandler.cpp)
 			l_Garrison->SetSelectedShipShipment(l_Ships[l_Index].ShipmentID);
 
+			/// WowPacketParser 6.x: NpcGUID + CharShipmentContainerID (each ship type has its own container)
+			CharShipmentEntry const* l_Shipment = sCharShipmentStore.LookupEntry(l_Ships[l_Index].ShipmentID);
+
 			WorldPacket l_Data(SMSG_OPEN_SHIPMENT_NPCFROM_GOSSIP);
 			l_Data.appendPackGUID(p_Creature->GetGUID());
-			l_Data << uint32(l_Ships[l_Index].ShipmentID);
+			l_Data << uint32(l_Shipment ? l_Shipment->ShipmentContainerID : l_Ships[l_Index].ShipmentID);
 			p_Player->SendDirectMessage(&l_Data);
 			return true;
 		}

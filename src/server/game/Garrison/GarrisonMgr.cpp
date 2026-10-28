@@ -1187,7 +1187,8 @@ namespace MS {
 			l_AddMissionResult << uint32(0);   ///< Mission duration
 			l_AddMissionResult << uint32(l_Mission.State);
 
-			l_AddMissionResult.WriteBit(false);
+			/// Draevor: CanStartMission, true for naval missions (see HandleGetGarrisonInfoOpcode)
+			l_AddMissionResult.WriteBit(l_MissionEntry->FollowerType == FollowerType::Ship);
 			l_AddMissionResult.FlushBits();
 
 			m_Owner->SendDirectMessage(&l_AddMissionResult);

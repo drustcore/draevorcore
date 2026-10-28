@@ -127,8 +127,13 @@ void WorldSession::HandleGetGarrisonInfoOpcode(WorldPacket& /*p_RecvData*/)
     for (uint32 l_I = 0; l_I < l_CompletedMission.size(); ++l_I)
         l_Infos << int32(l_CompletedMission[l_I].MissionID);
 
+    /// CanStartMission (6.2). Left false for follower missions as before; true for naval missions, the shipyard map
+    /// shows the missions it can not start as locked
     for (uint32 l_I = 0; l_I < l_Missions.size(); ++l_I)
-        l_Infos.WriteBit(0);
+    {
+        GarrMissionEntry const* l_MissionEntry = sGarrMissionStore.LookupEntry(l_Missions[l_I].MissionID);
+        l_Infos.WriteBit(l_MissionEntry && l_MissionEntry->FollowerType == MS::Garrison::FollowerType::Ship);
+    }
 
     l_Infos.FlushBits();
     SendPacket(&l_Infos);
@@ -270,7 +275,8 @@ void WorldSession::HandleGarrisonMissionNPCHelloOpcode(WorldPacket& p_RecvData)
             return;
         }
 
-        SendGarrisonOpenMissionNpc(l_NpcGUID);
+        /// SMSG 0x159A (named SET_MISSION_NPC here, GARRISON_OPEN_MISSION_NPC in WowPacketParser 6.2.3: guid +
+        /// follower type) is the packet that opens the mission UI of a follower type; type 2 = shipyard
         SendGarrisonSetMissionNpc(l_NpcGUID);
         return;
     }
@@ -1170,21 +1176,16 @@ void WorldSession::SendGarrisonOpenArchitect(uint64 p_CreatureGUID)
 
     SendPacket(&l_Data);
 }
-void WorldSession::SendGarrisonOpenMissionNpc(uint64 p_CreatureGUID)
+void WorldSession::SendGarrisonOpenMissionNpc(uint64 /*p_CreatureGUID*/)
 {
     MS::Garrison::Manager* l_Garrison = m_Player->GetGarrison();
 
     if (!l_Garrison)
         return;
 
-    /// Draevor: the first field is the follower type of the mission UI to open. 0 kept for the follower tables
-    /// (what was always sent), 2 (ships) for the fleet command table so the client opens the shipyard UI.
-    Creature* l_Creature = p_CreatureGUID ? sObjectAccessor->FindCreature(p_CreatureGUID) : nullptr;
-    bool l_IsShipyard = l_Creature && MS::Garrison::ShipyardNPCs::IsFleetCommandTable(l_Creature->GetEntry());
-
     WorldPacket l_Data(SMSG_GARRISON_OPEN_MISSION_NPC, 9);
 
-    l_Data << uint32(l_IsShipyard ? MS::Garrison::FollowerType::Ship : 0);
+    l_Data << uint32(0);
     l_Data << uint32(0);
     l_Data.WriteBit(false);
     l_Data.FlushBits();
