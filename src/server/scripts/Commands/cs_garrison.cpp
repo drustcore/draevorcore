@@ -84,10 +84,15 @@ class garrison_commandscript: public CommandScript
                 { NULL,              0,                  false,  NULL,                             "", NULL                  }
             };
 
+            /// Draevor: shipyard commands, on the selected player (or yourself)
             static ChatCommand shipyardCommandTable[] =
             {
-                { "open",       SEC_ADMINISTRATOR, false, &HandleShipyardOpen, NULL      }, ///< Missing field 'ChildCommands' initializer
-                { NULL,         0,                 false, NULL, "", NULL                 }
+                { "info",       SEC_ADMINISTRATOR, false, &HandleShipyardInfo,     "", NULL },
+                { "create",     SEC_ADMINISTRATOR, false, &HandleShipyardCreate,   "", NULL },
+                { "finish",     SEC_ADMINISTRATOR, false, &HandleShipyardFinish,   "", NULL },
+                { "missions",   SEC_ADMINISTRATOR, false, &HandleShipyardMissions, "", NULL },
+                { "open",       SEC_ADMINISTRATOR, false, &HandleShipyardInfo,     "", NULL },
+                { NULL,         0,                 false, NULL,                    "", NULL }
             };
 
             static ChatCommand commandTable[] =
@@ -1052,18 +1057,106 @@ class garrison_commandscript: public CommandScript
             return true;
         }
 
-        static bool HandleShipyardOpen(ChatHandler* p_Handler, char const* /*p_Args*/)
+        /// Draevor: selected player, or the GM himself, with a garrison
+        static Player* GetShipyardCommandTarget(ChatHandler* p_Handler)
         {
             Player* l_TargetPlayer = p_Handler->getSelectedPlayer();
+
+            if (!l_TargetPlayer && p_Handler->GetSession())
+                l_TargetPlayer = p_Handler->GetSession()->GetPlayer();
 
             if (!l_TargetPlayer || !l_TargetPlayer->GetGarrison())
             {
                 p_Handler->SendSysMessage(LANG_PLAYER_NOT_FOUND);
                 p_Handler->SetSentErrorMessage(true);
+                return nullptr;
+            }
+
+            return l_TargetPlayer;
+        }
+
+        /// .shipyard info - shipyard state, ships and what ships the faction can order
+        static bool HandleShipyardInfo(ChatHandler* p_Handler, char const* /*p_Args*/)
+        {
+            Player* l_TargetPlayer = GetShipyardCommandTarget(p_Handler);
+
+            if (!l_TargetPlayer)
+                return false;
+
+            MS::Garrison::Manager* l_Garrison = l_TargetPlayer->GetGarrison();
+
+            uint32 l_NavalMissions = 0;
+            for (MS::Garrison::GarrisonMission const& l_Mission : l_Garrison->GetMissions())
+            {
+                GarrMissionEntry const* l_Entry = sGarrMissionStore.LookupEntry(l_Mission.MissionID);
+
+                if (l_Entry && l_Entry->FollowerType == MS::Garrison::FollowerType::Ship)
+                    ++l_NavalMissions;
+            }
+
+            p_Handler->PSendSysMessage("Shipyard: %s (level %u, map %d), ships %u, being built %u, free docks %u, naval missions %u, oil %u",
+                l_Garrison->HasShipyard() ? "yes" : "no", l_Garrison->GetShipyardLevel(), (int32)l_Garrison->GetShipyardMapId(),
+                l_Garrison->GetShipCount(), l_Garrison->GetShipsUnderConstructionCount(), l_Garrison->GetShipyardFreeShipSlots(),
+                l_NavalMissions, l_TargetPlayer->GetCurrency(MS::Garrison::ShipyardConstants::OilCurrencyID, false));
+
+            for (MS::Garrison::ShipmentManager::ShipShipment const& l_Ship : sGarrisonShipmentManager->GetShipShipments(l_Garrison->GetGarrisonFactionIndex()))
+                p_Handler->PSendSysMessage("  ship order: shipment %u -> ship follower %u (%s)", l_Ship.ShipmentID, l_Ship.FollowerID, l_Ship.Name.c_str());
+
+            return true;
+        }
+
+        /// .shipyard create - give the shipyard (level 3 garrison needed), with the starter ships and oil
+        static bool HandleShipyardCreate(ChatHandler* p_Handler, char const* /*p_Args*/)
+        {
+            Player* l_TargetPlayer = GetShipyardCommandTarget(p_Handler);
+
+            if (!l_TargetPlayer)
+                return false;
+
+            if (!l_TargetPlayer->GetGarrison()->CreateShipyardBySpell())
+            {
+                p_Handler->SendSysMessage("Shipyard not created: it already exists or the garrison is not level 3.");
+                p_Handler->SetSentErrorMessage(true);
                 return false;
             }
 
+            p_Handler->SendSysMessage("Shipyard created.");
             return true;
+        }
+
+        /// .shipyard finish - finish every ship under construction now
+        static bool HandleShipyardFinish(ChatHandler* p_Handler, char const* /*p_Args*/)
+        {
+            Player* l_TargetPlayer = GetShipyardCommandTarget(p_Handler);
+
+            if (!l_TargetPlayer)
+                return false;
+
+            uint32 l_Count = 0;
+
+            for (MS::Garrison::GarrisonWorkOrder& l_Order : l_TargetPlayer->GetGarrison()->GetWorkOrders())
+            {
+                if (l_Order.PlotInstanceID != MS::Garrison::Globals::ShipyardPlotID)
+                    continue;
+
+                l_Order.CompleteTime = time(nullptr);
+                ++l_Count;
+            }
+
+            p_Handler->PSendSysMessage("%u ship order(s) will be delivered within a few seconds.", l_Count);
+            return true;
+        }
+
+        /// .shipyard missions - refill the naval missions now
+        static bool HandleShipyardMissions(ChatHandler* p_Handler, char const* /*p_Args*/)
+        {
+            Player* l_TargetPlayer = GetShipyardCommandTarget(p_Handler);
+
+            if (!l_TargetPlayer)
+                return false;
+
+            l_TargetPlayer->GetGarrison()->UpdateShipMissionDistribution(true);
+            return HandleShipyardInfo(p_Handler, "");
         }
 };
 

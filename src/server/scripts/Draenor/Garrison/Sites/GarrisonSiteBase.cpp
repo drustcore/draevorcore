@@ -188,6 +188,9 @@ namespace MS { namespace Garrison { namespace Sites
                     }
                 }
 
+                /// Draevor: grant the shipyard to owners that qualify (see Manager::CheckShipyardUnlock)
+                p_Player->GetGarrison()->CheckShipyardUnlock();
+
             }
         }
     }

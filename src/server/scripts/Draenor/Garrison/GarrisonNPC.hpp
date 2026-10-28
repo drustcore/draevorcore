@@ -764,6 +764,17 @@ namespace MS {
 		{
 		public:
 			npc_FleetCommandTable();
+			/// Draevor: no shipyard -> say so instead of an empty menu
+			virtual bool OnGossipHello(Player* p_Player, Creature* p_Creature) override;
+			virtual bool OnGossipSelect(Player* p_Player, Creature* p_Creature, uint32 p_Sender, uint32 p_Action) override;
+		};
+
+		/// Draevor: Shipyard Foreman - builds ships through the work order UI (93822 Merreck Vonder, 94789 Rolosh Wavechaser)
+		class npc_ShipyardForeman_Garr : public CreatureScript
+		{
+		public:
+			npc_ShipyardForeman_Garr();
+			virtual bool OnGossipHello(Player* p_Player, Creature* p_Creature) override;
 			virtual bool OnGossipSelect(Player* p_Player, Creature* p_Creature, uint32 p_Sender, uint32 p_Action) override;
 		};
 

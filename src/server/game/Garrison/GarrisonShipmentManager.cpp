@@ -14,6 +14,8 @@
 #include "DatabaseEnv.h"
 #include "ObjectMgr.h"
 #include "ObjectAccessor.h"
+#include "SpellMgr.h"
+#include "SpellInfo.h"
 
 namespace MS { namespace Garrison
 {
@@ -95,6 +97,8 @@ namespace MS { namespace Garrison
 
             m_QuestShipmentPerBuildingType[l_ContainerEntry->BuildingType] = l_Entry->ID;
         }
+
+        InitShipyard();
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -156,6 +160,168 @@ namespace MS { namespace Garrison
 
             return m_ShipmentPerBuildingType[l_BuildingType];
         }
+    }
+
+    //////////////////////////////////////////////////////////////////////////
+    /// Draevor: shipyard
+    //////////////////////////////////////////////////////////////////////////
+
+    /// Ship follower (GarrFollower type 2) a spell grants with SPELL_EFFECT_ADD_GARRISON_FOLLOWER, 0 if none
+    uint32 ShipmentManager::GetShipFollowerFromSpell(uint32 p_SpellID)
+    {
+        if (!p_SpellID)
+            return 0;
+
+        SpellInfo const* l_SpellInfo = sSpellMgr->GetSpellInfo(p_SpellID);
+
+        if (!l_SpellInfo)
+            return 0;
+
+        for (uint8 l_I = 0; l_I < l_SpellInfo->EffectCount && l_I < SpellEffIndex::MAX_EFFECTS; ++l_I)
+        {
+            if (l_SpellInfo->Effects[l_I].Effect != SPELL_EFFECT_ADD_GARRISON_FOLLOWER)
+                continue;
+
+            GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_SpellInfo->Effects[l_I].MiscValue);
+
+            if (l_Follower && l_Follower->Type == FollowerType::Ship)
+                return l_Follower->ID;
+        }
+
+        return 0;
+    }
+
+    /// Build the ship shipment list. The 6.2 DB2 layout of CharShipment is only partly known here (two unnamed
+    /// columns), so the ship a shipment builds is resolved from whichever source holds a ship follower:
+    /// column 2 or 7 used as a GarrFollower ID, the shipment spell or column 7 used as a spell with
+    /// SPELL_EFFECT_ADD_GARRISON_FOLLOWER, or the result item's spells.
+    void ShipmentManager::InitShipyard()
+    {
+        m_ShipShipments.clear();
+
+        uint32 l_ContainerCount = 0;
+
+        for (uint32 l_I = 0; l_I < sCharShipmentStore.GetNumRows(); ++l_I)
+        {
+            CharShipmentEntry const* l_Entry = sCharShipmentStore.LookupEntry(l_I);
+
+            if (!l_Entry)
+                continue;
+
+            CharShipmentContainerEntry const* l_Container = sCharShipmentContainerStore.LookupEntry(l_Entry->ShipmentContainerID);
+
+            if (!l_Container || l_Container->BuildingType != Globals::ShipyardBuildingType)
+                continue;
+
+            ++l_ContainerCount;
+
+            auto l_IsShipFollower = [](uint32 p_ID) -> bool
+            {
+                GarrFollowerEntry const* l_Follower = p_ID ? sGarrFollowerStore.LookupEntry(p_ID) : nullptr;
+                return l_Follower && l_Follower->Type == FollowerType::Ship;
+            };
+
+            uint32 l_FollowerID = 0;
+            char const* l_Source = "";
+
+            if (l_IsShipFollower(l_Entry->Unk1))
+            {
+                l_FollowerID = l_Entry->Unk1;
+                l_Source = "column 2";
+            }
+            else if (l_IsShipFollower(l_Entry->Unk7))
+            {
+                l_FollowerID = l_Entry->Unk7;
+                l_Source = "column 7";
+            }
+            else if (uint32 l_ID = GetShipFollowerFromSpell(l_Entry->SpellID))
+            {
+                l_FollowerID = l_ID;
+                l_Source = "shipment spell";
+            }
+            else if (uint32 l_ID = GetShipFollowerFromSpell(l_Entry->Unk7))
+            {
+                l_FollowerID = l_ID;
+                l_Source = "column 7 spell";
+            }
+            else if (ItemTemplate const* l_Item = sObjectMgr->GetItemTemplate(l_Entry->ResultItemID))
+            {
+                for (uint8 l_S = 0; l_S < MAX_ITEM_PROTO_SPELLS && !l_FollowerID; ++l_S)
+                {
+                    if (uint32 l_ID = GetShipFollowerFromSpell(l_Item->Spells[l_S].SpellId))
+                    {
+                        l_FollowerID = l_ID;
+                        l_Source = "result item";
+                    }
+                }
+            }
+
+            if (!l_FollowerID)
+            {
+                TC_LOG_ERROR("server.loading", "Garrison shipyard: CharShipment %u (container %u, spell %u, item %u, col2 %u, col7 %u, flags %u) builds no ship follower I can find, skipped",
+                    l_Entry->ID, l_Entry->ShipmentContainerID, l_Entry->SpellID, l_Entry->ResultItemID, l_Entry->Unk1, l_Entry->Unk7, l_Entry->Flags);
+                continue;
+            }
+
+            ShipShipment l_Ship;
+            l_Ship.ShipmentID = l_Entry->ID;
+            l_Ship.FollowerID = l_FollowerID;
+
+            std::string l_ContainerName = l_Container->Name ? l_Container->Name->Get(sWorld->GetDefaultDbcLocale()) : "";
+            GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_FollowerID);
+            CreatureTemplate const* l_Template = nullptr;
+
+            for (uint32 l_Faction = 0; l_Faction < FactionIndex::Max && !l_Template; ++l_Faction)
+                l_Template = sObjectMgr->GetCreatureTemplate(l_Follower->CreatureID[l_Faction]);
+
+            if (l_Template && !l_Template->Name.empty())
+                l_Ship.Name = l_Template->Name;
+            else if (!l_ContainerName.empty())
+                l_Ship.Name = l_ContainerName;
+            else
+                l_Ship.Name = "Ship " + std::to_string(l_FollowerID);
+
+            m_ShipShipments.push_back(l_Ship);
+
+            TC_LOG_INFO("server.loading", "Garrison shipyard: CharShipment %u -> ship follower %u \"%s\" (from %s, creature H %u / A %u, flags %u)",
+                l_Entry->ID, l_FollowerID, l_Ship.Name.c_str(), l_Source, l_Follower->CreatureID[FactionIndex::Horde], l_Follower->CreatureID[FactionIndex::Alliance], l_Entry->Flags);
+        }
+
+        TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u ship shipments usable out of %u in shipyard containers", (uint32)m_ShipShipments.size(), l_ContainerCount);
+    }
+
+    /// Ship shipments the given faction can order
+    std::vector<ShipmentManager::ShipShipment> ShipmentManager::GetShipShipments(uint32 p_FactionIndex) const
+    {
+        std::vector<ShipShipment> l_Result;
+
+        for (ShipShipment const& l_Ship : m_ShipShipments)
+        {
+            GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_Ship.FollowerID);
+
+            if (!l_Follower || p_FactionIndex >= FactionIndex::Max || !l_Follower->CreatureID[p_FactionIndex])
+                continue;
+
+            /// Same ship listed twice (several shipments for one follower): keep the first one
+            if (std::find_if(l_Result.begin(), l_Result.end(), [&l_Ship](ShipShipment const& p_Other) { return p_Other.FollowerID == l_Ship.FollowerID; }) != l_Result.end())
+                continue;
+
+            l_Result.push_back(l_Ship);
+        }
+
+        return l_Result;
+    }
+
+    /// Ship follower created by a ship shipment
+    uint32 ShipmentManager::GetShipFollowerForShipment(uint32 p_ShipmentID) const
+    {
+        for (ShipShipment const& l_Ship : m_ShipShipments)
+        {
+            if (l_Ship.ShipmentID == p_ShipmentID)
+                return l_Ship.FollowerID;
+        }
+
+        return 0;
     }
 
 }   ///< namespace Garrison

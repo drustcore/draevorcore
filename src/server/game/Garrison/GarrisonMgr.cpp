@@ -37,6 +37,7 @@ namespace MS {
 			m_CacheLastTokenAmount = 0;
 
 			m_GarrisonScript = nullptr;
+			m_SelectedShipShipmentID = 0;
 			m_CanRecruitFollower = p_Owner->HasCharacterWorldState(CharacterWorldStates::GarrisonTavernBoolCanRecruitFollower) ? p_Owner->GetCharacterWorldStateValue(CharacterWorldStates::GarrisonTavernBoolCanRecruitFollower) : 1;
 
 			/// Select Garrison site ID
@@ -704,6 +705,8 @@ namespace MS {
 			UpdateGarrisonAbility();
 			/// Update work order
 			UpdateWorkOrders();
+			/// Draevor: finished ships
+			UpdateShipyardWorkOrders();
 		}
 
 		//////////////////////////////////////////////////////////////////////////
@@ -819,6 +822,9 @@ namespace MS {
 
 			if (l_GarrisonScript)
 				l_GarrisonScript->OnUpgrade(m_Owner);
+
+			/// Draevor: level 3 garrison - the shipyard may become available
+			CheckShipyardUnlock();
 		}
 
 		//////////////////////////////////////////////////////////////////////////
@@ -937,6 +943,9 @@ namespace MS {
 				/// Broadcast event
 				l_GarrisonScript->OnOwnerLevelChange(p_Level);
 			}
+
+			/// Draevor: level 100 - the shipyard may become available
+			CheckShipyardUnlock();
 		}
 
 		//////////////////////////////////////////////////////////////////////////
@@ -1117,6 +1126,10 @@ namespace MS {
 
 			for (auto l_Follower : l_Followers)
 			{
+				/// Draevor: ships have no level / item level of their own, only NPC followers count here
+				if (!l_Follower.IsNPC())
+					continue;
+
 				if (l_Follower.Level < 100)
 				{
 					l_FollowermaxLevel = l_Follower.Level;
@@ -1129,10 +1142,14 @@ namespace MS {
 					l_MaxIlvl = l_MaxFollowerIlvl;
 			}
 
-			if (!l_MaxIlvl && (uint32)l_MissionEntry->RequiredLevel > l_FollowermaxLevel)
-				return false;
-			else if (l_MaxIlvl && (uint32)l_MissionEntry->RequiredItemLevel > l_MaxIlvl)
-				return false;
+			/// Draevor: naval missions are gated by the ship count (EvaluateShipMissionConditions), not by follower level
+			if (l_MissionEntry->FollowerType == FollowerType::NPC)
+			{
+				if (!l_MaxIlvl && (uint32)l_MissionEntry->RequiredLevel > l_FollowermaxLevel)
+					return false;
+				else if (l_MaxIlvl && (uint32)l_MissionEntry->RequiredItemLevel > l_MaxIlvl)
+					return false;
+			}
 
 			GarrisonMission l_Mission;
 			l_Mission.DatabaseID = sObjectMgr->GetNewGarrisonMissionID();
@@ -1205,8 +1222,14 @@ namespace MS {
 
 			GarrMissionEntry const* l_MissionTemplate = sGarrMissionStore.LookupEntry(p_MissionRecID);
 
-			if (CanMissionBeStartedAfterSoftCap(l_MissionTemplate->FollowerType) || (GetActiveFollowerCount(l_MissionTemplate->FollowerType) > GetFollowerSoftCap(l_MissionTemplate->FollowerType)))
+			/// Draevor: the soft cap only blocks follower types that can NOT start missions above it. The old test
+			/// returned whenever the type had the "can start above soft cap" flag, so it silently refused every
+			/// mission of such a type (and never answered the client).
+			if (!CanMissionBeStartedAfterSoftCap(l_MissionTemplate->FollowerType) && (GetActiveFollowerCount(l_MissionTemplate->FollowerType) > GetFollowerSoftCap(l_MissionTemplate->FollowerType)))
+			{
+				StartMissionFailed(p_MissionRecID, p_Followers);
 				return;
+			}
 
 			if (l_MissionTemplate->CurrencyCost && !m_Owner->HasCurrency(Globals::CurrencyID, l_MissionTemplate->CurrencyCost))
 			{
@@ -2002,6 +2025,10 @@ namespace MS {
 					}
 				}
 
+				/// Draevor: ships have no level / item level progression, they always fight at par
+				if (l_MissionFollowers[l_Y]->IsShip())
+					l_FollowerBias = 0.0;
+
 				if (l_FollowerBias < -1.0)
 					l_FollowerBias = -1.0;
 				else if (l_FollowerBias > 1.0)
@@ -2434,14 +2461,18 @@ namespace MS {
 		/// Add follower
 		bool Manager::AddFollower(uint32 p_FollowerID)
 		{
-			auto l_TempFollower = GetFollower(p_FollowerID);
-			if (l_TempFollower && l_TempFollower->FollowerID != 0)
-				return false;
-
 			GarrFollowerEntry const* l_Entry = sGarrFollowerStore.LookupEntry(p_FollowerID);
 
 			if (!l_Entry)
 				return false;
+
+			/// Draevor: a shipyard can hold several ships of the same kind, only NPC followers are unique
+			if (l_Entry->Type != FollowerType::Ship)
+			{
+				auto l_TempFollower = GetFollower(p_FollowerID);
+				if (l_TempFollower && l_TempFollower->FollowerID != 0)
+					return false;
+			}
 
 			GarrisonFollower l_Follower;
 			l_Follower.DatabaseID = sObjectMgr->GetNewGarrisonFollowerID();
@@ -2515,6 +2546,10 @@ namespace MS {
 			default:
 				break;
 			}
+
+			/// Draevor: ships are not followers for these achievements
+			if (l_Entry->Type != FollowerType::NPC)
+				return true;
 
 			if (l_AchievementEntry && !m_Owner->GetAchievementMgr().HasAchieved(l_AchievementEntry))
 				m_Owner->GetAchievementMgr().CompletedAchievement(sAchievementStore.LookupEntry(l_AchievementEntry), nullptr);
@@ -3925,6 +3960,11 @@ namespace MS {
 			GarrisonPlotInstanceInfoLocation    l_PlotInfo = GetPlot(p_PlotInstanceID);
 			GarrisonBuilding                    l_Building = GetBuilding(p_PlotInstanceID);
 
+			/// Draevor: plots without a location in the garrison map (the shipyard, plot 98, lives on its own map)
+			/// would get their building object spawned at the map origin
+			if (p_PlotInstanceID == Globals::ShipyardPlotID || (l_PlotInfo.X == 0.0f && l_PlotInfo.Y == 0.0f && l_PlotInfo.Z == 0.0f))
+				return;
+
 			if (m_PlotsGob[p_PlotInstanceID] != 0)
 			{
 				GameObject* l_Gob = HashMapHolder<GameObject>::Find(m_PlotsGob[p_PlotInstanceID]);
@@ -4446,7 +4486,8 @@ namespace MS {
 			/// Do ramdom mission distribution
 			if (p_Force || ((time(nullptr) - m_MissionDistributionLastUpdate) > Globals::MissionDistributionInterval))
 			{
-				uint32 l_MinCap = std::min(Globals::MaxActiveFollowerAllowedCount + GetFollowersCountBarracksBonus(), uint32(GetFollowers().size()));
+				/// Draevor: ships do not count towards the follower mission pool
+				uint32 l_MinCap = std::min(Globals::MaxActiveFollowerAllowedCount + GetFollowersCountBarracksBonus(), GetTotalFollowerCount(FollowerType::NPC));
 
 				/// Random, no detail about how blizzard do
 				uint32 l_MaxMissionCount = p_ForcedCount ? p_ForcedCount : ceil(l_MinCap * GARRISON_MISSION_DISTRIB_FOLLOWER_COEFF);
@@ -4454,6 +4495,11 @@ namespace MS {
 
 				std::for_each(m_Missions.begin(), m_Missions.end(), [&l_CurrentAvailableMission](const GarrisonMission& p_Mission) -> void
 				{
+					/// Draevor: naval missions are counted by UpdateShipMissionDistribution
+					GarrMissionEntry const* l_Entry = sGarrMissionStore.LookupEntry(p_Mission.MissionID);
+					if (l_Entry && l_Entry->FollowerType != FollowerType::NPC)
+						return;
+
 					if (p_Mission.State == Mission::State::Available && (p_Mission.OfferTime + p_Mission.OfferMaxDuration) > time(0))
 						l_CurrentAvailableMission++;
 				});
@@ -4694,6 +4740,10 @@ namespace MS {
 							AddMission(l_Candidates[l_I]->MissionRecID);
 					}
 				}
+
+				/// Draevor: naval missions have their own pool, sized on the ship count
+				UpdateShipMissionDistribution(p_Force);
+
 				m_MissionDistributionLastUpdate = time(0);
 			}
 		}
@@ -4746,7 +4796,9 @@ namespace MS {
 				switch (l_RewardEntry->RewardCurrencyID)
 				{
 				case 1101:
-					l_RewardCount = 0; ///< Related to shipyards
+					/// Oil, only useful once the shipyard exists
+					if (!HasShipyard())
+						l_RewardCount = 0;
 					break;
 				case 821:
 				case 828:
@@ -4972,7 +5024,8 @@ namespace MS {
 			if (l_Itr->CurrentMissionID)
 				return false;
 
-			if (!p_Force && (l_Itr->IsNPC() || (l_Itr->IsShip() && GetTotalFollowerCount(FollowerType::Ship) < GetFollowerSoftCap(FollowerType::Ship))))
+			/// Draevor: ships can be decommissioned at any time (the old test only allowed it at or above the ship soft cap)
+			if (!p_Force && l_Itr->IsNPC())
 				return false;
 
 			WorldPacket l_Data(SMSG_GARRISON_FOLLOWER_DELETE_NOTIFY, 8 + 4 + 4);
@@ -5147,6 +5200,46 @@ namespace MS {
 				l_KnownTraits.push_back(l_OtherFactionType);
 			}
 
+			/// Draevor: ship traits (equipment) are the ship abilities that are neither a crew (faction / neutral / ship
+			/// specific) nor a ship type ability - the AbilityType values listed in l_KnownTraits above. The generic loop
+			/// below only accepts IDs of g_FollowerTraits, which holds no ship ability, so it returned 0 for ships and
+			/// GenerateFollowerAbilities looped forever on every rare / epic ship.
+			if (p_Type == FollowerType::Ship)
+			{
+				std::vector<uint32> l_Listed;
+				std::vector<uint32> l_Others;
+
+				for (uint32 l_ID = 0; l_ID < sGarrAbilityStore.GetNumRows(); ++l_ID)
+				{
+					GarrAbilityEntry const* l_Entry = sGarrAbilityStore.LookupEntry(l_ID);
+
+					if (!l_Entry || l_Entry->FollowerType != FollowerType::Ship)
+						continue;
+
+					if (std::find(l_KnownTraits.begin(), l_KnownTraits.end(), l_Entry->AbilityType) != l_KnownTraits.end())
+						continue;
+
+					if (std::find(p_KnownAbilities.begin(), p_KnownAbilities.end(), l_Entry->ID) != p_KnownAbilities.end())
+						continue;
+
+					/// Test entries
+					if (l_Entry->ID == 300 || l_Entry->ID == 299 || l_Entry->ID == 257)
+						continue;
+
+					if (std::find(GarrisonAbilities::g_ShipAbilities.begin(), GarrisonAbilities::g_ShipAbilities.end(), l_Entry->ID) != GarrisonAbilities::g_ShipAbilities.end())
+						l_Listed.push_back(l_Entry->ID);
+					else
+						l_Others.push_back(l_Entry->ID);
+				}
+
+				std::vector<uint32> const& l_Pool = l_Listed.empty() ? l_Others : l_Listed;
+
+				if (l_Pool.empty())
+					return 0;
+
+				return l_Pool[urand(0, l_Pool.size() - 1)];
+			}
+
 			for (uint32 l_ID = 0; l_ID < sGarrAbilityStore.GetNumRows(); ++l_ID)
 			{
 				GarrAbilityEntry const* l_Entry = sGarrAbilityStore.LookupEntry(l_ID);
@@ -5199,12 +5292,17 @@ namespace MS {
 				if (uint32 l_AbillityId = GenerateCrewAbilityIdForShip(p_Follower))
 					p_Follower.Abilities.push_back(l_AbillityId);
 
-				uint32 l_AbilityCount = p_Follower.Quality - ITEM_QUALITY_UNCOMMON; ///< rare 1, epic 2
+				/// Draevor: clamp (a common ship made this unsigned value wrap around) and stop when nothing can be added,
+				/// the old loop spun forever (and froze the world thread) when GenerateRandomTrait found nothing
+				uint32 l_AbilityCount = p_Follower.Quality > ITEM_QUALITY_UNCOMMON ? p_Follower.Quality - ITEM_QUALITY_UNCOMMON : 0; ///< rare 1, epic 2
+				uint32 l_Guard = 0;
 
-				while ((1 /* ship type */ + 1 /* crew */ + l_AbilityCount) > p_Follower.Abilities.size())
+				while ((1 /* ship type */ + 1 /* crew */ + l_AbilityCount) > p_Follower.Abilities.size() && l_Guard++ < ShipyardConstants::MaxShipAbilityGeneration)
 				{
 					if (uint32 l_NewAbility = GenerateRandomTrait(FollowerType::Ship, p_Follower.Abilities))
 						p_Follower.Abilities.push_back(l_NewAbility);
+					else
+						break;
 				}
 			}
 			else if (p_Follower.IsNPC())
@@ -5583,7 +5681,8 @@ namespace MS {
 			WorldPacket l_Data(SMSG_GARRISON_PLACE_BUILDING_RESULT, 26);
 			l_Data << uint32(PurchaseBuildingResults::Ok);
 
-			MS::Garrison::GarrisonBuilding l_Building = PurchaseBuilding(Globals::ShipyardBuildingID, Globals::ShipyardPlotID);
+			/// Draevor: triggered - the shipyard comes from a quest / spell, it costs nothing and is built at once
+			MS::Garrison::GarrisonBuilding l_Building = PurchaseBuilding(Globals::ShipyardBuildingID, Globals::ShipyardPlotID, true);
 
 			l_Data << uint32(l_Building.PlotInstanceID);
 			l_Data << uint32(l_Building.BuildingID);
@@ -5598,10 +5697,266 @@ namespace MS {
 
 			SendPacketToOwner(&l_Data);
 
+			/// Draevor: a new shipyard comes with its first ships, otherwise naval missions can never start
+			GrantShipyardStarterKit();
+
 			if (m_Owner->GetAreaId() == gGarrisonShipyardAreaID[GetGarrisonFactionIndex()])
 				m_Owner->_SetInShipyard();
 
 			return true;
+		}
+
+		//////////////////////////////////////////////////////////////////////////
+		/// Draevor: shipyard
+		//////////////////////////////////////////////////////////////////////////
+
+		/// Grant the shipyard to an owner that qualifies
+		bool Manager::CheckShipyardUnlock()
+		{
+			if (!sWorld->getBoolConfig(CONFIG_GARRISON_SHIPYARD_AUTO_UNLOCK))
+				return false;
+
+			if (!m_Owner || !m_Owner->IsInWorld() || HasShipyard())
+				return false;
+
+			GarrSiteLevelEntry const* l_SiteLevel = GetGarrisonSiteLevelEntry();
+
+			if (!l_SiteLevel || l_SiteLevel->Level != 3 || m_Owner->getLevel() < MAX_LEVEL)
+				return false;
+
+			if (!HasPlotInstance(Globals::ShipyardPlotID) || !PlotIsFree(Globals::ShipyardPlotID))
+				return false;
+
+			if (!CreateShipyardBySpell())
+				return false;
+
+			TC_LOG_INFO("server.worldserver", "Garrison: shipyard granted to %s (guid %u, garrison %u)", m_Owner->GetName(), m_Owner->GetGUIDLow(), m_ID);
+			return true;
+		}
+
+		/// Give the starter ships and oil that come with a new shipyard
+		void Manager::GrantShipyardStarterKit()
+		{
+			std::vector<ShipmentManager::ShipShipment> l_Ships = sGarrisonShipmentManager->GetShipShipments(GetGarrisonFactionIndex());
+			uint32 l_Granted = 0;
+
+			for (ShipmentManager::ShipShipment const& l_Ship : l_Ships)
+			{
+				if (l_Granted >= ShipyardConstants::StarterShipCount)
+					break;
+
+				if (AddFollower(l_Ship.FollowerID))
+					++l_Granted;
+			}
+
+			if (!l_Granted)
+				TC_LOG_ERROR("server.worldserver", "Garrison: no starter ship could be granted to %s (guid %u), no usable ship shipment for faction index %u (see the shipyard lines of the startup log)",
+					m_Owner->GetName(), m_Owner->GetGUIDLow(), GetGarrisonFactionIndex());
+
+			m_Owner->ModifyCurrency(ShipyardConstants::OilCurrencyID, ShipyardConstants::StarterOil);
+
+			/// Offer naval missions right away
+			UpdateShipMissionDistribution(true);
+		}
+
+		/// Number of ship followers owned
+		uint32 Manager::GetShipCount() const
+		{
+			return (uint32)std::count_if(m_Followers.begin(), m_Followers.end(), [](GarrisonFollower const& p_Follower) -> bool
+			{
+				return p_Follower.IsShip();
+			});
+		}
+
+		/// Ships being built at the shipyard
+		uint32 Manager::GetShipsUnderConstructionCount() const
+		{
+			return (uint32)std::count_if(m_WorkOrders.begin(), m_WorkOrders.end(), [](GarrisonWorkOrder const& p_Order) -> bool
+			{
+				return p_Order.PlotInstanceID == Globals::ShipyardPlotID;
+			});
+		}
+
+		/// How many more ships can be ordered right now
+		uint32 Manager::GetShipyardFreeShipSlots() const
+		{
+			uint32 l_Cap = GetFollowerSoftCap(FollowerType::Ship);
+
+			if (!l_Cap)
+				l_Cap = 10;
+
+			uint32 l_Used = GetShipCount() + GetShipsUnderConstructionCount();
+
+			return l_Cap > l_Used ? l_Cap - l_Used : 0;
+		}
+
+		/// Can this naval mission be offered
+		bool Manager::EvaluateShipMissionConditions(GarrMissionEntry const* p_Entry, uint32 p_ShipCount)
+		{
+			if (!p_Entry || p_Entry->FollowerType != FollowerType::Ship)
+				return false;
+
+			if (!p_Entry->RequiredFollowersCount || p_Entry->RequiredFollowersCount > p_ShipCount)
+				return false;
+
+			if (p_Entry->Duration <= 10)
+				return false;
+
+			bool l_IsAlliance = GetGarrisonFactionIndex() == FactionIndex::Alliance;
+
+			switch (p_Entry->MissionType)
+			{
+				case Mission::Type::ShipSiegeA:
+				case Mission::Type::ShipSiegeIHA:
+					if (!l_IsAlliance)
+						return false;
+					break;
+				case Mission::Type::ShipSiegeH:
+				case Mission::Type::ShipSiegeIHH:
+					if (l_IsAlliance)
+						return false;
+					break;
+				default:
+					break;
+			}
+
+			/// Same faction filter as EvaluateMissionConditions
+			if (!l_IsAlliance && p_Entry->LocPrefixID == 106)
+				return false;
+			else if (l_IsAlliance && p_Entry->LocPrefixID == 101)
+				return false;
+
+			uint32 l_RewardCount = 0;
+
+			for (uint32 l_I = 0; l_I < sGarrMissionRewardStore.GetNumRows(); ++l_I)
+			{
+				GarrMissionRewardEntry const* l_RewardEntry = sGarrMissionRewardStore.LookupEntry(l_I);
+
+				if (!l_RewardEntry || l_RewardEntry->MissionID != p_Entry->MissionRecID)
+					continue;
+
+				/// Follower contract already owned
+				if (l_RewardEntry->ItemID)
+				{
+					ItemTemplate const* l_Template = sObjectMgr->GetItemTemplate(l_RewardEntry->ItemID);
+
+					if (l_Template && l_Template->Spells[0].SpellId != 0)
+					{
+						SpellInfo const* l_Spell = sSpellMgr->GetSpellInfo(l_Template->Spells[0].SpellId);
+
+						if (l_Spell && l_Spell->Effects[0].Effect == SPELL_EFFECT_ADD_GARRISON_FOLLOWER)
+						{
+							GarrFollowerEntry const* l_Follower = sGarrFollowerStore.LookupEntry(l_Spell->Effects[0].MiscValue);
+
+							if (l_Follower && l_Follower->Type == FollowerType::NPC && GetFollower(l_Follower->ID) != nullptr)
+								return false;
+						}
+					}
+				}
+
+				++l_RewardCount;
+			}
+
+			if (!l_RewardCount)
+				return false;
+
+			/// Rare missions, like EvaluateMissionConditions
+			if (p_Entry->Flags & Mission::Flags::Rare)
+			{
+				if (urand(0, 100) <= 15)
+					return false;
+			}
+
+			return true;
+		}
+
+		/// Keep naval missions available on the fleet command table
+		void Manager::UpdateShipMissionDistribution(bool /*p_Force*/)
+		{
+			if (!HasShipyard())
+				return;
+
+			uint32 l_ShipCount = GetShipCount();
+
+			if (!l_ShipCount)
+				return;
+
+			uint32 l_Available = 0;
+			uint32 l_Now = time(nullptr);
+
+			for (GarrisonMission const& l_Mission : m_Missions)
+			{
+				GarrMissionEntry const* l_Entry = sGarrMissionStore.LookupEntry(l_Mission.MissionID);
+
+				if (!l_Entry || l_Entry->FollowerType != FollowerType::Ship)
+					continue;
+
+				if (l_Mission.State == Mission::State::Available && (l_Mission.OfferTime + l_Mission.OfferMaxDuration) > l_Now)
+					++l_Available;
+			}
+
+			uint32 l_Target = std::min<uint32>(ShipyardConstants::MaxAvailableShipMissions, std::max<uint32>(ShipyardConstants::MinAvailableShipMissions, l_ShipCount * 2));
+
+			if (l_Available >= l_Target)
+				return;
+
+			std::vector<GarrMissionEntry const*> l_Candidates;
+
+			for (uint32 l_I = 0; l_I < sGarrMissionStore.GetNumRows(); ++l_I)
+			{
+				GarrMissionEntry const* l_Entry = sGarrMissionStore.LookupEntry(l_I);
+
+				if (!l_Entry || l_Entry->FollowerType != FollowerType::Ship)
+					continue;
+
+				bool l_Known = std::find_if(m_Missions.begin(), m_Missions.end(), [l_Entry](GarrisonMission const& p_Mission) -> bool
+				{
+					return p_Mission.MissionID == l_Entry->MissionRecID;
+				}) != m_Missions.end();
+
+				if (l_Known)
+					continue;
+
+				if (EvaluateShipMissionConditions(l_Entry, l_ShipCount))
+					l_Candidates.push_back(l_Entry);
+			}
+
+			std::random_shuffle(l_Candidates.begin(), l_Candidates.end());
+
+			uint32 l_ToAdd = std::min<uint32>(l_Target - l_Available, (uint32)l_Candidates.size());
+
+			for (uint32 l_I = 0; l_I < l_ToAdd; ++l_I)
+				AddMission(l_Candidates[l_I]->MissionRecID);
+		}
+
+		/// Deliver finished ships
+		void Manager::UpdateShipyardWorkOrders()
+		{
+			if (m_WorkOrders.empty() || !HasShipyard())
+				return;
+
+			uint32 l_Now = time(nullptr);
+			std::vector<std::pair<uint64, uint32>> l_Finished;     ///< Work order DB ID, shipment ID
+
+			for (GarrisonWorkOrder const& l_Order : m_WorkOrders)
+			{
+				if (l_Order.PlotInstanceID == Globals::ShipyardPlotID && l_Order.CompleteTime <= l_Now)
+					l_Finished.push_back(std::make_pair(l_Order.DatabaseID, l_Order.ShipmentID));
+			}
+
+			for (auto const& l_Pair : l_Finished)
+			{
+				uint32 l_FollowerID = sGarrisonShipmentManager->GetShipFollowerForShipment(l_Pair.second);
+
+				if (!l_FollowerID || !AddFollower(l_FollowerID))
+					TC_LOG_ERROR("server.worldserver", "Garrison: ship order %u (shipment %u) of %s (guid %u) finished but no ship could be added",
+						(uint32)l_Pair.first, l_Pair.second, m_Owner->GetName(), m_Owner->GetGUIDLow());
+
+				DeleteWorkOrder(l_Pair.first);
+			}
+
+			if (!l_Finished.empty())
+				UpdateShipMissionDistribution(true);
 		}
 
 		bool Manager::CheckGarrisonStablesQuestsConditions(uint32 p_QuestID, Player* p_Player)

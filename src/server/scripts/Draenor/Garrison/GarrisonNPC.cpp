@@ -968,12 +968,90 @@ namespace MS {
 		{
 		}
 
+		bool npc_FleetCommandTable::OnGossipHello(Player* p_Player, Creature* /*p_Creature*/)
+		{
+			if (!p_Player->GetGarrison() || !p_Player->GetGarrison()->HasShipyard())
+			{
+				ChatHandler(p_Player).SendSysMessage("You do not have a shipyard yet.");
+				p_Player->PlayerTalkClass->SendCloseGossip();
+				return true;
+			}
+
+			/// Default gossip (menu 18536, option icon 27), the shipyard UI opens on selection
+			return false;
+		}
+
 		bool npc_FleetCommandTable::OnGossipSelect(Player* p_Player, Creature* p_Creature, uint32 /*p_Sender*/, uint32 /*p_Action*/)
 		{
-			if (!p_Player->GetGarrison())
+			p_Player->PlayerTalkClass->SendCloseGossip();
+
+			if (!p_Player->GetGarrison() || !p_Player->GetGarrison()->HasShipyard())
 				return true;
 
+			/// Draevor: open the shipyard (follower type 2) mission UI, then bind the table for the mission opcodes
+			p_Player->GetSession()->SendGarrisonOpenMissionNpc(p_Creature->GetGUID());
 			p_Player->GetSession()->SendGarrisonSetMissionNpc(p_Creature->GetGUID());
+			return true;
+		}
+
+		//////////////////////////////////////////////////////////////////////////
+		/// Draevor: Shipyard Foreman
+		//////////////////////////////////////////////////////////////////////////
+
+		npc_ShipyardForeman_Garr::npc_ShipyardForeman_Garr() : CreatureScript("npc_ShipyardForeman_Garr")
+		{
+		}
+
+		bool npc_ShipyardForeman_Garr::OnGossipHello(Player* p_Player, Creature* p_Creature)
+		{
+			if (p_Creature->isQuestGiver())
+				p_Player->PrepareQuestMenu(p_Creature->GetGUID());
+
+			Manager* l_Garrison = p_Player->GetGarrison();
+
+			if (!l_Garrison || !l_Garrison->HasShipyard())
+			{
+				ChatHandler(p_Player).SendSysMessage("You do not have a shipyard yet.");
+				p_Player->SEND_GOSSIP_MENU(DEFAULT_GOSSIP_MESSAGE, p_Creature->GetGUID());
+				return true;
+			}
+
+			std::vector<ShipmentManager::ShipShipment> l_Ships = sGarrisonShipmentManager->GetShipShipments(l_Garrison->GetGarrisonFactionIndex());
+
+			for (uint32 l_I = 0; l_I < l_Ships.size(); ++l_I)
+				p_Player->ADD_GOSSIP_ITEM(GOSSIP_ICON_INTERACT_1, "Build a ship: " + l_Ships[l_I].Name, GOSSIP_SENDER_MAIN, GOSSIP_ACTION_INFO_DEF + l_I);
+
+			if (l_Ships.empty())
+				ChatHandler(p_Player).SendSysMessage("No ship can be built at the moment (no ship shipment found, see the server log).");
+			else
+				ChatHandler(p_Player).PSendSysMessage("Ships: %u, being built: %u, free docks: %u.", l_Garrison->GetShipCount(), l_Garrison->GetShipsUnderConstructionCount(), l_Garrison->GetShipyardFreeShipSlots());
+
+			p_Player->SEND_GOSSIP_MENU(DEFAULT_GOSSIP_MESSAGE, p_Creature->GetGUID());
+			return true;
+		}
+
+		bool npc_ShipyardForeman_Garr::OnGossipSelect(Player* p_Player, Creature* p_Creature, uint32 /*p_Sender*/, uint32 p_Action)
+		{
+			p_Player->PlayerTalkClass->SendCloseGossip();
+
+			Manager* l_Garrison = p_Player->GetGarrison();
+
+			if (!l_Garrison || !l_Garrison->HasShipyard() || p_Action < GOSSIP_ACTION_INFO_DEF)
+				return true;
+
+			std::vector<ShipmentManager::ShipShipment> l_Ships = sGarrisonShipmentManager->GetShipShipments(l_Garrison->GetGarrisonFactionIndex());
+			uint32 l_Index = p_Action - GOSSIP_ACTION_INFO_DEF;
+
+			if (l_Index >= l_Ships.size())
+				return true;
+
+			/// Remembered for CMSG_GET_SHIPMENT_INFO / CMSG_CREATE_SHIPMENT (GarrisonHandler.cpp)
+			l_Garrison->SetSelectedShipShipment(l_Ships[l_Index].ShipmentID);
+
+			WorldPacket l_Data(SMSG_OPEN_SHIPMENT_NPCFROM_GOSSIP);
+			l_Data.appendPackGUID(p_Creature->GetGUID());
+			l_Data << uint32(l_Ships[l_Index].ShipmentID);
+			p_Player->SendDirectMessage(&l_Data);
 			return true;
 		}
 
@@ -2061,6 +2139,7 @@ void AddSC_Garrison_NPC()
 	{
 		/// Shipyard
 		new MS::Garrison::npc_FleetCommandTable;
+		new MS::Garrison::npc_ShipyardForeman_Garr;
 	}
 }
 #endif

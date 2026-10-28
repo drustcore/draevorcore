@@ -234,7 +234,7 @@ const char CharShipmentEntryfmt[] =
     FT_INT,
     FT_INT,
     FT_INT,
-    FT_NA,
+    FT_INT,     ///< Draevor: was FT_NA, now CharShipmentEntry::Unk7
     FT_END
 };
 

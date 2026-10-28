@@ -383,6 +383,25 @@ namespace MS { namespace Garrison
             /// Create shipyard by spell
             bool CreateShipyardBySpell();
 
+            /// Draevor: grant the shipyard to an owner that qualifies (level 3 garrison, owner level 100, config
+            /// Garrison.Shipyard.AutoUnlock). The 6.2 unlock quest chain is not in the world DB. Returns true if created.
+            bool CheckShipyardUnlock();
+            /// Draevor: give the starter ships and oil that come with a new shipyard
+            void GrantShipyardStarterKit();
+            /// Draevor: number of ship followers owned
+            uint32 GetShipCount() const;
+            /// Draevor: ships being built at the shipyard (work orders on the shipyard plot)
+            uint32 GetShipsUnderConstructionCount() const;
+            /// Draevor: how many more ships can be ordered right now (ship soft cap minus owned and queued ships)
+            uint32 GetShipyardFreeShipSlots() const;
+            /// Draevor: ship shipment last picked at the shipyard foreman (used by the shipment opcodes)
+            uint32 GetSelectedShipShipment() const { return m_SelectedShipShipmentID; }
+            void SetSelectedShipShipment(uint32 p_ShipmentID) { m_SelectedShipShipmentID = p_ShipmentID; }
+            /// Draevor: keep naval missions available on the fleet command table
+            void UpdateShipMissionDistribution(bool p_Force = false);
+            /// Draevor: can this naval mission be offered
+            bool EvaluateShipMissionConditions(GarrMissionEntry const* p_Entry, uint32 p_ShipCount);
+
             /// Update plot gameobject
             void UpdatePlot(uint32 p_PlotInstanceID);
 
@@ -417,6 +436,8 @@ namespace MS { namespace Garrison
             void UpdateGarrisonAbility();
             /// Update work order
             void UpdateWorkOrders();
+            /// Draevor: deliver finished ships (work orders on the shipyard plot)
+            void UpdateShipyardWorkOrders();
 
         private:
             Player*     m_Owner;            ///< Garrison owner
@@ -432,6 +453,7 @@ namespace MS { namespace Garrison
             uint64      m_CacheGameObjectGUID;
             uint32      m_CacheLastTokenAmount;
             bool        m_CanRecruitFollower;
+            uint32      m_SelectedShipShipmentID;   ///< Draevor: see GetSelectedShipShipment
 
             std::vector<GarrisonPlotInstanceInfoLocation>   m_Plots;
             std::vector<GarrisonMission>                    m_Missions;

@@ -10858,8 +10858,16 @@ void Player::_GarrisonSetOut()
 
 void Player::_SetInShipyard()
 {
-    if (!m_Garrison || !m_Garrison->HasShipyard())
+    if (!m_Garrison)
         return;
+
+    /// Draevor: entering the shipyard area without a shipyard. If the owner qualifies, CheckShipyardUnlock creates it
+    /// and CreateShipyardBySpell moves the player into the shipyard map itself.
+    if (!m_Garrison->HasShipyard())
+    {
+        m_Garrison->CheckShipyardUnlock();
+        return;
+    }
 
     Difficulty l_DungeonDiff = DifficultyNormal;
     std::swap(l_DungeonDiff, m_dungeonDifficulty);

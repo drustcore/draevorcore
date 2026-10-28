@@ -261,6 +261,20 @@ void WorldSession::HandleGarrisonMissionNPCHelloOpcode(WorldPacket& p_RecvData)
         return;
     }
 
+    /// Draevor: the fleet command table opens the shipyard (naval) mission UI, once the shipyard exists
+    if (MS::Garrison::ShipyardNPCs::IsFleetCommandTable(l_Unit->GetEntry()))
+    {
+        if (!l_Garrison->HasShipyard())
+        {
+            ChatHandler(m_Player).SendSysMessage("You do not have a shipyard yet.");
+            return;
+        }
+
+        SendGarrisonOpenMissionNpc(l_NpcGUID);
+        SendGarrisonSetMissionNpc(l_NpcGUID);
+        return;
+    }
+
     SendGarrisonOpenMissionNpc(l_NpcGUID);
 }
 
@@ -777,6 +791,21 @@ void WorldSession::HandleGarrisonRemoveFollowerFromBuilding(WorldPacket& p_RecvD
     SendPacket(&l_Response);
 }
 
+/// Draevor: ship shipment picked at the shipyard foreman, or the first ship the faction can build
+static uint32 GetSelectedOrDefaultShipShipment(MS::Garrison::Manager* p_Garrison)
+{
+    uint32 l_ShipmentID = p_Garrison->GetSelectedShipShipment();
+    std::vector<MS::Garrison::ShipmentManager::ShipShipment> l_Ships = sGarrisonShipmentManager->GetShipShipments(p_Garrison->GetGarrisonFactionIndex());
+
+    for (MS::Garrison::ShipmentManager::ShipShipment const& l_Ship : l_Ships)
+    {
+        if (l_Ship.ShipmentID == l_ShipmentID)
+            return l_ShipmentID;
+    }
+
+    return l_Ships.empty() ? 0 : l_Ships.front().ShipmentID;
+}
+
 void WorldSession::HandleGarrisonGetShipmentInfoOpcode(WorldPacket& p_RecvData)
 {
     if (!m_Player)
@@ -784,7 +813,7 @@ void WorldSession::HandleGarrisonGetShipmentInfoOpcode(WorldPacket& p_RecvData)
 
     MS::Garrison::Manager* l_Garrison = m_Player->GetGarrison();
 
-    if (!l_Garrison || !m_Player->IsInGarrison())
+    if (!l_Garrison)
         return;
 
     uint64 l_NpcGUID = 0;
@@ -799,13 +828,29 @@ void WorldSession::HandleGarrisonGetShipmentInfoOpcode(WorldPacket& p_RecvData)
         return;
     }
 
+    /// Draevor: the shipyard foreman builds ships outside the garrison map, on the shipyard plot
+    bool l_IsShipyardForeman = MS::Garrison::ShipyardNPCs::IsShipyardForeman(l_Unit->GetEntry());
+
+    if (!l_IsShipyardForeman && !m_Player->IsInGarrison())
+        return;
+
     uint32 l_ShipmentID     = 0;
     uint32 l_OrderAvailable = 0;
     uint32 l_PlotInstanceID = 0;
 
-    l_PlotInstanceID = l_Garrison->GetCreaturePlotInstanceID(l_NpcGUID);
+    if (l_IsShipyardForeman)
+    {
+        if (l_Garrison->HasShipyard())
+        {
+            l_PlotInstanceID = MS::Garrison::Globals::ShipyardPlotID;
+            l_ShipmentID     = GetSelectedOrDefaultShipShipment(l_Garrison);
+            l_OrderAvailable = l_Garrison->GetShipsUnderConstructionCount() + l_Garrison->GetShipyardFreeShipSlots();
+        }
+    }
+    else
+        l_PlotInstanceID = l_Garrison->GetCreaturePlotInstanceID(l_NpcGUID);
 
-    if (!!l_PlotInstanceID)
+    if (!!l_PlotInstanceID && !l_IsShipyardForeman)
     {
         l_OrderAvailable = l_Garrison->GetBuildingMaxWorkOrder(l_PlotInstanceID);
 
@@ -886,7 +931,7 @@ void WorldSession::HandleGarrisonCreateShipmentOpcode(WorldPacket& p_RecvData)
 
     MS::Garrison::Manager* l_Garrison = m_Player->GetGarrison();
 
-    if (!l_Garrison || !m_Player->IsInGarrison())
+    if (!l_Garrison)
         return;
 
     uint64 l_NpcGUID = 0;
@@ -907,13 +952,29 @@ void WorldSession::HandleGarrisonCreateShipmentOpcode(WorldPacket& p_RecvData)
         return;
     }
 
+    /// Draevor: the shipyard foreman builds ships outside the garrison map, on the shipyard plot
+    bool l_IsShipyardForeman = MS::Garrison::ShipyardNPCs::IsShipyardForeman(l_Unit->GetEntry());
+
+    if (!l_IsShipyardForeman && !m_Player->IsInGarrison())
+        return;
+
     uint32 l_ShipmentID     = 0;
     uint32 l_OrderMax       = 0;
     uint32 l_PlotInstanceID = 0;
 
-    l_PlotInstanceID = l_Garrison->GetCreaturePlotInstanceID(l_NpcGUID);
+    if (l_IsShipyardForeman)
+    {
+        if (l_Garrison->HasShipyard())
+        {
+            l_PlotInstanceID = MS::Garrison::Globals::ShipyardPlotID;
+            l_ShipmentID     = GetSelectedOrDefaultShipShipment(l_Garrison);
+            l_OrderMax       = l_Garrison->GetShipsUnderConstructionCount() + l_Garrison->GetShipyardFreeShipSlots();
+        }
+    }
+    else
+        l_PlotInstanceID = l_Garrison->GetCreaturePlotInstanceID(l_NpcGUID);
 
-    if (!!l_PlotInstanceID)
+    if (!!l_PlotInstanceID && !l_IsShipyardForeman)
     {
         l_OrderMax = l_Garrison->GetBuildingMaxWorkOrder(l_PlotInstanceID);
 
@@ -1002,7 +1063,10 @@ void WorldSession::HandleGarrisonCreateShipmentOpcode(WorldPacket& p_RecvData)
         if (l_Spell->CurrencyID)
             m_Player->ModifyCurrency(l_Spell->CurrencyID, -int32(l_Spell->CurrencyCount), false);
 
-        m_Player->CastSpell(m_Player, l_Spell, TRIGGERED_FULL_MASK);
+        /// Draevor: the ship is delivered when the order completes (Manager::UpdateShipyardWorkOrders), the shipment
+        /// spell is not cast for ships so that it can not hand the ship out at once
+        if (!l_IsShipyardForeman)
+            m_Player->CastSpell(m_Player, l_Spell, TRIGGERED_FULL_MASK);
 
         uint64 l_DatabaseID = l_Garrison->StartWorkOrder(l_PlotInstanceID, l_ShipmentID);
 
@@ -1040,9 +1104,10 @@ void WorldSession::HandleGarrisonDecommisionShip(WorldPacket& p_RecvData)
     p_RecvData.readPackGUID(l_Guid);
     p_RecvData >> l_DatabaseID;
 
-    Creature* l_NPC = m_Player->GetNPCIfCanInteractWithFlag2(l_Guid, UNIT_NPC_FLAG2_SHIPYARD_MISSION_NPC);
+    /// Draevor: the fleet command table carries the mission NPC flag (UNIT_NPC_FLAG2_SHIPYARD_MISSION_NPC is the shipment crafter value)
+    Creature* l_NPC = m_Player->GetNPCIfCanInteractWithFlag2(l_Guid, UNIT_NPC_FLAG2_GARRISON_MISSION_NPC);
 
-    if (!l_NPC)
+    if (!l_NPC || !MS::Garrison::ShipyardNPCs::IsFleetCommandTable(l_NPC->GetEntry()))
         return;
 
     MS::Garrison::Manager* l_Garrison = m_Player->GetGarrison();
@@ -1105,16 +1170,21 @@ void WorldSession::SendGarrisonOpenArchitect(uint64 p_CreatureGUID)
 
     SendPacket(&l_Data);
 }
-void WorldSession::SendGarrisonOpenMissionNpc(uint64 /*p_CreatureGUID*/)
+void WorldSession::SendGarrisonOpenMissionNpc(uint64 p_CreatureGUID)
 {
     MS::Garrison::Manager* l_Garrison = m_Player->GetGarrison();
 
     if (!l_Garrison)
         return;
 
+    /// Draevor: the first field is the follower type of the mission UI to open. 0 kept for the follower tables
+    /// (what was always sent), 2 (ships) for the fleet command table so the client opens the shipyard UI.
+    Creature* l_Creature = p_CreatureGUID ? sObjectAccessor->FindCreature(p_CreatureGUID) : nullptr;
+    bool l_IsShipyard = l_Creature && MS::Garrison::ShipyardNPCs::IsFleetCommandTable(l_Creature->GetEntry());
+
     WorldPacket l_Data(SMSG_GARRISON_OPEN_MISSION_NPC, 9);
 
-    l_Data << uint32(0);
+    l_Data << uint32(l_IsShipyard ? MS::Garrison::FollowerType::Ship : 0);
     l_Data << uint32(0);
     l_Data.WriteBit(false);
     l_Data.FlushBits();
@@ -1128,7 +1198,10 @@ void WorldSession::SendGarrisonSetMissionNpc(uint64 p_CreatureGUID)
 
     WorldPacket l_Data(SMSG_GARRISON_SET_MISSION_NPC, 22);
     l_Data.appendPackGUID(p_CreatureGUID);
-    l_Data << uint32(l_Creature && l_Creature->HasFlag(UNIT_FIELD_NPC_FLAGS + 1, UNIT_NPC_FLAG2_SHIPYARD_MISSION_NPC) ? MS::Garrison::FollowerType::Ship : MS::Garrison::FollowerType::NPC);
+    /// Draevor: UNIT_NPC_FLAG2_SHIPYARD_MISSION_NPC has the value of the shipment crafter flag (0x20) and the fleet command
+    /// table does not have it in the DB (npcflag2 64 = mission NPC), so recognise the table by entry
+    bool l_IsShipyard = l_Creature && MS::Garrison::ShipyardNPCs::IsFleetCommandTable(l_Creature->GetEntry());
+    l_Data << uint32(l_IsShipyard ? MS::Garrison::FollowerType::Ship : MS::Garrison::FollowerType::NPC);
     SendPacket(&l_Data);
 }
 #endif

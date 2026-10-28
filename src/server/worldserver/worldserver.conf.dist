@@ -3363,6 +3363,19 @@ PTR.Helper.RewardCooldown    = 3600
 ###################################################################################################
 
 ###################################################################################################
+# GARRISON
+#
+#    Garrison.Shipyard.AutoUnlock
+#        Description: Grant the shipyard (with two starter ships and some oil) to every character
+#                      level 100 with a level 3 garrison, on entering the garrison or the shipyard
+#                      area. The 6.2 shipyard unlock quest chain is not in the world database.
+#        Default:     1 - Enabled
+#                     0 - Disabled (only spells 185915 / 186007 create the shipyard)
+
+Garrison.Shipyard.AutoUnlock = 1
+###################################################################################################
+
+###################################################################################################
 # AI QUEST ASSISTANT
 # See docs/AI_QUEST_ASSISTANT_CONFIGURATION.md for full details.
 #

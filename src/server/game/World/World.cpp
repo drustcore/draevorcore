@@ -1480,6 +1480,9 @@ void World::LoadConfigSettings(bool reload)
 
     m_bool_configs[CONFIG_MUST_HAVE_AUTHENTICATOR_ACCESS] = sConfigMgr->GetBoolDefault("Security.MustHaveAuthenticatorAccess", true);
 
+    /// Draevor: garrison shipyard
+    m_bool_configs[CONFIG_GARRISON_SHIPYARD_AUTO_UNLOCK] = sConfigMgr->GetBoolDefault("Garrison.Shipyard.AutoUnlock", true);
+
     std::string fn_analogsfile = sConfigMgr->GetStringDefault("LexicsCutterAnalogsFile", "letter_analogs.txt");
     std::string fn_wordsfile = sConfigMgr->GetStringDefault("LexicsCutterWordsFile", "innormative_words.txt");
 

@@ -53,6 +53,41 @@ namespace MS { namespace Garrison
         };
     }
 
+    /// Draevor: shipyard creatures handled by the core (see GarrisonHandler.cpp / GarrisonNPC.cpp)
+    namespace ShipyardNPCs
+    {
+        enum : uint32
+        {
+            FleetCommandTable       = 94399,    ///< Opens the shipyard (naval) mission UI
+            FleetCommandTableAlt    = 94398,    ///< Same model, no flags in the DB; handled the same way
+            ForemanAlliance         = 93822,    ///< Merreck Vonder <Shipyard Foreman> - builds ships
+            ForemanHorde            = 94789     ///< Rolosh Wavechaser <Shipyard Foreman> - builds ships
+        };
+
+        inline bool IsFleetCommandTable(uint32 p_Entry)
+        {
+            return p_Entry == FleetCommandTable || p_Entry == FleetCommandTableAlt;
+        }
+
+        inline bool IsShipyardForeman(uint32 p_Entry)
+        {
+            return p_Entry == ForemanAlliance || p_Entry == ForemanHorde;
+        }
+    }
+
+    namespace ShipyardConstants
+    {
+        enum : uint32
+        {
+            OilCurrencyID               = 1101,     ///< Oil
+            StarterOil                  = 500,      ///< Oil granted with the shipyard, enough for the first ship order
+            StarterShipCount            = 2,        ///< Ships granted with the shipyard
+            MinAvailableShipMissions    = 5,        ///< Naval missions kept on the fleet table
+            MaxAvailableShipMissions    = 12,
+            MaxShipAbilityGeneration    = 16        ///< Guard against endless ability generation loops
+        };
+    }
+
     namespace ShipyardTerainSwaps
     {
         enum Alliance : uint32

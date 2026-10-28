@@ -37,6 +37,10 @@ namespace MS { namespace Garrison
     /// Follower can earn XP
     bool GarrisonFollower::CanXP()
     {
+        /// Draevor: ships have no level, their XP only raises their quality
+        if (IsShip())
+            return Quality < ITEM_QUALITY_EPIC;
+
         if (Level < Globals::MaxFollowerLevel)
             return true;
         else if (Level == Globals::MaxFollowerLevel && Quality < ITEM_QUALITY_EPIC)
@@ -114,6 +118,25 @@ namespace MS { namespace Garrison
 
         if (!l_MaxXP)
             return 0;
+
+        /// Draevor: ships have no level, their XP only raises their quality (whatever Level GarrFollower.db2 gives them)
+        if (IsShip())
+        {
+            if (this->Quality >= ITEM_QUALITY_EPIC)
+                return 0;
+
+            if ((this->XP + p_XP) >= l_MaxXP)
+            {
+                uint32 l_Value = l_MaxXP - this->XP;
+                this->XP = 0;
+                this->Quality++;
+
+                return l_Value + _EarnXP(p_XP - l_Value);
+            }
+
+            this->XP += p_XP;
+            return p_XP;
+        }
 
         if (Level < Globals::MaxFollowerLevel)
         {

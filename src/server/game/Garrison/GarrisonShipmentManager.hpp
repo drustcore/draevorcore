@@ -33,6 +33,33 @@ namespace MS { namespace Garrison
             /// Get shipment ID for specific building & player
             uint32 GetShipmentIDForBuilding(uint32 p_BuildingID, Player* p_Target, bool p_ForStartWorkOrder = false);
 
+        /// Draevor: shipyard (ship construction)
+        public:
+            /// A ship that can be ordered at the shipyard foreman
+            struct ShipShipment
+            {
+                uint32      ShipmentID;     ///< CharShipment.db2 ID
+                uint32      FollowerID;     ///< GarrFollower.db2 ID of the ship it creates (type 2)
+                std::string Name;           ///< Gossip label
+            };
+
+            /// Build the ship shipment list from CharShipment / CharShipmentContainer (container building type = shipyard).
+            /// Called by Init(); logs what it found so the result can be checked in the server log.
+            void InitShipyard();
+
+            /// Ship shipments the given faction (MS::Garrison::FactionIndex) can order
+            std::vector<ShipShipment> GetShipShipments(uint32 p_FactionIndex) const;
+            /// Ship follower created by a ship shipment, 0 if p_ShipmentID is not a ship shipment
+            uint32 GetShipFollowerForShipment(uint32 p_ShipmentID) const;
+            /// Is it a ship shipment
+            bool IsShipShipment(uint32 p_ShipmentID) const { return GetShipFollowerForShipment(p_ShipmentID) != 0; }
+
+        private:
+            /// Ship follower (GarrFollower type 2) this spell grants with SPELL_EFFECT_ADD_GARRISON_FOLLOWER, 0 if none
+            static uint32 GetShipFollowerFromSpell(uint32 p_SpellID);
+
+            std::vector<ShipShipment> m_ShipShipments;                  ///< All ship shipments, both factions
+
         private:
             std::map<uint32, uint32> m_ShipmentPerBuildingType;         ///< Shipment ID per building
             std::map<uint32, uint32> m_QuestShipmentPerBuildingType;    ///< Quest shipment ID per building

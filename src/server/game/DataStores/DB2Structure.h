@@ -735,6 +735,7 @@ struct CharShipmentEntry
     uint32 Duration;                                                ///< 4
     uint32 SpellID;                                                 ///< 5
     uint32 ResultItemID;                                            ///< 6
+    uint32 Unk7;                                                    ///< 7 - Draevor: loaded for the shipyard (ship follower / on-complete spell candidate, see ShipmentManager::InitShipyard)
 };
 
 struct CharShipmentContainerEntry

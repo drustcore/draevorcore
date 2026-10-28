@@ -228,6 +228,7 @@ enum WorldBoolConfigs
     CONFIG_ENABLE_RESEARCH_SITE_LOAD,
     CONFIG_ENABLE_ITEM_SPEC_LOAD,
     CONFIG_MUST_HAVE_AUTHENTICATOR_ACCESS,
+    CONFIG_GARRISON_SHIPYARD_AUTO_UNLOCK,       ///< Draevor: grant the shipyard without the 6.2 quest chain
     BOOL_CONFIG_VALUE_COUNT
 };
 
