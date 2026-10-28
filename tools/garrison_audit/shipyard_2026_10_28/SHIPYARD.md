@@ -8,8 +8,9 @@ Branch `claude/garrison-buildings-shipyard`, based on `claude/compassionate-cann
 listed under "Commits".
 
 Done without the server: no MySQL, no client data and no build of the whole core were available in this session. Every
-changed translation unit was compiled with g++ (`-fsyntax-only`, same include paths and PCH as the project, MariaDB
-connector headers); none was built with MSVC and nothing was tested in game. The world data checks were made against the
+changed translation unit was compiled with g++ 13 (`-fsyntax-only`, same include paths and PCH as the project, MariaDB
+connector headers; the garrison files also without `-fpermissive`, 0 errors); none was built with MSVC and nothing was
+tested in game. The world data checks were made against the
 Hellscream world dump this database comes from (`drustcore/Draenor-Core` `sql/base/worldlive`, host `logon.hellscream.org`)
 and the older Firestorm dump (`drustcore/WodCore-Reforged` `sql/base`).
 
@@ -53,7 +54,7 @@ What the core does now:
 |---|---|---|
 | Unlock | `Manager::CheckShipyardUnlock`: level 100 owner + level 3 garrison → shipyard (building 205, plot 98), free and built at once. Runs on garrison entry, garrison upgrade, owner level-up, and when walking into the shipyard area (Lunarfall 7760 / Frostwall 7765). Config `Garrison.Shipyard.AutoUnlock` (default 1). The spells still work. | `GarrisonMgr.cpp`, `GarrisonSiteBase.cpp`, `Player.cpp`, `World.h/.cpp`, `worldserver.conf.dist` |
 | Starter kit | A new shipyard gives 2 ships (the first ships the faction can build) and 500 oil (currency 1101), then fills the naval missions. | `GarrisonMgr.cpp` |
-| Ship list | At startup `ShipmentManager::InitShipyard` takes the CharShipment rows whose container has building type 9 (shipyard) and finds the ship each builds (column 2 or 7 as a GarrFollower ID, or a spell / result item with SPELL_EFFECT_ADD_GARRISON_FOLLOWER). CharShipment column 7 is now loaded (`DB2fmt.h`, `DB2Structure.h`). One log line per ship + a total. | `GarrisonShipmentManager.cpp/.hpp` |
+| Ship list | At startup `ShipmentManager::InitShipyard` takes the CharShipment rows whose container has building type 9 (shipyard) and finds the ship each builds (column 2 or 7 as a GarrFollower ID, or a spell / result item with SPELL_EFFECT_ADD_GARRISON_FOLLOWER). Ship containers 103–121 (the ship container IDs already in `GarrisonScriptData.hpp`) are accepted too. CharShipment column 7 is now loaded (`DB2fmt.h`, `DB2Structure.h`). One log line per ship + a total. | `GarrisonShipmentManager.cpp/.hpp` |
 | Building ships | Script `npc_ShipyardForeman_Garr` on Merreck Vonder 93822, Rolosh Wavechaser 94789, Yanas Seastrike 95002, Solog Roark 94429: gossip "Build a ship: <name>" per ship → work order UI (`SMSG_OPEN_SHIPMENT_NPC_FROM_GOSSIP` with the ship's CharShipmentContainer). Orders go on the shipyard plot, one after the other, up to the ship soft cap (ships owned + queued). The shipment spell is not cast for ships; the finished order becomes a ship follower (`Manager::UpdateShipyardWorkOrders`, every 2 s). | `GarrisonNPC.cpp/.hpp`, `GarrisonHandler.cpp`, `GarrisonMgr.cpp` |
 | Naval missions | Own pool: 5–12 available (2 per ship), only missions the ship count can field, Alliance/Horde ship siege types filtered, oil rewards kept once the shipyard exists. Ships do not count in the follower mission pool, are not checked against follower level / item level, and fight at bias 0. | `GarrisonMgr.cpp` |
 | Fleet Command Table | 94399 / 94398 recognised by entry. The UI is opened by SMSG 0x159A (named `SMSG_GARRISON_SET_MISSION_NPC` in this core, `SMSG_GARRISON_OPEN_MISSION_NPC` in WowPacketParser 6.2.3: guid + follower type) with type 2. Sent on mission hello and on the gossip option (menu 18536, icon 27). Without a shipyard it says so. Naval missions are flagged CanStartMission in the garrison info / add mission packets. Decommission accepted from the table. | `GarrisonHandler.cpp`, `GarrisonNPC.cpp`, `GarrisonMgr.cpp` |
@@ -80,6 +81,7 @@ the core), shipyard NPC spawns (below).
      `>> Garrison shipyard: X ship shipments usable out of Y in shipyard containers`.
      **If X is 0**, ships can not be built and no starter ships are given — send me those lines and the
      `… builds no ship follower I can find` errors.
+   - `>> Garrison shipyard: N naval missions and M ship followers in the DB2 files` (both should be well above 0).
    - No `script not found` for `npc_FleetCommandTable` / `npc_ShipyardForeman_Garr`.
 
 ## 4. Place the shipyard NPCs (once, in game)
@@ -120,3 +122,6 @@ player's shipyard instance gets the same spawns.
 - `0dfa937` Garrison shipyard: unlock, naval missions, ship construction and fleet table
 - `38f2c05` Garrison shipyard: Yanas Seastrike and Solog Roark build ships too
 - `91ca29e` Garrison shipyard: open the shipyard UI with SMSG 0x159A only, ship container in the work order packet
+- `0654c41` Shipyard: ships without creature IDs count for both factions; log naval mission / ship counts at startup
+- `d0a7825` Garrison workshop: the daily invention pick now filters yesterday's invention and the other faction's vehicle
+- `5c9cc57` Shipyard: also accept the known ship shipment containers (103-121), ordinary shipments first
