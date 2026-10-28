@@ -210,7 +210,34 @@ namespace MS { namespace Garrison
 
             CharShipmentContainerEntry const* l_Container = sCharShipmentContainerStore.LookupEntry(l_Entry->ShipmentContainerID);
 
-            if (!l_Container || l_Container->BuildingType != Globals::ShipyardBuildingType)
+            if (!l_Container)
+                continue;
+
+            /// Shipyard containers: building type 9, or one of the ship containers known from the 6.2 data
+            bool l_IsShipContainer = l_Container->BuildingType == Globals::ShipyardBuildingType;
+
+            switch (l_Container->ID)
+            {
+                case ShipmentContainer::ShipmentShipDestroyer:
+                case ShipmentContainer::ShipmentShipSubmarine:
+                case ShipmentContainer::ShipmentShipBattleship:
+                case ShipmentContainer::ShipmentShipTransport:
+                case ShipmentContainer::ShipmentShipCarrier:
+                case ShipmentContainer::ShipmentShipTransportUnk:
+                case ShipmentContainer::ShipmentShipSubmarineUnk:
+                case ShipmentContainer::ShipmentShipBattleshipUnk:
+                case ShipmentContainer::ShipmentShipDestroyerUnk:
+                case ShipmentContainer::ShipmentShipDestroyerUnk2:
+                case ShipmentContainer::ShipmentShipDestroyerUnk3:
+                case ShipmentContainer::ShipmentShipDestroyerUnk4:
+                case ShipmentContainer::ShipmentShipDestroyerUnk5:
+                    l_IsShipContainer = true;
+                    break;
+                default:
+                    break;
+            }
+
+            if (!l_IsShipContainer)
                 continue;
 
             ++l_ContainerCount;
@@ -286,6 +313,17 @@ namespace MS { namespace Garrison
             TC_LOG_INFO("server.loading", "Garrison shipyard: CharShipment %u -> ship follower %u \"%s\" (from %s, creature H %u / A %u, flags %u)",
                 l_Entry->ID, l_FollowerID, l_Ship.Name.c_str(), l_Source, l_Follower->CreatureID[FactionIndex::Horde], l_Follower->CreatureID[FactionIndex::Alliance], l_Entry->Flags);
         }
+
+        /// Ordinary shipments first: GetShipShipments keeps the first shipment of each ship, quest / internal
+        /// variants of the same ship only when there is nothing else
+        std::stable_sort(m_ShipShipments.begin(), m_ShipShipments.end(), [](ShipShipment const& p_A, ShipShipment const& p_B) -> bool
+        {
+            CharShipmentEntry const* l_A = sCharShipmentStore.LookupEntry(p_A.ShipmentID);
+            CharShipmentEntry const* l_B = sCharShipmentStore.LookupEntry(p_B.ShipmentID);
+            bool l_ASpecial = l_A && (l_A->Flags & (CharShipmentFlags::Quest | CharShipmentFlags::Internal));
+            bool l_BSpecial = l_B && (l_B->Flags & (CharShipmentFlags::Quest | CharShipmentFlags::Internal));
+            return !l_ASpecial && l_BSpecial;
+        });
 
         TC_LOG_INFO("server.loading", ">> Garrison shipyard: %u ship shipments usable out of %u in shipyard containers", (uint32)m_ShipShipments.size(), l_ContainerCount);
 
