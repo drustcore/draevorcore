@@ -66,6 +66,17 @@ namespace MS { namespace Garrison
         m_AllowedBluePrints.push_back(Building::ID::GladiatorsSanctum_GladiatorsSanctum_Level1);
         m_AllowedBluePrints.push_back(Building::ID::PetMenagerie_Menagerie_Level1);
         m_AllowedBluePrints.push_back(Building::ID::PetMenagerie_Menagerie_Level2);
+
+        /// Draevor: the remaining levels of these four buildings were missing, so the
+        /// architect refused them with "Building not available yet". Their L2/L3 have
+        /// no garrison_plot_content rows of their own; Manager::UpdatePlot falls back
+        /// to the content of the highest lower level of the same building type.
+        m_AllowedBluePrints.push_back(Building::ID::Barracks_Barracks_Level2);
+        m_AllowedBluePrints.push_back(Building::ID::Barracks_Barracks_Level3);
+        m_AllowedBluePrints.push_back(Building::ID::GladiatorsSanctum_GladiatorsSanctum_Level2);
+        m_AllowedBluePrints.push_back(Building::ID::GladiatorsSanctum_GladiatorsSanctum_Level3);
+        m_AllowedBluePrints.push_back(Building::ID::GnomishGearworks_GoblinWorkshop_Level3);
+        m_AllowedBluePrints.push_back(Building::ID::PetMenagerie_Menagerie_Level3);
     }
 
     /// Destructor
@@ -134,9 +145,10 @@ namespace MS { namespace Garrison
             if (p_Player->getLevel() < l_Condition->MinLevel)
                 return false;
 
-            if (p_Player->GetTeamId() == TEAM_ALLIANCE && !p_Player->IsQuestRewarded(l_Condition->QuestA))
+            /// A quest ID of 0 means "no quest required"
+            if (p_Player->GetTeamId() == TEAM_ALLIANCE && l_Condition->QuestA && !p_Player->IsQuestRewarded(l_Condition->QuestA))
                 return false;
-            else if (p_Player->GetTeamId() == TEAM_HORDE && !p_Player->IsQuestRewarded(l_Condition->QuestH))
+            else if (p_Player->GetTeamId() == TEAM_HORDE && l_Condition->QuestH && !p_Player->IsQuestRewarded(l_Condition->QuestH))
                 return false;
 
             return true;

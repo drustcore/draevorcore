@@ -169,6 +169,25 @@ namespace MS { namespace Garrison { namespace Sites
                             p_Player->GetGarrison()->ActivateBuilding(p_Player->GetGarrison()->GetBuildingWithType(Building::Type::Fishing, true).PlotInstanceID);
                     }
                 }
+
+                /// Draevor: the prebuilt Menagerie (level 3 garrison, plot 81) had no way to become active: as a prebuilt
+                /// building it gets no Finalize object and its unlock quests cannot be completed. Activate the level 1
+                /// building once the owner meets its building conditions (level 98, see gBuildingConditions); level 2/3
+                /// upgrades keep the normal Finalize object.
+                {
+                    Manager* l_Garrison = p_Player->GetGarrison();
+                    GarrisonBuilding l_Menagerie = l_Garrison->GetBuildingWithType(Building::Type::PetMenagerie, true);
+
+                    if (l_Menagerie.DatabaseID != 0 && !l_Menagerie.Active
+                        && sGarrisonBuildingManager->MatchsConditionsForBuilding(l_Menagerie.BuildingID, p_Player))
+                    {
+                        GarrBuildingEntry const* l_Building = sGarrBuildingStore.LookupEntry(l_Menagerie.BuildingID);
+
+                        if (l_Building && l_Building->Level <= 1)
+                            l_Garrison->ActivateBuilding(l_Menagerie.PlotInstanceID);
+                    }
+                }
+
             }
         }
     }

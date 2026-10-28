@@ -43,7 +43,9 @@ namespace MS { namespace Garrison
     {
         /// BuildingID, MinLevel QuestA                                            QuestH
         {   29,         96,      BuildingConditionQuest::ClearingTheGardenA,       BuildingConditionQuest::ClearingTheGardenH       },    ///< Herb Garden
-        {   42,         98,      BuildingConditionQuest::BattlePetRoundup,         BuildingConditionQuest::Scrappin                 },    ///< Menagerie
+        /// Draevor: no quest gate for the Menagerie. Its unlock quests need Mark of Pet Mastery (116378), which nothing
+        /// grants (Battle Pet Roundup has no quest giver at all), so the building stayed hidden from the client for good.
+        {   42,         98,      0,                                                0                                                },    ///< Menagerie
         {   61,         92,      BuildingConditionQuest::ThingsAreNotGorenOurWayA, BuildingConditionQuest::ThingsAreNotGorenOurWayH },    ///< Lunarfall Excavation / Frostwall Mines
         {   64,         94,      BuildingConditionQuest::FishFight,                BuildingConditionQuest::FishFight                }     ///< Fishing Shack
     };

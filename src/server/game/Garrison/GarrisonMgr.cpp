@@ -4068,6 +4068,8 @@ namespace MS {
 					}
 
 					std::vector<GarrisonPlotBuildingContent> l_Contents;
+					uint32 l_ContentBuildingID = l_Building.BuildingID;     ///< Building whose garrison_plot_content rows are used
+					bool   l_ContentFromLowerLevel = false;
 
 					if (l_IsPlotBuilding)
 						l_Contents = sObjectMgr->GetGarrisonPlotBuildingContent(GetPlotType(p_PlotInstanceID), GetGarrisonFactionIndex());
@@ -4102,6 +4104,34 @@ namespace MS {
 						}
 
 						l_Contents = sObjectMgr->GetGarrisonPlotBuildingContent(-(int32)l_BuildingID, GetGarrisonFactionIndex());
+						l_ContentBuildingID = l_BuildingID;
+
+						/// Draevor: some upgraded buildings (Barracks 2/3, Gladiator's Sanctum 2/3, Gnomish Gearworks /
+						/// Goblin Workshop 2/3, Menagerie 2/3) have no garrison_plot_content rows of their own, so after
+						/// the upgrade their NPCs (work order NPC, quest givers...) vanished. Use the content of the
+						/// highest lower level of the same building type that has some.
+						if (l_Contents.empty() && l_Building.Active && l_BuildingEntry && l_BuildingEntry->Level > 1)
+						{
+							for (uint32 l_Level = l_BuildingEntry->Level - 1; l_Level >= 1 && l_Contents.empty(); --l_Level)
+							{
+								for (uint32 l_Row = 0; l_Row < sGarrBuildingStore.GetNumRows(); ++l_Row)
+								{
+									GarrBuildingEntry const* l_LowerEntry = sGarrBuildingStore.LookupEntry(l_Row);
+
+									if (!l_LowerEntry || l_LowerEntry->Type != l_BuildingEntry->Type || l_LowerEntry->Level != l_Level)
+										continue;
+
+									l_Contents = sObjectMgr->GetGarrisonPlotBuildingContent(-(int32)l_LowerEntry->ID, GetGarrisonFactionIndex());
+
+									if (!l_Contents.empty())
+									{
+										l_ContentBuildingID = l_LowerEntry->ID;
+										l_ContentFromLowerLevel = true;
+										break;
+									}
+								}
+							}
+						}
 					}
 
 					for (uint32 l_I = 0; l_I < l_Contents.size(); ++l_I)
@@ -4116,7 +4146,7 @@ namespace MS {
 
 							int32 l_NegPlotTypeOrBuilding = -l_Contents[l_I].PlotTypeOrBuilding;
 
-							if (l_Building.Active && l_NegPlotTypeOrBuilding != l_Building.BuildingID) ///< Comparison of integers of different signs: 'const uint32' (aka 'const unsigned int') and 'const int32' (aka 'const int')
+							if (l_Building.Active && (uint32)l_NegPlotTypeOrBuilding != l_ContentBuildingID)
 								continue;
 						}
 
@@ -4147,7 +4177,8 @@ namespace MS {
 									else
 									{
 										l_Creature->AI()->SetGUID(m_Owner->GetGUID(), CreatureAIDataIDs::OwnerGuid); ///< Value first, data index next
-										l_Creature->AI()->SetData(CreatureAIDataIDs::BuildingID, -l_Contents[l_I].PlotTypeOrBuilding);
+										/// With lower level content the AI still gets the real building, so level specific code sees the right level
+										l_Creature->AI()->SetData(CreatureAIDataIDs::BuildingID, l_ContentFromLowerLevel ? l_Building.BuildingID : -l_Contents[l_I].PlotTypeOrBuilding);
 										l_Creature->AI()->SetData(CreatureAIDataIDs::PlotInstanceID, p_PlotInstanceID | (GetGarrisonSiteLevelEntry()->SiteLevelID << 16));
 									}
 								}
